@@ -1,6 +1,6 @@
-# Tier Du
+# Tier Du + Dusic
 
-Jogo web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
+Dois jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
 
 ## Rodar localmente
 
@@ -9,7 +9,18 @@ go mod tidy
 go run .
 ```
 
-Acesse `http://localhost:8080`.
+Acesse `http://localhost:8080`. O portal permite escolher entre:
+
+- `http://localhost:8080/tier-du`: o Tier Du original.
+- `http://localhost:8080/dusic`: o jogo musical de adivinhar anos.
+
+## Dusic
+
+Cada jogador escolhe nickname e uma cor exclusiva de alfinete. A partida tem três músicas sorteadas da base local de 2.160 faixas. Em cada rodada, todos veem título e artista, avançam juntos, enviam um ano e conferem o resultado.
+
+Um acerto exato vale 100 pontos. Cada ano de diferença reduz 10 pontos, com mínimo de zero. Depois da terceira rodada, o jogo exibe o ranking e o campeão.
+
+A credencial da sala fica salva no navegador. Sair da aba para ouvir ou pesquisar uma música não remove o jogador nem muda sua tela; ao voltar ou recarregar, a sessão é retomada no mesmo ponto.
 
 ## Regras e interface
 

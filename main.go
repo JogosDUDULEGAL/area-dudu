@@ -58,11 +58,11 @@ type JudgeMsg struct {
 }
 
 type PowerMsg struct {
-    Choice int `json:"choice"`
+	Choice int `json:"choice"`
 }
 
 type ThemeVoteMsg struct {
-    Theme string `json:"theme"`
+	Theme string `json:"theme"`
 }
 
 func generateCode() string {
@@ -307,9 +307,9 @@ func handleWebSocket(w http.ResponseWriter, r *http.Request) {
 			return
 		case "answerDraft":
 			var draft struct {
-				Text string `json:"text"`
-				Round int `json:"round"`
-				Revision int `json:"revision"`
+				Text     string `json:"text"`
+				Round    int    `json:"round"`
+				Revision int    `json:"revision"`
 			}
 			if room != nil && json.Unmarshal(msg.Data, &draft) == nil {
 				room.SaveAnswerDraft(playerID, draft.Text, draft.Round, draft.Revision)
@@ -349,15 +349,15 @@ func handleWebSocket(w http.ResponseWriter, r *http.Request) {
 			broadcastView(room)
 
 		case "continue":
-    		if room != nil {
-        		room.Continue(playerID)
-        		broadcastView(room)
-    		}
+			if room != nil {
+				room.Continue(playerID)
+				broadcastView(room)
+			}
 
 		case "returnLobby":
-    		if room != nil && room.ReturnToLobby(playerID) {
-        		broadcastView(room)
-    		}
+			if room != nil && room.ReturnToLobby(playerID) {
+				broadcastView(room)
+			}
 		case "kick":
 			var target struct {
 				PlayerID string `json:"playerID"`
@@ -374,14 +374,17 @@ func handleWebSocket(w http.ResponseWriter, r *http.Request) {
 				broadcastView(room)
 			}
 		case "editThemeVote":
-			if room != nil { room.EditThemeVote(playerID); broadcastView(room) }
+			if room != nil {
+				room.EditThemeVote(playerID)
+				broadcastView(room)
+			}
 		case "voteTheme":
 			if room != nil {
 				var vote ThemeVoteMsg
 
 				if err := json.Unmarshal(msg.Data, &vote); err != nil {
-            		continue
-        		}
+					continue
+				}
 				room.SubmitThemeVote(playerID, vote.Theme)
 				broadcastView(room)
 			}
@@ -393,13 +396,23 @@ func main() {
 	fs := http.FileServer(http.Dir("static"))
 	http.Handle("/static/", http.StripPrefix("/static/", fs))
 	http.HandleFunc("/ws", handleWebSocket)
+	http.HandleFunc("/dusic/ws", handleDusicWebSocket)
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "text/plain; charset=utf-8")
 		w.WriteHeader(http.StatusOK)
 		_, _ = w.Write([]byte("ok"))
 	})
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		http.ServeFile(w, r, "static/index.html")
+		switch r.URL.Path {
+		case "/":
+			http.ServeFile(w, r, "static/home.html")
+		case "/tier-du", "/tier-du/":
+			http.ServeFile(w, r, "static/index.html")
+		case "/dusic", "/dusic/":
+			http.ServeFile(w, r, "static/dusic.html")
+		default:
+			http.NotFound(w, r)
+		}
 	})
 
 	port := os.Getenv("PORT")
@@ -407,7 +420,7 @@ func main() {
 		port = "8080"
 	}
 	go runExpiryTicker()
-	log.Printf("Tier Du rodando em http://localhost:%s", port)
+	log.Printf("Tier Du + Dusic rodando em http://localhost:%s", port)
 	log.Fatal(http.ListenAndServe(":"+port, nil))
 }
 
