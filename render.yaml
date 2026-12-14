@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: tier-up-dudu
+    name: area-dudu
     runtime: go
     plan: free
     rootDir: .

@@ -16,9 +16,9 @@ Acesse `http://localhost:8080`. O portal permite escolher entre:
 
 ## Dusic
 
-Cada jogador escolhe nickname e uma cor exclusiva de alfinete. A partida tem três músicas sorteadas da base local de 2.160 faixas. Em cada rodada, todos veem título e artista, avançam juntos, enviam um ano e conferem o resultado.
+Cada jogador escolhe nickname e uma cor exclusiva de alfinete. A partida tem sete músicas únicas sorteadas da base local de 2.160 faixas. Em cada rodada, todos veem título e artista, avançam juntos, enviam um ano e conferem o resultado.
 
-Um acerto exato vale 100 pontos. Cada ano de diferença reduz 10 pontos, com mínimo de zero. Depois da terceira rodada, o jogo exibe o ranking e o campeão.
+Um acerto exato vale 100 pontos. Cada ano de diferença reduz 10 pontos, com mínimo de zero. Depois da sétima rodada, o jogo exibe o ranking, o campeão e uma linha do tempo visual de todos os palpites.
 
 A credencial da sala fica salva no navegador. Sair da aba para ouvir ou pesquisar uma música não remove o jogador nem muda sua tela; ao voltar ou recarregar, a sessão é retomada no mesmo ponto.
 

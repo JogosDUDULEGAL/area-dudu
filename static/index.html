@@ -388,6 +388,8 @@ body { background:radial-gradient(ellipse at 12% 0%, var(--theme-glow,#63308a66)
 #entry h1 { font-size:clamp(4rem,13vw,7.5rem); letter-spacing:-.075em; line-height:1; margin-bottom:20px; filter:drop-shadow(0 12px 30px #f3753740); }
 #entry::before { content:'O JOGO DAS OPINIÕES'; color:#ffd38b; font-size:.72rem; font-weight:900; letter-spacing:.24em; margin-bottom:14px; }
 #entry > p { color:var(--muted); margin:18px 0 10px; font-weight:600; }
+.switch-game { display:inline-flex; align-items:center; justify-content:center; margin-top:18px; color:#ffd7be; font-weight:800; text-decoration:none; }
+.switch-game:hover { color:#fff; }
 .entry-options { width:min(100%,740px); margin:24px auto 10px; }
 .entry-options section, .room-code-box, .help, .theme-heading, .review-row, .final-row, .score-box { border:1px solid #ffffff21; box-shadow:0 18px 42px #00000024; }
 .entry-options section { border-radius:24px; background:linear-gradient(145deg,#ffffff10,transparent),var(--card); }
@@ -550,6 +552,7 @@ input:focus, textarea:focus, button:focus-visible { outline:3px solid #ffd381; o
     <section><p>Entre em uma sala existente</p><input id="inputCode" aria-label="Código da sala" placeholder="Código" maxlength="4" style="text-transform:uppercase"><button class="btn btn-primary" id="btnJoin">Entrar</button></section>
   </div>
   <p id="paletteLabel" aria-live="polite">Escolha a cor do jogo</p><div class="palette" id="palette"></div>
+  <a class="switch-game" href="/">← Trocar de jogo</a>
 </div>
 
 <!-- TELA 2: LOBBY -->
@@ -577,6 +580,7 @@ const NOTES={S:'10',A:'9 e 8',B:'7 e 6,5',C:'6,5 e 5',E:'4, 3 e 2',F:'1 e 0'};
 let ws, myState={}, timerInterval, draftKey='', draft='';
 let lastDraftSent='';
 let themeVoteDraftKey='', themeVoteDraft='';
+let tutorials={power:false,likes:false};
 const SESSION_KEY='tier-du-session-v1';
 let session=null, reconnectTimer, reconnectAttempt=0, heartbeatInterval, lastMessageAt=0, awaitingState=false;
 function readSession() {
@@ -587,6 +591,7 @@ function saveSession() {
  session.snapshot=myState.phase?myState:session.snapshot;
  session.draftKey=draftKey; session.draft=draft;
  session.themeVoteDraftKey=themeVoteDraftKey; session.themeVoteDraft=themeVoteDraft;
+ session.tutorials=tutorials;
  const value=JSON.stringify(session);
  try {sessionStorage.setItem(SESSION_KEY,value);} catch {}
  try {localStorage.setItem(SESSION_KEY,value);} catch {}
@@ -668,18 +673,22 @@ function setPalette(name) {if(!palettes[name]) name='Preto'; const [bg,card,glow
 document.getElementById('palette').innerHTML=Object.keys(palettes).map((n,i)=>`<button class="swatch" title="${n}" aria-label="${n}" style="background:${swatches[i]}" onclick="setPalette('${n}')"></button>`).join('');
 let saved='Preto'; try {saved=localStorage.getItem('tier-du-color')||saved;} catch {} setPalette(saved);
 function renderState(d) {
+ const previousPhase=myState.phase;
  const input=document.getElementById('answerText');
  const sameDraft=d.phase==='answering' && draftKey===`${d.code}:${d.round}:${d.revision}`;
  const focused=sameDraft && document.activeElement===input && !!input;
  const selection=input?[input.selectionStart,input.selectionEnd]:null;
  if(input && myState.phase==='answering') draft=input.value;
  myState={...myState,...d}; clearInterval(timerInterval);
+ if(previousPhase==='lobby' && d.phase==='instructions') tutorials={power:false,likes:false};
  saveSession();
  renderLobby(d.players||[],d.canStart);
  if(d.phase==='lobby') {showScreen('lobby'); return;}
  showScreen('game');
-({instructions:renderInstructions,themeVote:renderThemeVote,answering:renderAnswering,discussing:renderDiscussing,power:renderPower,changes:renderChanges,review:renderReview,final:renderFinal}[d.phase]||(()=>{}))(d);
- if(!['instructions','review'].includes(d.phase)) document.getElementById('gameContent').insertAdjacentHTML('afterbegin',`<button class="kick" onclick="leaveGame()">Sair da partida</button>`);
+ if(d.phase==='power' && d.round===1 && !tutorials.power) renderMiniTutorial('power',d);
+ else if(d.phase==='review' && d.round===1 && !tutorials.likes) renderMiniTutorial('likes',d);
+ else ({instructions:renderInstructions,themeVote:renderThemeVote,answering:renderAnswering,discussing:renderDiscussing,power:renderPower,changes:renderChanges,review:renderReview,final:renderFinal}[d.phase]||(()=>{}))(d);
+ document.getElementById('gameContent').insertAdjacentHTML('afterbegin',`<button class="kick" onclick="leaveGame()">Sair da partida</button>`);
  if(focused) {const next=document.getElementById('answerText'); if(next) {next.focus(); next.setSelectionRange(...selection);} }
 }
 function renderLobby(players,canStart) {
@@ -808,15 +817,19 @@ function renderChanges(d) {
 }
 function resultRows(r,round,showLikes=false,allowLikes=true) {return r.answers.map(a=>{const diff=Math.abs(TIERS.indexOf(a.original)-TIERS.indexOf(a.placed)),pts=diff===0?3:diff===1?1:3-2*diff; return `<div class="review-row answer-result${allowLikes?'':' answer-result-no-likes'}"><div class="answer-details"><strong>${esc(a.playerName)}</strong><br><span style="color:var(--muted)">${esc(a.text)}</span>${a.leaderName?`<br><small>Líder: ${esc(a.leaderName)}</small>`:''}</div><div class="grade answer-grade-original">Nota original${badge(a.original)}</div><div class="grade answer-grade-chosen">Nota escolhida${badge(a.placed)}</div>${allowLikes?`<button class="kick answer-like" ${a.playerId===myState.myID?'disabled':''} onclick="send('like',{round:${round},owner:'${a.playerId}'})">${a.likes?.[myState.myID]?'❤️':'🤍'}${showLikes?` ${Object.keys(a.likes||{}).length}`:''}</button>`:''}<strong class="answer-points" aria-label="${pts} pontos pela resposta">${pts>0?'+':''}${pts}</strong></div>`;}).join('');}
 function renderReview(d) {const r=d.review; document.getElementById('gameContent').innerHTML=`${heading(d)}<div class="score-box"><div>Pontuação do grupo</div><div class="num ${r.score===0?'zero':r.score>0?'positive':'negative'}">${r.score>0?'+':''}${r.score}</div></div>${resultRows(r,d.round-1)}${d.host?`<button class="btn btn-primary" onclick="send('nextRound')">${d.nextRound?'Próximo tema →':'Ver resultado final'}</button>`:'<p class="help">Aguardando o host continuar.</p>'}`;}
+function renderMiniTutorial(kind,d) {
+ const power=kind==='power';
+ document.getElementById('gameContent').innerHTML=`${heading(d)}<section class="rules-card"><h2>${power?'⚡ Seu superpoder':'❤️ Curtidas'}</h2><p>${power?'Uma vez por tema, você pode subir ou descer em 1 tier a resposta de outra pessoa — ou passar. Use quando achar que a nota do grupo precisa de um ajuste.':'Na revisão da rodada, curta as respostas dos outros que você mais gostou. As curtidas não mudam a pontuação do time.'}</p></section><button class="btn btn-primary" onclick="dismissTutorial('${kind}')">Entendi, continuar</button>`;
+}
+function dismissTutorial(kind) {
+ tutorials[kind]=true; saveSession();
+ if(kind==='power') renderPower(myState); else renderReview(myState);
+ document.getElementById('gameContent').insertAdjacentHTML('afterbegin',`<button class="kick" onclick="leaveGame()">Sair da partida</button>`);
+}
 function renderInstructions(d) {
  document.getElementById('gameContent').innerHTML=`
- <section class="rules-intro"><div class="round-label">Um time · Três rodadas</div><h1>Como jogar 🎮</h1><p>Vocês jogam juntos para descobrir a letra secreta de cada resposta. Escolham o tema, escrevam suas respostas e discutam em qual posição cada uma deveria ficar. O objetivo é somar o máximo de pontos como um time.</p></section>
- <div class="rules-grid">
-  <section class="rules-card"><h2>🗳️ Escolha do tema</h2><p>Antes de cada rodada, todos escolhem um dos cinco temas e usam <strong>Confirmar voto</strong>. Os votos e as contagens são privados. Enquanto a votação estiver aberta, use <strong>Editar voto</strong> para trocar sua escolha e confirmar novamente.</p><p>Quando todos os jogadores conectados confirmarem, o tema mais votado vence. Empates são sorteados entre os empatados.</p><p class="rule-note">São 15 sugestões por partida, em três grupos de cinco. Nenhuma sugestão se repete.</p></section>
-  <section class="rules-card"><h2>✍️ Respostas e discussão</h2><p>Pressione e segure o quadrado para ver sua letra secreta. Você tem <strong>2 minutos</strong> para escrever algo do tema que combine com ela. Pode confirmar e editar; ao acabar o tempo, vale o texto que já foi digitado.</p><p>Durante a discussão da sua resposta, fique em silêncio e não revele a letra. Os demais discutem e o <strong>líder da vez</strong> registra o consenso. O líder muda a cada resposta.</p><p class="rule-note">Letras podem se repetir. O líder registra a decisão do grupo, não apenas a própria opinião.</p></section>
-  <section class="rules-card"><h2>⚡ Superpoder</h2><p>Depois da decisão do grupo, você tem até <strong>15 segundos</strong> para subir ou descer uma posição, ou passar a vez. O poder pode ser usado <strong>uma vez por tema</strong> e nunca na própria resposta. Poderes opostos se anulam; as letras respeitam os limites S e F.</p><p>Em <strong>Gênios das alterações</strong>, conta o quanto seu poder ajudou a corrigir a decisão. Se subir uma resposta que já está em S, a letra e essa pontuação não mudam.</p><p class="rule-note">Quem já usou o poder aguarda automaticamente. Se ninguém mais puder usar, o jogo segue direto.</p></section>
-  <section class="rules-card"><h2>❤️ Curtidas e pontos</h2><p>Na pontuação de cada rodada, curta as respostas de outras pessoas que achar boas, engraçadas ou com as quais concorda. Pode curtir várias; toque novamente para retirar. Você <strong>não pode curtir a própria resposta</strong>.</p><p>Acertar a letra vale <strong>+3</strong>. Uma posição de diferença vale <strong>+1</strong>; duas, <strong>−1</strong>; três, <strong>−3</strong>; quatro, <strong>−5</strong>; cinco, <strong>−7</strong>.</p><p class="rule-note">Curtidas não alteram os pontos do time. No final, vocês conferem os resultados e as respostas favoritas.</p></section>
- </div><p class="rules-ready">${d.readyCount||0} de ${d.connectedCount||0} jogadores prontos</p>
+ <section class="rules-intro"><div class="round-label">Um time · Três rodadas</div><h1>Como jogar 🎮</h1><p>Escolham um tema, escrevam uma resposta que combine com sua letra secreta e conversem para colocá-la no tier certo. Quanto mais perto da letra original, mais pontos o grupo ganha.</p></section>
+ <p class="rules-ready">${d.readyCount||0} de ${d.connectedCount||0} jogadores prontos</p>
  <button class="btn btn-primary" ${d.ready?'disabled':''} onclick="send('ready')">${d.ready?'Aguardando os jogadores':'Prosseguir com o jogo'}</button>`;
 }
 function leaveGame() {send('leave'); clearSession(); ws=null; location.reload();}
@@ -852,6 +865,7 @@ window.addEventListener('online',resumeOnReturn);
 window.addEventListener('pageshow',event=>{if(event.persisted) resumeOnReturn();});
 window.addEventListener('pagehide',saveSession);
 session=readSession();
+if(session?.tutorials) tutorials={...tutorials,...session.tutorials};
 if(session && (!code || code.toUpperCase()===session.code)) {
  draftKey=session.draftKey||'';draft=session.draft||'';
  themeVoteDraftKey=session.themeVoteDraftKey||'';themeVoteDraft=session.themeVoteDraft||'';
