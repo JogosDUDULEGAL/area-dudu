@@ -1,6 +1,12 @@
-# Tier Du + Dusic + PerfiliDu
+# Área Dudu — Tier Du, Dusic, PerfiliDu e PalavriaDu
 
-Três jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
+## PalavriaDu
+
+Jogo multiplayer de blefe com sete palavras raras. Cada rodada dá 90 segundos para escrever uma definição, mistura os textos dos jogadores a uma alternativa verdadeira e uma falsa, revela os autores e termina com a votação “Cravou!”. A pontuação permanece secreta até o ranking final.
+
+A seleção de 500 vocábulos é validada contra o [Unitex-PB](https://github.com/datasets-br/unitex-pt-br) (LGPL-LR). As definições de referência derivam do [Dicionário Aberto](https://dicionario-aberto.net/recursos) (CC BY-SA 2.5 Portugal). O script `scripts/generate_palavriadu_words.ps1` documenta e reproduz o cruzamento das fontes.
+
+Quatro jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
 
 ## Rodar localmente
 
