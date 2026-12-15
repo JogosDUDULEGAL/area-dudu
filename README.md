@@ -17,13 +17,13 @@ Acesse `http://localhost:8080`. O portal permite escolher entre:
 
 ## PerfiliDu
 
-Salas para 2 a 10 pessoas. Cada participante escolhe uma cor e um animal exclusivos, lê as regras e joga um dado animado por quatro segundos para definir a ordem. O maior resultado começa; empates respeitam a ordem de entrada na sala.
+Salas para 2 a 10 pessoas. Cada participante escolhe uma cor e um animal exclusivos, lê as regras e joga um dado animado por 2,5 segundos; o resultado fica visível por mais 1 segundo antes da próxima pessoa. O maior resultado começa; empates respeitam a ordem de entrada na sala.
 
 Cada carta pertence a Pessoa, Lugar, Coisa ou Ano e possui 20 dicas. Em cada rodada, um jogador é o mediador e os demais escolhem dicas em sequência. Quem acerta avança pelo número de dicas que sobraram, enquanto o mediador avança pelas dicas reveladas. Instruções de avanço e perda da vez são aplicadas automaticamente.
 
-O tabuleiro possui 40 casas. Ao cair por pontuação em uma casa `?`, o jogador recebe uma carta-bônus: pode pedir até cinco dicas e fazer um único palpite, valendo 10, 8, 6, 4 ou 2 casas. Vence quem alcançar a casa 40.
+O tabuleiro possui 64 casas, com uma casa `?` a cada oito espaços até a reta final. Ao cair por pontuação em uma delas, o jogador recebe uma carta-bônus: pode pedir até cinco dicas e fazer um único palpite, valendo 10, 8, 6, 4 ou 2 casas. Vence quem alcançar a casa 64.
 
-O baralho possui 120 cartas: as 60 cartas originais fornecidas para o projeto e 60 cartas novas, mantendo 30 cartas completas em cada categoria. O anfitrião pode expulsar pessoas no lobby e todos podem sair da partida pelo botão compacto no topo.
+O baralho possui 148 cartas: 37 cartas completas em cada categoria, incluindo referências brasileiras. O anfitrião pode expulsar pessoas no lobby e todos podem sair da partida pelo botão compacto no topo.
 
 ## Dusic
 

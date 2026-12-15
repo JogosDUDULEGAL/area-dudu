@@ -18,16 +18,17 @@ import (
 type Phase string
 
 const (
-	MaxPlayers              = 10
-	BoardSize               = 40
-	OrderRollDuration       = 4 * time.Second
-	PhaseLobby        Phase = "lobby"
-	PhaseRules        Phase = "rules"
-	PhaseOrder        Phase = "order"
-	PhasePlay         Phase = "play"
-	PhaseBonus        Phase = "bonus"
-	PhaseRoundEnd     Phase = "roundEnd"
-	PhaseFinal        Phase = "final"
+	MaxPlayers                       = 10
+	BoardSize                        = 64
+	OrderRollAnimationDuration       = 2500 * time.Millisecond
+	OrderRollResultDuration          = time.Second
+	PhaseLobby                 Phase = "lobby"
+	PhaseRules                 Phase = "rules"
+	PhaseOrder                 Phase = "order"
+	PhasePlay                  Phase = "play"
+	PhaseBonus                 Phase = "bonus"
+	PhaseRoundEnd              Phase = "roundEnd"
+	PhaseFinal                 Phase = "final"
 )
 
 var PawnColors = []string{
@@ -40,7 +41,7 @@ var PawnAnimals = []string{
 	"golfinho", "coruja", "coelho", "gato", "urso",
 }
 
-var QuestionSquares = []int{5, 9, 14, 18, 23, 27, 32, 36}
+var QuestionSquares = []int{8, 16, 24, 32, 40, 48, 56}
 
 type Card struct {
 	Category     string   `json:"categoria"`
@@ -110,10 +111,11 @@ type Room struct {
 	WinnerIDs []string
 	Revision  int
 
-	RollQueue       []string
-	RollIndex       int
-	RollAnimating   bool
-	RollAvailableAt time.Time
+	RollQueue         []string
+	RollIndex         int
+	RollAnimating     bool
+	RollShowingResult bool
+	RollAvailableAt   time.Time
 
 	BonusCard     Card
 	BonusPlayer   string
@@ -128,17 +130,24 @@ var originalCardsJSON []byte
 //go:embed new_cards.json
 var newCardsJSON []byte
 
+//go:embed brazil_cards.json
+var brazilCardsJSON []byte
+
 var cardPool = loadCards()
 
 func loadCards() []Card {
-	var original, additions []Card
+	var original, additions, brazilian []Card
 	if err := json.Unmarshal(originalCardsJSON, &original); err != nil {
 		panic("perfil: cartas originais inválidas: " + err.Error())
 	}
 	if err := json.Unmarshal(newCardsJSON, &additions); err != nil {
 		panic("perfil: cartas novas inválidas: " + err.Error())
 	}
+	if err := json.Unmarshal(brazilCardsJSON, &brazilian); err != nil {
+		panic("perfil: cartas brasileiras inválidas: " + err.Error())
+	}
 	cards := append(original, additions...)
+	cards = append(cards, brazilian...)
 	counts := map[string]int{}
 	for _, card := range cards {
 		if len(card.Hints) != 20 || strings.TrimSpace(card.Answer) == "" {
@@ -147,8 +156,8 @@ func loadCards() []Card {
 		counts[card.Category]++
 	}
 	for _, category := range []string{"Pessoa", "Lugar", "Coisa", "Ano"} {
-		if counts[category] != 30 {
-			panic("perfil: cada categoria precisa ter exatamente 30 cartas")
+		if counts[category] != 37 {
+			panic("perfil: cada categoria precisa ter exatamente 37 cartas")
 		}
 	}
 	return cards
@@ -326,6 +335,7 @@ func (r *Room) Ready(playerID string) bool {
 		r.RollQueue = append([]string(nil), r.Order...)
 		r.RollIndex = 0
 		r.RollAnimating = false
+		r.RollShowingResult = false
 		r.LastEvent = "Cada pessoa joga uma vez. O maior resultado começa."
 	}
 	return true
@@ -342,7 +352,7 @@ func secureDie() int {
 func (r *Room) RollDie(playerID string, now time.Time) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
-	if r.Phase != PhaseOrder || r.RollAnimating || r.RollIndex >= len(r.RollQueue) || r.RollQueue[r.RollIndex] != playerID {
+	if r.Phase != PhaseOrder || r.RollAnimating || r.RollShowingResult || r.RollIndex >= len(r.RollQueue) || r.RollQueue[r.RollIndex] != playerID {
 		return false
 	}
 	p := r.Players[playerID]
@@ -351,7 +361,8 @@ func (r *Room) RollDie(playerID string, now time.Time) bool {
 	}
 	p.Roll = secureDie()
 	r.RollAnimating = true
-	r.RollAvailableAt = now.Add(OrderRollDuration)
+	r.RollShowingResult = false
+	r.RollAvailableAt = now.Add(OrderRollAnimationDuration)
 	r.LastEvent = p.Name + " lançou o dado!"
 	return true
 }
@@ -359,10 +370,20 @@ func (r *Room) RollDie(playerID string, now time.Time) bool {
 func (r *Room) AdvanceExpired(now time.Time) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
-	if r.Phase != PhaseOrder || !r.RollAnimating || now.Before(r.RollAvailableAt) {
+	if r.Phase != PhaseOrder || (!r.RollAnimating && !r.RollShowingResult) || now.Before(r.RollAvailableAt) {
 		return false
 	}
-	r.RollAnimating = false
+	if r.RollAnimating {
+		r.RollAnimating = false
+		r.RollShowingResult = true
+		r.RollAvailableAt = r.RollAvailableAt.Add(OrderRollResultDuration)
+		if r.RollIndex < len(r.RollQueue) {
+			p := r.Players[r.RollQueue[r.RollIndex]]
+			r.LastEvent = p.Name + " tirou " + numberText(p.Roll) + "!"
+		}
+		return true
+	}
+	r.RollShowingResult = false
 	r.RollIndex++
 	if r.RollIndex < len(r.RollQueue) {
 		r.LastEvent = "Agora é a vez de " + r.Players[r.RollQueue[r.RollIndex]].Name + "."
@@ -462,7 +483,7 @@ func (r *Room) SelectHint(playerID string, number int) bool {
 		r.updateWinnersLocked()
 		if r.GameOver {
 			r.Summary = RoundSummary{Round: r.Round, Category: r.Current.Category, Answer: r.Current.Answer, RevealedCount: len(r.UsedHints), NoCorrectAnswer: true}
-			r.LastEvent = p.Name + " alcançou a casa 40 com a instrução da carta!"
+			r.LastEvent = p.Name + " alcançou a casa 64 com a instrução da carta!"
 			r.Phase = PhaseRoundEnd
 			return true
 		}
@@ -917,6 +938,7 @@ func (r *Room) ViewForPlayer(playerID string) map[string]any {
 		}
 		view["currentRollerId"] = currentRoller
 		view["rollAnimating"] = r.RollAnimating
+		view["rollShowingResult"] = r.RollShowingResult
 		view["rollEndsAt"] = r.RollAvailableAt.UnixMilli()
 	}
 	if r.Phase == PhasePlay {

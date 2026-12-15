@@ -1,0 +1,826 @@
+[
+  {
+    "categoria": "Pessoa",
+    "resposta": "Fernanda Montenegro",
+    "respostas_alternativas": [
+      "Arlette Pinheiro Esteves Torres",
+      "Fernandona"
+    ],
+    "dicas": [
+      "1. Nasci no Rio de Janeiro.",
+      "2. Meu nome de batismo é Arlette.",
+      "3. Comecei a carreira no rádio.",
+      "4. Atuei também no teatro e na televisão.",
+      "5. Fui casada com Fernando Torres.",
+      "6. Minha filha também é atriz.",
+      "7. Estive em novelas como Guerra dos Sexos.",
+      "8. Interpretei uma personagem chamada Bia Falcão.",
+      "9. AVANCE 2 CASAS",
+      "10. Recebi um Emmy Internacional.",
+      "11. Fui indicada ao Globo de Ouro.",
+      "12. Atuei em O Auto da Compadecida.",
+      "13. Vivi uma escritora de cartas chamada Dora.",
+      "14. Walter Salles dirigiu esse filme.",
+      "15. O longa se chama Central do Brasil.",
+      "16. Fui indicada ao Oscar de Melhor Atriz.",
+      "17. Fui a primeira latino-americana indicada nessa categoria.",
+      "18. Sou considerada a grande dama do teatro brasileiro.",
+      "19. Meu sobrenome lembra o nome de um país europeu.",
+      "20. Meu nome artístico é Fernanda Montenegro."
+    ]
+  },
+  {
+    "categoria": "Pessoa",
+    "resposta": "Marta",
+    "respostas_alternativas": [
+      "Marta Vieira da Silva",
+      "Rainha Marta"
+    ],
+    "dicas": [
+      "1. Nasci no estado de Alagoas.",
+      "2. Cresci em uma família simples.",
+      "3. Comecei a jogar com meninos na infância.",
+      "4. Saí de casa ainda adolescente para seguir carreira.",
+      "5. Atuei profissionalmente na Europa e nos Estados Unidos.",
+      "6. Defendi clubes na Suécia.",
+      "7. Joguei pelo Orlando Pride.",
+      "8. Uso frequentemente a camisa número 10.",
+      "9. PERCA A VEZ",
+      "10. Disputei várias edições dos Jogos Olímpicos.",
+      "11. Conquistei medalhas de prata olímpicas.",
+      "12. Sou uma das maiores artilheiras de Copas do Mundo.",
+      "13. Marquei gols em cinco edições consecutivas do torneio.",
+      "14. Fui eleita diversas vezes a melhor do mundo.",
+      "15. Sou embaixadora da ONU Mulheres.",
+      "16. Minha comemoração já exibiu uma chuteira sem patrocinador.",
+      "17. Sou conhecida como Rainha do Futebol.",
+      "18. Sou a maior referência do futebol feminino brasileiro.",
+      "19. Meu primeiro nome tem apenas cinco letras.",
+      "20. Sou Marta Vieira da Silva."
+    ]
+  },
+  {
+    "categoria": "Pessoa",
+    "resposta": "Paulo Coelho",
+    "respostas_alternativas": [
+      "Paulo Coelho de Souza"
+    ],
+    "dicas": [
+      "1. Nasci no Rio de Janeiro.",
+      "2. Minha família queria que eu seguisse uma profissão tradicional.",
+      "3. Passei por internações psiquiátricas na juventude.",
+      "4. Trabalhei com teatro e jornalismo.",
+      "5. Fiz longas viagens pelo mundo.",
+      "6. Escrevi letras de músicas.",
+      "7. Raul Seixas foi um de meus principais parceiros.",
+      "8. Participei da chamada Sociedade Alternativa.",
+      "9. AVANCE 2 CASAS",
+      "10. Percorri o Caminho de Santiago.",
+      "11. Essa experiência inspirou um de meus livros.",
+      "12. Escrevi O Diário de um Mago.",
+      "13. Uma pastora chamada Santiago aparece em minha obra mais famosa.",
+      "14. Essa obra fala sobre uma lenda pessoal.",
+      "15. Meus livros foram traduzidos para dezenas de idiomas.",
+      "16. Ocupo uma cadeira na Academia Brasileira de Letras.",
+      "17. Sou um dos escritores brasileiros mais lidos no exterior.",
+      "18. Escrevi O Alquimista.",
+      "19. Meu sobrenome significa um animal pequeno em português.",
+      "20. Meu nome é Paulo Coelho."
+    ]
+  },
+  {
+    "categoria": "Pessoa",
+    "resposta": "Anitta",
+    "respostas_alternativas": [
+      "Larissa de Macedo Machado",
+      "Larissa Machado"
+    ],
+    "dicas": [
+      "1. Nasci no Rio de Janeiro.",
+      "2. Cresci no bairro de Honório Gurgel.",
+      "3. Meu nome de batismo é Larissa.",
+      "4. Cantei em uma igreja quando criança.",
+      "5. Fiz curso técnico de administração.",
+      "6. Comecei a divulgar vídeos pela internet.",
+      "7. Fui descoberta por um produtor ligado ao funk.",
+      "8. Meu nome artístico veio de uma personagem de televisão.",
+      "9. PERCA A VEZ",
+      "10. Lancei Show das Poderosas.",
+      "11. Gravei Bang e Vai Malandra.",
+      "12. Canto em português, espanhol e inglês.",
+      "13. Apresentei uma cerimônia do Grammy Latino.",
+      "14. Uma música minha viralizou com uma coreografia de chão.",
+      "15. Essa música se chama Envolver.",
+      "16. Alcancei o topo de uma parada global de streaming.",
+      "17. Também atuo como empresária.",
+      "18. Sou uma cantora brasileira de projeção internacional.",
+      "19. Meu nome artístico tem seis letras.",
+      "20. Sou conhecida como Anitta."
+    ]
+  },
+  {
+    "categoria": "Pessoa",
+    "resposta": "Oscar Schmidt",
+    "respostas_alternativas": [
+      "Oscar Daniel Bezerra Schmidt",
+      "Mão Santa"
+    ],
+    "dicas": [
+      "1. Nasci no Rio Grande do Norte.",
+      "2. Tenho mais de dois metros de altura.",
+      "3. Meu irmão também praticou meu esporte.",
+      "4. Joguei profissionalmente no Brasil e na Europa.",
+      "5. Atuei por equipes italianas.",
+      "6. Fui escolhido no draft de uma liga norte-americana.",
+      "7. Preferi continuar defendendo a seleção brasileira.",
+      "8. Usei por muitos anos a camisa número 14.",
+      "9. AVANCE 2 CASAS",
+      "10. Disputei cinco edições dos Jogos Olímpicos.",
+      "11. Marquei 55 pontos em uma partida olímpica.",
+      "12. Conquistei o ouro nos Jogos Pan-Americanos de Indianápolis.",
+      "13. A final foi vencida contra os Estados Unidos.",
+      "14. Sou conhecido por arremessos precisos de longa distância.",
+      "15. Entrei para o Hall da Fama de meu esporte.",
+      "16. Fui um dos maiores pontuadores da história do basquete.",
+      "17. Recebi o apelido de Mão Santa.",
+      "18. Sou um ídolo do basquete brasileiro.",
+      "19. Meu primeiro nome também batiza um prêmio do cinema.",
+      "20. Meu nome é Oscar Schmidt."
+    ]
+  },
+  {
+    "categoria": "Pessoa",
+    "resposta": "Cazuza",
+    "respostas_alternativas": [
+      "Agenor de Miranda Araújo Neto",
+      "Agenor Araújo Neto"
+    ],
+    "dicas": [
+      "1. Nasci no Rio de Janeiro.",
+      "2. Meu nome de batismo era Agenor.",
+      "3. Meu pai trabalhou na indústria fonográfica.",
+      "4. Estudei em diferentes escolas durante a juventude.",
+      "5. Trabalhei em uma gravadora.",
+      "6. Comecei a carreira como vocalista de uma banda.",
+      "7. Roberto Frejat tocava guitarra nessa banda.",
+      "8. O grupo se chamava Barão Vermelho.",
+      "9. PERCA A VEZ",
+      "10. Depois segui carreira solo.",
+      "11. Escrevi músicas com forte tom autobiográfico.",
+      "12. Gravei Codinome Beija-Flor.",
+      "13. Também cantei Brasil e Ideologia.",
+      "14. Uma música minha diz que o tempo não para.",
+      "15. Outra se chama Exagerado.",
+      "16. Minha poesia abordou amor, política e inquietação.",
+      "17. Tornei pública minha luta contra a AIDS.",
+      "18. Morri aos 32 anos.",
+      "19. Sou um dos grandes nomes do rock brasileiro.",
+      "20. Meu nome artístico é Cazuza."
+    ]
+  },
+  {
+    "categoria": "Pessoa",
+    "resposta": "Marina Silva",
+    "respostas_alternativas": [
+      "Maria Osmarina Marina Silva Vaz de Lima"
+    ],
+    "dicas": [
+      "1. Nasci no Acre.",
+      "2. Cresci em uma comunidade de seringueiros.",
+      "3. Trabalhei na extração de látex durante a juventude.",
+      "4. Aprendi a ler e escrever já adolescente.",
+      "5. Enfrentei doenças graves quando jovem.",
+      "6. Estudei História.",
+      "7. Atuei em movimentos sociais da Amazônia.",
+      "8. Trabalhei ao lado de Chico Mendes.",
+      "9. AVANCE 2 CASAS",
+      "10. Fui vereadora e deputada estadual.",
+      "11. Também fui senadora.",
+      "12. O meio ambiente é um tema central de minha trajetória.",
+      "13. Fui ministra do Meio Ambiente.",
+      "14. Disputei eleições presidenciais.",
+      "15. Ajudei a fundar um partido chamado Rede Sustentabilidade.",
+      "16. Recebi prêmios internacionais por atuação ambiental.",
+      "17. Minha história está ligada à defesa da floresta.",
+      "18. Sou uma política e ambientalista brasileira.",
+      "19. Meu primeiro nome lembra o mar.",
+      "20. Sou Marina Silva."
+    ]
+  },
+  {
+    "categoria": "Lugar",
+    "resposta": "Ouro Preto",
+    "respostas_alternativas": [
+      "Vila Rica",
+      "Ouro Preto, Minas Gerais"
+    ],
+    "dicas": [
+      "1. Estou em uma região montanhosa.",
+      "2. Cresci durante o período colonial.",
+      "3. Minha história está ligada à mineração.",
+      "4. Já tive outro nome.",
+      "5. Esse nome era Vila Rica.",
+      "6. Fui capital de uma província e depois de um estado.",
+      "7. Minhas ruas possuem muitas ladeiras.",
+      "8. Casarões antigos marcam minha paisagem.",
+      "9. PERCA A VEZ",
+      "10. Tenho igrejas decoradas com arte barroca.",
+      "11. Aleijadinho produziu obras em minha região.",
+      "12. A Inconfidência Mineira está ligada à minha história.",
+      "13. Tiradentes é lembrado em meus museus.",
+      "14. Abrigo uma importante universidade federal.",
+      "15. Fui declarada Patrimônio Mundial.",
+      "16. Estou no estado de Minas Gerais.",
+      "17. Meu nome atual combina um metal precioso e uma cor.",
+      "18. Sou uma das cidades históricas mais visitadas do Brasil.",
+      "19. Minha arquitetura preserva o ciclo do ouro.",
+      "20. Meu nome é Ouro Preto."
+    ]
+  },
+  {
+    "categoria": "Lugar",
+    "resposta": "Chapada Diamantina",
+    "respostas_alternativas": [
+      "Parque Nacional da Chapada Diamantina"
+    ],
+    "dicas": [
+      "1. Estou no interior do Brasil.",
+      "2. Minha paisagem possui planaltos e vales.",
+      "3. Minha história está ligada ao garimpo.",
+      "4. Pedras preciosas deram origem ao meu nome.",
+      "5. Trilhas atraem visitantes de vários países.",
+      "6. Abrigo grutas e poços de água transparente.",
+      "7. O Poço Encantado fica em minha região.",
+      "8. Também tenho uma cachoeira muito alta.",
+      "9. AVANCE 2 CASAS",
+      "10. Essa queda-d'água se chama Cachoeira da Fumaça.",
+      "11. O Morro do Pai Inácio é um cartão-postal.",
+      "12. Lençóis é uma das cidades usadas como base por turistas.",
+      "13. Minha vegetação mistura campos rupestres, cerrado e caatinga.",
+      "14. Parte de mim é protegida por um parque nacional.",
+      "15. Estou no estado da Bahia.",
+      "16. Não sou uma planície litorânea.",
+      "17. Meu nome contém um tipo de formação de relevo.",
+      "18. A outra parte do nome lembra diamantes.",
+      "19. Sou um destino brasileiro de ecoturismo.",
+      "20. Sou a Chapada Diamantina."
+    ]
+  },
+  {
+    "categoria": "Lugar",
+    "resposta": "Pantanal",
+    "respostas_alternativas": [
+      "Pantanal Mato-Grossense"
+    ],
+    "dicas": [
+      "1. Estou na América do Sul.",
+      "2. Minha paisagem muda conforme a estação.",
+      "3. Passo por períodos de cheia e de seca.",
+      "4. Rios têm grande influência sobre mim.",
+      "5. Abrigo fazendas e comunidades tradicionais.",
+      "6. A pesca e o turismo de natureza são comuns.",
+      "7. Tenho enorme diversidade de aves.",
+      "8. Jacarés são vistos com frequência por aqui.",
+      "9. PERCA A VEZ",
+      "10. A onça-pintada é um de meus grandes símbolos.",
+      "11. Incêndios representam uma ameaça ao meu equilíbrio.",
+      "12. Sou compartilhado por mais de um país.",
+      "13. Minha maior parte fica no Brasil.",
+      "14. Mato Grosso e Mato Grosso do Sul abrangem meu território.",
+      "15. Sou reconhecido como Patrimônio Natural Mundial.",
+      "16. Não sou uma floresta de terreno sempre seco.",
+      "17. Sou uma das maiores áreas úmidas continentais do planeta.",
+      "18. Meu nome deriva de pântano.",
+      "19. Sou um importante bioma brasileiro.",
+      "20. Sou o Pantanal."
+    ]
+  },
+  {
+    "categoria": "Lugar",
+    "resposta": "Recife",
+    "respostas_alternativas": [
+      "Recife, Pernambuco"
+    ],
+    "dicas": [
+      "1. Estou no litoral brasileiro.",
+      "2. Minha história inclui presença holandesa.",
+      "3. Rios atravessam meu território.",
+      "4. Pontes conectam diferentes partes de meu centro.",
+      "5. Meu nome está ligado a formações rochosas no mar.",
+      "6. Tenho forte tradição de carnaval de rua.",
+      "7. Bonecos gigantes aparecem em uma cidade vizinha.",
+      "8. O frevo nasceu em minha região.",
+      "9. AVANCE 2 CASAS",
+      "10. O Galo da Madrugada desfila por minhas ruas.",
+      "11. O Marco Zero é um ponto turístico.",
+      "12. O bairro do Recife Antigo preserva prédios históricos.",
+      "13. O rio Capibaribe passa por mim.",
+      "14. Sou chamada de Veneza Brasileira.",
+      "15. Porto de Galinhas fica no mesmo estado que eu.",
+      "16. Sou capital de Pernambuco.",
+      "17. Minha praia urbana mais famosa é Boa Viagem.",
+      "18. Sou uma das maiores cidades do Nordeste.",
+      "19. Meu nome possui seis letras.",
+      "20. Meu nome é Recife."
+    ]
+  },
+  {
+    "categoria": "Lugar",
+    "resposta": "Manaus",
+    "respostas_alternativas": [
+      "Manaus, Amazonas"
+    ],
+    "dicas": [
+      "1. Estou no Norte do Brasil.",
+      "2. Cresci muito durante o ciclo da borracha.",
+      "3. Minha localização dificulta conexões rodoviárias com outras capitais.",
+      "4. Rios são fundamentais para meu transporte.",
+      "5. Tenho uma zona industrial importante.",
+      "6. Um teatro luxuoso marca meu centro histórico.",
+      "7. Esse edifício se chama Teatro Amazonas.",
+      "8. Um famoso encontro natural ocorre perto de mim.",
+      "9. PERCA A VEZ",
+      "10. Nesse encontro, águas de cores diferentes correm lado a lado.",
+      "11. Os rios Negro e Solimões formam esse fenômeno.",
+      "12. Sou uma porta de entrada para a maior floresta tropical do mundo.",
+      "13. Recebi jogos de uma Copa do Mundo.",
+      "14. Minha culinária usa peixes como tambaqui e pirarucu.",
+      "15. Sou banhada pelo rio Negro.",
+      "16. Sou capital do maior estado brasileiro em área.",
+      "17. Esse estado é o Amazonas.",
+      "18. Sou uma metrópole cercada pela floresta.",
+      "19. Meu nome começa com a mesma letra de meu estado.",
+      "20. Meu nome é Manaus."
+    ]
+  },
+  {
+    "categoria": "Lugar",
+    "resposta": "Cataratas do Iguaçu",
+    "respostas_alternativas": [
+      "Cataratas de Iguaçu",
+      "Iguaçu Falls"
+    ],
+    "dicas": [
+      "1. Sou uma formação natural da América do Sul.",
+      "2. Minha paisagem envolve muita água e floresta.",
+      "3. Sou compartilhada por dois países.",
+      "4. Passarelas permitem observar-me de perto.",
+      "5. Meu volume varia conforme as chuvas.",
+      "6. Tenho centenas de quedas individuais.",
+      "7. Um parque nacional me protege em cada lado da fronteira.",
+      "8. Sou Patrimônio Natural Mundial.",
+      "9. AVANCE 2 CASAS",
+      "10. Quatis são vistos com frequência perto de meus visitantes.",
+      "11. Um passeio de barco se aproxima de minhas quedas.",
+      "12. Uma de minhas partes tem formato semicircular.",
+      "13. Essa parte é chamada Garganta do Diabo.",
+      "14. Estou na fronteira entre Brasil e Argentina.",
+      "15. Foz do Iguaçu é a cidade brasileira mais próxima.",
+      "16. Faço parte do rio Iguaçu.",
+      "17. Sou um dos maiores conjuntos de quedas-d'água do mundo.",
+      "18. Meu nome começa com a palavra Cataratas.",
+      "19. Sou um dos principais destinos naturais do Brasil.",
+      "20. Sou as Cataratas do Iguaçu."
+    ]
+  },
+  {
+    "categoria": "Lugar",
+    "resposta": "Lençóis Maranhenses",
+    "respostas_alternativas": [
+      "Parque Nacional dos Lençóis Maranhenses"
+    ],
+    "dicas": [
+      "1. Estou no Nordeste brasileiro.",
+      "2. Minha paisagem parece um grande deserto.",
+      "3. Apesar da aparência, recebo bastante chuva.",
+      "4. Ventos moldam minha superfície.",
+      "5. Tenho dunas de areia clara.",
+      "6. A água da chuva se acumula entre elas.",
+      "7. Assim surgem lagoas sazonais.",
+      "8. Azul e Bonita são nomes de algumas dessas lagoas.",
+      "9. PERCA A VEZ",
+      "10. Barreirinhas é uma das portas de entrada para mim.",
+      "11. Atins também recebe muitos visitantes.",
+      "12. Veículos especiais atravessam parte de meu terreno.",
+      "13. Sou protegido por um parque nacional.",
+      "14. Minha melhor época de visita depende do nível das lagoas.",
+      "15. Estou no estado do Maranhão.",
+      "16. Meu nome lembra tecidos usados em camas.",
+      "17. Do alto, minhas dunas parecem enormes lençóis.",
+      "18. Sou um destino de ecoturismo.",
+      "19. Não sou formado por neve.",
+      "20. Sou os Lençóis Maranhenses."
+    ]
+  },
+  {
+    "categoria": "Coisa",
+    "resposta": "Brigadeiro",
+    "respostas_alternativas": [
+      "Brigadeiro de chocolate"
+    ],
+    "dicas": [
+      "1. Sou uma receita doce.",
+      "2. Fiquei popular no Brasil no século XX.",
+      "3. Meu nome está ligado a uma patente militar.",
+      "4. Costumo aparecer em festas de aniversário.",
+      "5. Posso ser servido em pequenas forminhas.",
+      "6. Também posso ser comido de colher.",
+      "7. Leite condensado é um ingrediente fundamental.",
+      "8. Manteiga costuma entrar no preparo.",
+      "9. PERCA A VEZ",
+      "10. Tradicionalmente levo chocolate em pó.",
+      "11. Sou cozido até desgrudar da panela.",
+      "12. Depois posso ser enrolado com as mãos.",
+      "13. Granulado cobre minha versão mais conhecida.",
+      "14. Tenho variações de coco, pistache e outros sabores.",
+      "15. Minha origem é associada a uma campanha política.",
+      "16. Sou pequeno, redondo e muito doce.",
+      "17. Sou uma criação tipicamente brasileira.",
+      "18. Meu nome também designa um oficial da Aeronáutica.",
+      "19. Sou presença quase obrigatória em festas infantis.",
+      "20. Sou o brigadeiro."
+    ]
+  },
+  {
+    "categoria": "Coisa",
+    "resposta": "Pão de queijo",
+    "respostas_alternativas": [
+      "Pão-de-queijo"
+    ],
+    "dicas": [
+      "1. Sou um alimento assado.",
+      "2. Minha história está ligada ao Brasil colonial.",
+      "3. Sou especialmente associado a um estado brasileiro.",
+      "4. Esse estado tem muitas cidades históricas.",
+      "5. Posso ser servido no café da manhã ou no lanche.",
+      "6. Minha massa não usa farinha de trigo como base tradicional.",
+      "7. Polvilho é um ingrediente essencial.",
+      "8. Posso usar polvilho doce ou azedo.",
+      "9. AVANCE 2 CASAS",
+      "10. Ovos e leite aparecem em muitas receitas.",
+      "11. Um ingrediente derivado do leite dá meu sabor principal.",
+      "12. Costumo ser pequeno e redondo.",
+      "13. Minha parte externa fica levemente crocante.",
+      "14. Por dentro posso ser macio e elástico.",
+      "15. Sou naturalmente sem glúten em receitas tradicionais.",
+      "16. Sou muito associado a Minas Gerais.",
+      "17. Meu aroma se espalha quando saio do forno.",
+      "18. Meu nome combina um alimento básico e um laticínio.",
+      "19. Sou consumido em todo o Brasil.",
+      "20. Sou o pão de queijo."
+    ]
+  },
+  {
+    "categoria": "Coisa",
+    "resposta": "Berimbau",
+    "respostas_alternativas": [
+      "Berimbau de barriga"
+    ],
+    "dicas": [
+      "1. Sou um instrumento musical.",
+      "2. Tenho origem africana.",
+      "3. Fui incorporado à cultura brasileira.",
+      "4. Minha estrutura inclui uma vara de madeira.",
+      "5. Um arame fica tensionado nessa vara.",
+      "6. Uma cabaça ajuda a amplificar meu som.",
+      "7. Uma pequena pedra ou moeda pode ser usada ao tocar.",
+      "8. Uma vareta atinge meu arame.",
+      "9. PERCA A VEZ",
+      "10. Um pequeno chocalho pode acompanhar minha execução.",
+      "11. Posso produzir sons abertos, fechados e chiados.",
+      "12. Existem versões chamadas gunga, médio e viola.",
+      "13. Meu ritmo orienta movimentos corporais.",
+      "14. Sou usado em rodas.",
+      "15. Essas rodas também envolvem canto e palmas.",
+      "16. Sou o principal instrumento da capoeira.",
+      "17. Minha cabaça é encostada e afastada do corpo.",
+      "18. Tenho apenas uma corda principal.",
+      "19. Meu som é imediatamente associado à cultura afro-brasileira.",
+      "20. Sou o berimbau."
+    ]
+  },
+  {
+    "categoria": "Coisa",
+    "resposta": "Urna eletrônica",
+    "respostas_alternativas": [
+      "Urna de votação eletrônica",
+      "Urna eleitoral eletrônica"
+    ],
+    "dicas": [
+      "1. Sou um equipamento público.",
+      "2. Fui desenvolvida para agilizar um processo coletivo.",
+      "3. Uso números como forma principal de entrada.",
+      "4. Tenho teclado e tela.",
+      "5. Possuo teclas coloridas para corrigir, confirmar ou votar em branco.",
+      "6. Funcionários me preparam antes do uso.",
+      "7. Trabalho sem depender continuamente da internet.",
+      "8. Registros de segurança fazem parte de meu funcionamento.",
+      "9. AVANCE 2 CASAS",
+      "10. Um som indica a conclusão de uma ação.",
+      "11. Meu uso ocorre principalmente em escolas e locais públicos temporariamente adaptados.",
+      "12. Milhões de brasileiros interagem comigo no mesmo dia.",
+      "13. Fotografias de candidatos podem aparecer em minha tela.",
+      "14. Substituí gradualmente cédulas de papel.",
+      "15. Sou usada em eleições.",
+      "16. Ajudo na apuração rápida dos votos.",
+      "17. Fui adotada nacionalmente pelo Brasil.",
+      "18. Meu nome contém uma palavra ligada à eletricidade.",
+      "19. Recebo escolhas de eleitores.",
+      "20. Sou a urna eletrônica."
+    ]
+  },
+  {
+    "categoria": "Coisa",
+    "resposta": "Pix",
+    "respostas_alternativas": [
+      "Sistema Pix",
+      "Pagamento instantâneo brasileiro"
+    ],
+    "dicas": [
+      "1. Surgi no século XXI.",
+      "2. Fui criado por uma instituição brasileira.",
+      "3. Funcionou inicialmente apenas dentro do sistema financeiro nacional.",
+      "4. Posso ser usado por pessoas e empresas.",
+      "5. Trabalho todos os dias e em qualquer horário.",
+      "6. Meu uso pode ser feito por aplicativos bancários.",
+      "7. Uma chave facilita minha operação.",
+      "8. Essa chave pode ser telefone, e-mail ou documento.",
+      "9. PERCA A VEZ",
+      "10. Também aceito chaves aleatórias.",
+      "11. Um código quadrado pode iniciar minha operação.",
+      "12. Esse código é lido pela câmera do celular.",
+      "13. Minha confirmação costuma ocorrer em poucos segundos.",
+      "14. Posso substituir dinheiro, boleto ou transferência tradicional em várias situações.",
+      "15. O Banco Central do Brasil me desenvolveu.",
+      "16. Sou um sistema de pagamentos instantâneos.",
+      "17. Meu nome tem apenas três letras.",
+      "18. Não sou uma criptomoeda.",
+      "19. Tornei-me muito comum no comércio brasileiro.",
+      "20. Sou o Pix."
+    ]
+  },
+  {
+    "categoria": "Coisa",
+    "resposta": "Fusca",
+    "respostas_alternativas": [
+      "Volkswagen Fusca",
+      "Volkswagen Beetle",
+      "Besouro"
+    ],
+    "dicas": [
+      "1. Fui criado na Europa.",
+      "2. Tornei-me extremamente popular no Brasil.",
+      "3. Tenho formato arredondado.",
+      "4. Fui produzido durante várias décadas.",
+      "5. Meu motor clássico fica na parte traseira.",
+      "6. Esse motor é refrigerado a ar.",
+      "7. Tenho duas portas em versões tradicionais.",
+      "8. Meu porta-malas principal fica na frente.",
+      "9. AVANCE 2 CASAS",
+      "10. Fui usado por famílias, empresas e serviços públicos.",
+      "11. Minha mecânica simples ajudou minha fama.",
+      "12. Ganhei muitos apelidos ao redor do mundo.",
+      "13. Em inglês sou associado a um besouro.",
+      "14. Fui fabricado pela Volkswagen.",
+      "15. Tive produção retomada no Brasil na década de 1990.",
+      "16. O dia 20 de janeiro é celebrado por meus admiradores no país.",
+      "17. Sou um dos automóveis mais reconhecíveis da história.",
+      "18. Meu nome brasileiro possui cinco letras.",
+      "19. Muitos colecionadores preservam exemplares antigos de mim.",
+      "20. Sou o Fusca."
+    ]
+  },
+  {
+    "categoria": "Coisa",
+    "resposta": "Chimarrão",
+    "respostas_alternativas": [
+      "Mate",
+      "Erva-mate no porongo"
+    ],
+    "dicas": [
+      "1. Sou uma bebida tradicional da América do Sul.",
+      "2. Povos indígenas já consumiam meu ingrediente principal.",
+      "3. Sou compartilhado em rodas de conversa.",
+      "4. Água quente participa de meu preparo.",
+      "5. Não devo ser preparado com água fervendo demais.",
+      "6. Um recipiente especial costuma me receber.",
+      "7. Esse recipiente pode ser chamado de cuia.",
+      "8. Uma bomba metálica serve para beber.",
+      "9. PERCA A VEZ",
+      "10. Meu ingrediente vegetal é seco e moído.",
+      "11. Esse ingrediente é a erva-mate.",
+      "12. Meu sabor costuma ser amargo.",
+      "13. Tenho parentes como o tereré, servido frio.",
+      "14. Sou muito popular no Sul do Brasil.",
+      "15. Também sou consumido no Uruguai e na Argentina.",
+      "16. Gaúchos são fortemente associados a mim.",
+      "17. Passar a cuia faz parte de minha tradição social.",
+      "18. Não sou normalmente servido em xícara.",
+      "19. Meu nome começa com a mesma sílaba que inicia a palavra chinelo.",
+      "20. Sou o chimarrão."
+    ]
+  },
+  {
+    "categoria": "Ano",
+    "resposta": "1889",
+    "respostas_alternativas": [
+      "Mil oitocentos e oitenta e nove"
+    ],
+    "dicas": [
+      "1. A Torre Eiffel foi inaugurada durante uma exposição universal.",
+      "2. Vincent van Gogh pintou A Noite Estrelada.",
+      "3. A empresa que se tornaria Nintendo foi fundada no Japão.",
+      "4. O Moulin Rouge abriu suas portas em Paris.",
+      "5. O século XIX aproximava-se de sua última década.",
+      "6. O Brasil ainda começou o período como monarquia.",
+      "7. Pedro II era o chefe de Estado brasileiro.",
+      "8. A escravidão havia sido abolida no país pouco antes.",
+      "9. PERCA A VEZ",
+      "10. Oficiais militares organizaram um movimento no Rio de Janeiro.",
+      "11. Marechal Deodoro da Fonseca liderou esse movimento.",
+      "12. O gabinete do Visconde de Ouro Preto foi derrubado.",
+      "13. A família imperial deixou o país.",
+      "14. Uma nova bandeira nacional foi criada.",
+      "15. A frase Ordem e Progresso passou a aparecer nela.",
+      "16. O Brasil deixou de ser um império.",
+      "17. A República foi proclamada em 15 de novembro.",
+      "18. Deodoro tornou-se chefe do governo provisório.",
+      "19. Começou a Primeira República brasileira.",
+      "20. Foi o ano da Proclamação da República no Brasil."
+    ]
+  },
+  {
+    "categoria": "Ano",
+    "resposta": "1922",
+    "respostas_alternativas": [
+      "Mil novecentos e vinte e dois"
+    ],
+    "dicas": [
+      "1. A tumba de Tutancâmon foi descoberta no Egito.",
+      "2. A BBC iniciou transmissões regulares de rádio.",
+      "3. Benito Mussolini liderou a Marcha sobre Roma.",
+      "4. James Joyce publicou Ulisses.",
+      "5. O Império Otomano chegou oficialmente ao fim.",
+      "6. O Brasil comemorou cem anos de independência.",
+      "7. Uma grande exposição internacional ocorreu no Rio de Janeiro.",
+      "8. O Forte de Copacabana foi palco de uma revolta militar.",
+      "9. AVANCE 2 CASAS",
+      "10. O movimento tenentista ganhou projeção.",
+      "11. Artistas reuniram-se no Theatro Municipal de São Paulo.",
+      "12. Mário de Andrade participou dessas apresentações.",
+      "13. Oswald de Andrade e Anita Malfatti também estiveram envolvidos.",
+      "14. Houve música, poesia, palestras e exposição de artes.",
+      "15. Parte do público reagiu com vaias.",
+      "16. O evento questionou padrões acadêmicos tradicionais.",
+      "17. A Semana de Arte Moderna tornou-se um marco cultural.",
+      "18. O modernismo brasileiro ganhou força.",
+      "19. Heitor Villa-Lobos apresentou obras no evento.",
+      "20. Foi o ano da Semana de Arte Moderna de São Paulo."
+    ]
+  },
+  {
+    "categoria": "Ano",
+    "resposta": "1958",
+    "respostas_alternativas": [
+      "Mil novecentos e cinquenta e oito"
+    ],
+    "dicas": [
+      "1. A NASA foi criada nos Estados Unidos.",
+      "2. O satélite Explorer 1 entrou em órbita.",
+      "3. Charles de Gaulle voltou ao poder na França.",
+      "4. O símbolo da paz foi criado para uma campanha britânica.",
+      "5. A música Chega de Saudade ajudou a apresentar um novo estilo brasileiro.",
+      "6. João Gilberto foi uma figura central nesse movimento.",
+      "7. A Copa do Mundo foi realizada na Suécia.",
+      "8. Um jovem jogador brasileiro tinha apenas 17 anos.",
+      "9. PERCA A VEZ",
+      "10. Esse jogador marcou três gols em uma semifinal.",
+      "11. Brasil e Suécia disputaram a final.",
+      "12. A seleção brasileira venceu por 5 a 2.",
+      "13. Pelé marcou duas vezes na decisão.",
+      "14. Garrincha também brilhou no torneio.",
+      "15. Didi foi eleito um dos grandes nomes da competição.",
+      "16. O Brasil usou uniforme azul na final.",
+      "17. A seleção conquistou seu primeiro título mundial.",
+      "18. A taça foi erguida pela primeira vez fora do continente americano.",
+      "19. A bossa nova e o futebol marcaram o Brasil.",
+      "20. Foi o ano do primeiro título mundial da seleção brasileira."
+    ]
+  },
+  {
+    "categoria": "Ano",
+    "resposta": "1960",
+    "respostas_alternativas": [
+      "Mil novecentos e sessenta"
+    ],
+    "dicas": [
+      "1. Os Jogos Olímpicos foram realizados em Roma.",
+      "2. Cassius Clay conquistou ouro no boxe olímpico.",
+      "3. John F. Kennedy venceu a eleição presidencial norte-americana.",
+      "4. Dezessete países africanos conquistaram independência.",
+      "5. Um avião espião U-2 foi derrubado sobre a União Soviética.",
+      "6. Alfred Hitchcock lançou Psicose.",
+      "7. A banda que se tornaria Beatles adotou seu nome mais famoso.",
+      "8. O Brasil era governado por Juscelino Kubitschek.",
+      "9. AVANCE 2 CASAS",
+      "10. Um grande projeto urbanístico foi concluído no Planalto Central.",
+      "11. Lúcio Costa desenhou o plano da nova cidade.",
+      "12. Oscar Niemeyer projetou muitos edifícios públicos.",
+      "13. Trabalhadores conhecidos como candangos participaram da construção.",
+      "14. A nova cidade foi inaugurada em 21 de abril.",
+      "15. A sede do governo deixou o Rio de Janeiro.",
+      "16. Brasília tornou-se capital federal.",
+      "17. O Palácio da Alvorada já fazia parte da paisagem.",
+      "18. O país ganhou uma capital planejada no interior.",
+      "19. O lema cinquenta anos em cinco marcou o período.",
+      "20. Foi o ano da inauguração de Brasília."
+    ]
+  },
+  {
+    "categoria": "Ano",
+    "resposta": "1992",
+    "respostas_alternativas": [
+      "Mil novecentos e noventa e dois"
+    ],
+    "dicas": [
+      "1. Os Jogos Olímpicos foram realizados em Barcelona.",
+      "2. O chamado Dream Team venceu o basquete olímpico.",
+      "3. O Tratado de Maastricht foi assinado.",
+      "4. A guerra da Bósnia começou.",
+      "5. O filme Aladdin chegou aos cinemas.",
+      "6. A primeira mensagem SMS foi enviada.",
+      "7. Uma conferência ambiental reuniu líderes no Rio de Janeiro.",
+      "8. Esse encontro ficou conhecido como Rio-92 ou Eco-92.",
+      "9. PERCA A VEZ",
+      "10. O Brasil enfrentava inflação elevada.",
+      "11. Denúncias de corrupção atingiram o governo federal.",
+      "12. Pedro Collor fez acusações contra o próprio irmão.",
+      "13. Jovens pintaram o rosto em manifestações.",
+      "14. Eles ficaram conhecidos como caras-pintadas.",
+      "15. A Câmara autorizou um processo contra o presidente.",
+      "16. Fernando Collor foi afastado.",
+      "17. Itamar Franco assumiu a Presidência.",
+      "18. O Senado concluiu um processo de impeachment.",
+      "19. Foi o primeiro impeachment presidencial da Nova República.",
+      "20. Foi o ano da Rio-92 e da queda de Fernando Collor."
+    ]
+  },
+  {
+    "categoria": "Ano",
+    "resposta": "2013",
+    "respostas_alternativas": [
+      "Dois mil e treze"
+    ],
+    "dicas": [
+      "1. O papa Francisco foi eleito.",
+      "2. Edward Snowden revelou programas de vigilância digital.",
+      "3. O filme Frozen chegou aos cinemas.",
+      "4. PlayStation 4 e Xbox One foram lançados.",
+      "5. O asteroide de Chelyabinsk explodiu sobre a Rússia.",
+      "6. Nelson Mandela morreu.",
+      "7. A Copa das Confederações foi realizada no Brasil.",
+      "8. A seleção brasileira venceu a Espanha na final.",
+      "9. AVANCE 2 CASAS",
+      "10. Um aumento nas tarifas de transporte gerou protestos em São Paulo.",
+      "11. As manifestações espalharam-se por muitas cidades.",
+      "12. A frase não é só pelos vinte centavos ganhou destaque.",
+      "13. Milhões de pessoas foram às ruas em junho.",
+      "14. Diferentes pautas passaram a fazer parte dos atos.",
+      "15. O Congresso Nacional foi cercado por manifestantes.",
+      "16. O país preparava-se para receber uma Copa do Mundo.",
+      "17. A Jornada Mundial da Juventude ocorreu no Rio de Janeiro.",
+      "18. O papa visitou o Brasil durante o evento.",
+      "19. As jornadas de junho marcaram a política brasileira.",
+      "20. Foi o ano dos grandes protestos de junho no Brasil."
+    ]
+  },
+  {
+    "categoria": "Ano",
+    "resposta": "1984",
+    "respostas_alternativas": [
+      "Mil novecentos e oitenta e quatro"
+    ],
+    "dicas": [
+      "1. Os Jogos Olímpicos foram realizados em Los Angeles.",
+      "2. O Macintosh foi apresentado pela Apple.",
+      "3. O filme Os Caça-Fantasmas chegou aos cinemas.",
+      "4. O primeiro longa da franquia O Exterminador do Futuro foi lançado.",
+      "5. Diego Maradona transferiu-se para o Napoli.",
+      "6. A estação espacial soviética Salyut 7 permanecia em operação.",
+      "7. Ayrton Senna estreou na Fórmula 1.",
+      "8. Ele conquistou um pódio sob chuva em Mônaco.",
+      "9. PERCA A VEZ",
+      "10. O Brasil ainda vivia sob regime militar.",
+      "11. Uma campanha popular defendia eleições presidenciais diretas.",
+      "12. Comícios reuniram multidões em várias capitais.",
+      "13. A Praça da Sé recebeu uma grande manifestação.",
+      "14. O comício da Candelária também entrou para a história.",
+      "15. A emenda Dante de Oliveira foi votada no Congresso.",
+      "16. Ela não alcançou os votos necessários.",
+      "17. Mesmo derrotada, a campanha acelerou a redemocratização.",
+      "18. O movimento ficou conhecido como Diretas Já.",
+      "19. Tancredo Neves seria eleito indiretamente no período seguinte.",
+      "20. Foi o ano dos maiores comícios das Diretas Já."
+    ]
+  }
+]
