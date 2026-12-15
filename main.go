@@ -397,6 +397,7 @@ func main() {
 	http.Handle("/static/", http.StripPrefix("/static/", fs))
 	http.HandleFunc("/ws", handleWebSocket)
 	http.HandleFunc("/dusic/ws", handleDusicWebSocket)
+	http.HandleFunc("/perfili-du/ws", handlePerfilWebSocket)
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "text/plain; charset=utf-8")
 		w.WriteHeader(http.StatusOK)
@@ -410,6 +411,8 @@ func main() {
 			http.ServeFile(w, r, "static/index.html")
 		case "/dusic", "/dusic/":
 			http.ServeFile(w, r, "static/dusic.html")
+		case "/perfili-du", "/perfili-du/":
+			http.ServeFile(w, r, "static/perfili-du.html")
 		default:
 			http.NotFound(w, r)
 		}
@@ -420,7 +423,8 @@ func main() {
 		port = "8080"
 	}
 	go runExpiryTicker()
-	log.Printf("Tier Du + Dusic rodando em http://localhost:%s", port)
+	go runPerfilExpiryTicker()
+	log.Printf("Tier Du + Dusic + PerfiliDu rodando em http://localhost:%s", port)
 	log.Fatal(http.ListenAndServe(":"+port, nil))
 }
 

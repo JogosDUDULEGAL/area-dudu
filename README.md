@@ -1,6 +1,6 @@
-# Tier Du + Dusic
+# Tier Du + Dusic + PerfiliDu
 
-Dois jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
+Três jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
 
 ## Rodar localmente
 
@@ -13,6 +13,17 @@ Acesse `http://localhost:8080`. O portal permite escolher entre:
 
 - `http://localhost:8080/tier-du`: o Tier Du original.
 - `http://localhost:8080/dusic`: o jogo musical de adivinhar anos.
+- `http://localhost:8080/perfili-du`: o jogo de dedução por dicas com tabuleiro online.
+
+## PerfiliDu
+
+Salas para 2 a 10 pessoas. Cada participante escolhe uma cor e um animal exclusivos, lê as regras e joga um dado animado por quatro segundos para definir a ordem. O maior resultado começa; empates respeitam a ordem de entrada na sala.
+
+Cada carta pertence a Pessoa, Lugar, Coisa ou Ano e possui 20 dicas. Em cada rodada, um jogador é o mediador e os demais escolhem dicas em sequência. Quem acerta avança pelo número de dicas que sobraram, enquanto o mediador avança pelas dicas reveladas. Instruções de avanço e perda da vez são aplicadas automaticamente.
+
+O tabuleiro possui 40 casas. Ao cair por pontuação em uma casa `?`, o jogador recebe uma carta-bônus: pode pedir até cinco dicas e fazer um único palpite, valendo 10, 8, 6, 4 ou 2 casas. Vence quem alcançar a casa 40.
+
+O baralho possui 120 cartas: as 60 cartas originais fornecidas para o projeto e 60 cartas novas, mantendo 30 cartas completas em cada categoria. O anfitrião pode expulsar pessoas no lobby e todos podem sair da partida pelo botão compacto no topo.
 
 ## Dusic
 
