@@ -16,7 +16,7 @@ Acesse `http://localhost:8080`. O portal permite escolher entre:
 
 ## Dusic
 
-Cada jogador escolhe nickname e uma cor exclusiva de alfinete. A partida tem sete músicas únicas sorteadas da base local de 2.160 faixas. Em cada rodada, todos veem título e artista, avançam juntos, enviam um ano e conferem o resultado.
+Cada jogador escolhe nickname e um alfinete exclusivo. Salas com até 10 pessoas usam uma cor; de 11 a 20 usam duas, de 21 a 30 usam três e de 31 a 39 usam quatro cores dentro do mesmo alfinete. A partida tem sete músicas únicas sorteadas da base local de 2.160 faixas.
 
 Um acerto exato vale 100 pontos. Cada ano de diferença reduz 10 pontos, com mínimo de zero. Depois da sétima rodada, o jogo exibe o ranking, o campeão e uma linha do tempo visual de todos os palpites.
 
@@ -26,7 +26,7 @@ A credencial da sala fica salva no navegador. Sair da aba para ouvir ou pesquisa
 
 - Rankings: S, A, B, C, E (azul) e F (roxo).
 - Três temas por partida, escolhidos aleatoriamente entre os temas cadastrados; o tema atual é excluído do próximo sorteio.
-- Respostas: 120 segundos (2:00). Poderes: até 15 segundos; se todos os jogadores que poderiam agir já gastaram o poder, essa etapa é pulada imediatamente. Resumo dos poderes: 10 segundos ou avanço pelo host.
+- Respostas: 120 segundos (2:00). Poderes: até 20 segundos; se todos os jogadores que poderiam agir já gastaram o poder, essa etapa é pulada imediatamente. Resumo dos poderes: 10 segundos ou avanço pelo host.
 - Antes de cada rodada, selecione um dos cinco temas e use “Confirmar voto”. As escolhas e contagens dos outros jogadores ficam ocultas. Enquanto a votação estiver aberta, “Editar voto” retira sua confirmação; escolha novamente e confirme para participar da decisão. A rodada começa quando todos os jogadores conectados confirmam. O mais votado vence; empates são sorteados entre os empatados.
 - Cada letra é sorteada independentemente para cada jogador. Todos devem confirmar a tela de instruções antes da partida.
 - Na revisão, é possível curtir respostas de outras pessoas. O resultado final mostra as rodadas, pontos das respostas, curtidas e contribuição individual dos poderes.

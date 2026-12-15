@@ -563,7 +563,7 @@ func (r *Room) JudgePlace(judgeID string, tier Tier) bool {
 	// O autor da resposta não participa da decisão.
 	r.Players[entry.PlayerID].powerChosen = true
 	r.Phase = PhasePower
-	r.TimerEnd = time.Now().Add(15 * time.Second)
+	r.TimerEnd = time.Now().Add(20 * time.Second)
 	if r.allPowersLocked() {
     	r.applyPowersLocked()
 	}

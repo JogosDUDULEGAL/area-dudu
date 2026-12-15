@@ -685,7 +685,7 @@ function renderState(d) {
  renderLobby(d.players||[],d.canStart);
  if(d.phase==='lobby') {showScreen('lobby'); return;}
  showScreen('game');
- if(d.phase==='power' && d.round===1 && !tutorials.power) renderMiniTutorial('power',d);
+ if(d.phase==='power' && d.round===1 && !tutorials.power && !d.iAmTarget && !d.myUsedPower && !d.myPowerChosen) renderMiniTutorial('power',d);
  else if(d.phase==='review' && d.round===1 && !tutorials.likes) renderMiniTutorial('likes',d);
  else ({instructions:renderInstructions,themeVote:renderThemeVote,answering:renderAnswering,discussing:renderDiscussing,power:renderPower,changes:renderChanges,review:renderReview,final:renderFinal}[d.phase]||(()=>{}))(d);
  document.getElementById('gameContent').insertAdjacentHTML('afterbegin',`<button class="kick" onclick="leaveGame()">Sair da partida</button>`);
@@ -828,7 +828,13 @@ function dismissTutorial(kind) {
 }
 function renderInstructions(d) {
  document.getElementById('gameContent').innerHTML=`
- <section class="rules-intro"><div class="round-label">Um time · Três rodadas</div><h1>Como jogar 🎮</h1><p>Escolham um tema, escrevam uma resposta que combine com sua letra secreta e conversem para colocá-la no tier certo. Quanto mais perto da letra original, mais pontos o grupo ganha.</p></section>
+ <section class="rules-intro"><div class="round-label">Um time · Três rodadas</div><h1>Como jogar 🎮</h1></section>
+ <div class="rules-grid">
+  <section class="rules-card"><h2>Escolham o tema</h2><p>Todos votam no assunto da rodada. O mais escolhido vira o tema das respostas.</p></section>
+  <section class="rules-card"><h2>Descubram sua letra</h2><p>Cada pessoa recebe uma letra secreta e escreve uma resposta que combine com aquele tier.</p></section>
+  <section class="rules-card"><h2>Conversem em grupo</h2><p>Leiam cada resposta, discutam onde ela deveria ficar e deixem o líder registrar o consenso.</p></section>
+  <section class="rules-card"><h2>Somem pontos juntos</h2><p>Quanto mais perto a escolha do grupo ficar da letra original, maior será a pontuação do time.</p></section>
+ </div>
  <p class="rules-ready">${d.readyCount||0} de ${d.connectedCount||0} jogadores prontos</p>
  <button class="btn btn-primary" ${d.ready?'disabled':''} onclick="send('ready')">${d.ready?'Aguardando os jogadores':'Prosseguir com o jogo'}</button>`;
 }

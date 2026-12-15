@@ -33,7 +33,7 @@ func TestEligiblePlayerRetainsPowerDecision(t *testing.T) {
 		if id != entry.PlayerID && actor == "" { actor = id } else { player.UsedPower = true }
 	}
 	room.JudgePlace(judge, TierB)
-	if room.Phase != PhasePower || time.Until(room.TimerEnd) < 14*time.Second { t.Fatal("eligible player's decision was skipped") }
+	if room.Phase != PhasePower || time.Until(room.TimerEnd) < 19*time.Second { t.Fatal("eligible player's decision was skipped") }
 	room.SubmitPower(actor, 1)
 	if room.Phase != PhaseChanges || entry.Placed != TierA || len(room.Changes) != 1 { t.Fatal("power result summary lost") }
 }

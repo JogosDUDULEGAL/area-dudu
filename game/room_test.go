@@ -60,7 +60,7 @@ func TestPowersCancelAtEveryTier(t *testing.T) {
 			if !r.JudgePlace(judge, tier) {
 				t.Fatal("judge failed")
 			}
-			if left := time.Until(r.TimerEnd); left < 14*time.Second || left > 15*time.Second {
+			if left := time.Until(r.TimerEnd); left < 19*time.Second || left > 20*time.Second {
 				t.Fatal(left)
 			}
 			choice := 1
