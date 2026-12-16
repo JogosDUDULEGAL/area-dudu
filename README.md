@@ -1,4 +1,4 @@
-# Área Dudu — Tier Du, Dusic, PerfiliDu e PalavriaDu
+# Área Dudu — Tier Du, Dusic, PerDufil, PalavriaDu e EscalaDu
 
 ## PalavriaDu
 
@@ -19,9 +19,9 @@ Acesse `http://localhost:8080`. O portal permite escolher entre:
 
 - `http://localhost:8080/tier-du`: o Tier Du original.
 - `http://localhost:8080/dusic`: o jogo musical de adivinhar anos.
-- `http://localhost:8080/perfili-du`: o jogo de dedução por dicas com tabuleiro online.
+- `http://localhost:8080/perdufil`: o jogo de dedução por dicas com tabuleiro online.
 
-## PerfiliDu
+## PerDufil
 
 Salas para 2 a 10 pessoas. Cada participante escolhe uma cor e um animal exclusivos, lê as regras e joga um dado animado por 2,5 segundos; o resultado fica visível por mais 1 segundo antes da próxima pessoa. O maior resultado começa; empates respeitam a ordem de entrada na sala.
 

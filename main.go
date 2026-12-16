@@ -398,7 +398,9 @@ func main() {
 	http.HandleFunc("/ws", handleWebSocket)
 	http.HandleFunc("/dusic/ws", handleDusicWebSocket)
 	http.HandleFunc("/perfili-du/ws", handlePerfilWebSocket)
+	http.HandleFunc("/perdufil/ws", handlePerfilWebSocket)
 	http.HandleFunc("/palavriadu/ws", handlePalavriaWebSocket)
+	http.HandleFunc("/escaladu/ws", handleEscalaWebSocket)
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "text/plain; charset=utf-8")
 		w.WriteHeader(http.StatusOK)
@@ -413,9 +415,13 @@ func main() {
 		case "/dusic", "/dusic/":
 			http.ServeFile(w, r, "static/dusic.html")
 		case "/perfili-du", "/perfili-du/":
+			http.Redirect(w, r, "/perdufil", http.StatusPermanentRedirect)
+		case "/perdufil", "/perdufil/":
 			http.ServeFile(w, r, "static/perfili-du.html")
 		case "/palavriadu", "/palavriadu/":
 			http.ServeFile(w, r, "static/palavriadu.html")
+		case "/escaladu", "/escaladu/":
+			http.ServeFile(w, r, "static/escaladu.html")
 		default:
 			http.NotFound(w, r)
 		}
@@ -428,6 +434,7 @@ func main() {
 	go runExpiryTicker()
 	go runPerfilExpiryTicker()
 	go runPalavriaExpiryTicker()
+	go runEscalaExpiryTicker()
 	log.Printf("Área Dudu rodando em http://localhost:%s", port)
 	log.Fatal(http.ListenAndServe(":"+port, nil))
 }

@@ -54,7 +54,7 @@ func broadcastPerfilView(room *perfil.Room) {
 		}
 		if view := room.ViewForPlayer(id); view != nil {
 			if err := writeJSON(conn, view); err != nil {
-				log.Printf("perfilidu: erro ao atualizar %s: %v", id, err)
+				log.Printf("perdufil: erro ao atualizar %s: %v", id, err)
 			}
 		}
 	}
@@ -67,7 +67,7 @@ func perfilError(conn *websocket.Conn, code string) {
 func handlePerfilWebSocket(w http.ResponseWriter, r *http.Request) {
 	conn, err := upgrader.Upgrade(w, r, nil)
 	if err != nil {
-		log.Printf("perfilidu: upgrade error: %v", err)
+		log.Printf("perdufil: upgrade error: %v", err)
 		return
 	}
 	conn.SetReadLimit(4096)

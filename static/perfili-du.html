@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#ffd928">
-  <title>PerfiliDu · Descubra em 20 dicas</title>
+  <title>PerDufil · Descubra em 20 dicas</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap');
     :root{--yellow:#ffd928;--yellow-deep:#f2b90b;--ink:#292314;--paper:#fffdf4;--paper2:#fff4ba;--theme:#ff7a45;--theme2:#ef476f;--soft:#fff8d7;--line:#2f291b;--muted:#756d5d;--shadow:0 18px 0 #352d1b12,0 26px 70px #6b4c0024}
@@ -33,12 +33,12 @@
   <div class="doodles" aria-hidden="true"><span class="doodle d1">✦</span><span class="doodle d2">💡</span><span class="doodle d3">〰</span><span class="doodle d4">?</span><span class="doodle d5">★</span></div>
   <div id="connection" class="status" role="status"></div>
   <main class="shell">
-    <nav class="topbar"><a class="brand" href="/"><span class="brand-logo">?</span>PerfiliDu</a><div id="navActions" class="nav-actions"><a class="nav-link" href="/">Outros jogos</a></div></nav>
+    <nav class="topbar"><a class="brand" href="/"><span class="brand-logo">?</span>PerDufil</a><div id="navActions" class="nav-actions"><a class="nav-link" href="/">Outros jogos</a></div></nav>
     <section id="app"></section>
   </main>
   <script>
   const app=document.getElementById('app'),statusEl=document.getElementById('connection'),navActions=document.getElementById('navActions');
-  const STORE='perfilidu-session-v1',WS_URL=`${location.protocol==='https:'?'wss':'ws'}://${location.host}/perfili-du/ws`;
+  const STORE='perdufil-session-v1',WS_URL=`${location.protocol==='https:'?'wss':'ws'}://${location.host}/perdufil/ws`;
   const animalEmoji={raposa:'🦊',panda:'🐼',leao:'🦁',sapo:'🐸',tartaruga:'🐢',golfinho:'🐬',coruja:'🦉',coelho:'🐰',gato:'🐱',urso:'🐻'};
   const categoryIcon={Pessoa:'👤',Lugar:'📍',Coisa:'💡',Ano:'📅'};
   let ws=null,state=null,session=readSession(),manualClose=false,leaving=false,reconnectTimer=null,profileDraft={color:'',animal:''},profileKey='',dieTimer=null;
@@ -49,13 +49,13 @@
   function send(type,data={}){if(ws?.readyState===WebSocket.OPEN)ws.send(JSON.stringify({type,data}))}
   function openSocket(join){manualClose=false;leaving=false;clearTimeout(reconnectTimer);if(ws&&[0,1].includes(ws.readyState))ws.close();connection('Conectando…');const socket=new WebSocket(WS_URL);ws=socket;
     socket.onopen=()=>socket.send(JSON.stringify({type:'join',data:join}));
-    socket.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch{return}if(m.error){handleError(m.error);return}if(m.type==='joined'){saveSession({code:m.code,token:m.token,name:m.name});history.replaceState(null,'',`/perfili-du?code=${m.code}`);connection('Sala conectada','good');return}if(m.type==='pong')return;if(m.type==='sessionReplaced'){manualClose=true;saveSession(null);connection('Sessão aberta em outra aba','bad');return}applyState(m)};
+    socket.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch{return}if(m.error){handleError(m.error);return}if(m.type==='joined'){saveSession({code:m.code,token:m.token,name:m.name});history.replaceState(null,'',`/perdufil?code=${m.code}`);connection('Sala conectada','good');return}if(m.type==='pong')return;if(m.type==='sessionReplaced'){manualClose=true;saveSession(null);connection('Sessão aberta em outra aba','bad');return}applyState(m)};
     socket.onclose=()=>{if(ws!==socket)return;if(!manualClose&&session?.token){connection('Reconectando à sala…','bad');reconnectTimer=setTimeout(()=>openSocket({code:session.code,token:session.token,name:session.name}),1400)}};
   }
   const errors={nome_invalido:'Digite um nome de até 20 caracteres.',nome_duplicado:'Esse nome já está em uso.',sala_nao_encontrada:'Sala não encontrada.',partida_em_andamento:'Essa partida já começou.',sessao_expirada:'Sua sessão expirou. Entre novamente.',cor_em_uso:'Essa cor já tem dono.',cor_invalida:'Escolha uma cor disponível.',animal_em_uso:'Esse animal já tem dono.',animal_invalido:'Escolha um animal disponível.',sala_cheia:'A sala já tem 10 jogadores.',removido:'O anfitrião removeu você da sala.'};
   function handleError(code){const text=errors[code]||'Não foi possível concluir essa ação.';connection(text,'bad');const el=document.getElementById('error');if(el)el.textContent=text;if(['sessao_expirada','removido'].includes(code)){manualClose=true;saveSession(null);state=null;setTimeout(renderEntry,450)}}
   function nav(){navActions.innerHTML=state?`<button class="leave" data-leave><span>Sair da partida</span></button>`:`<a class="nav-link" href="/">Outros jogos</a>`;if(state)document.querySelector('[data-leave]').onclick=leaveRoom}
-  function leaveRoom(){if(leaving||!confirm('Sair desta partida e liberar seu peão?'))return;leaving=true;manualClose=true;const socket=ws;ws=null;clearTimeout(reconnectTimer);if(socket?.readyState===WebSocket.OPEN)socket.send(JSON.stringify({type:'leave',data:{}}));saveSession(null);state=null;history.replaceState(null,'','/perfili-du');statusEl.className='status';renderEntry();setTimeout(()=>socket?.close(),80)}
+  function leaveRoom(){if(leaving||!confirm('Sair desta partida e liberar seu peão?'))return;leaving=true;manualClose=true;const socket=ws;ws=null;clearTimeout(reconnectTimer);if(socket?.readyState===WebSocket.OPEN)socket.send(JSON.stringify({type:'leave',data:{}}));saveSession(null);state=null;history.replaceState(null,'','/perdufil');statusEl.className='status';renderEntry();setTimeout(()=>socket?.close(),80)}
   function renderEntry(){state=null;nav();const invited=new URLSearchParams(location.search).get('code')||'';app.innerHTML=`<section class="panel"><div class="entry-art"><div><div class="kicker">20 dicas · 1 grande descoberta</div><h1>Quem sou eu? <span class="scribble">Descubra!</span></h1><p class="lead">Escolha uma dica, arrisque seu palpite e leve seu animal até o fim de um tabuleiro cheio de surpresas.</p></div><div class="mascot-stack" aria-hidden="true"><span class="mascot">🦊</span><span class="mascot">🐼</span><span class="mascot">🦉</span></div></div><div class="form-card"><div class="field"><label for="name">Seu nome</label><input id="name" maxlength="20" autocomplete="nickname" placeholder="Como a turma vai te chamar?"></div><div class="join-grid"><div class="field"><label for="code">Código da sala</label><input id="code" maxlength="4" value="${esc(invited)}" autocapitalize="characters" placeholder="ABCD"></div><button id="join" class="btn">Entrar na sala</button><button id="create" class="btn secondary">Criar sala</button></div><div id="error" class="error" aria-live="polite"></div></div></section>`;const go=create=>{const name=document.getElementById('name').value.trim(),code=create?'':document.getElementById('code').value.trim().toUpperCase();if(!name||(!create&&code.length!==4)){document.getElementById('error').textContent='Preencha seu nome e um código válido.';return}openSocket({name,code})};document.getElementById('create').onclick=()=>go(true);document.getElementById('join').onclick=()=>go(false);document.getElementById('code').oninput=e=>e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,4);document.getElementById('name').focus()}
   function mine(){return state?.players.find(p=>p.id===state.myID)||{}}
   function player(id){return state?.players.find(p=>p.id===id)||{}}
