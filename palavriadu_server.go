@@ -159,6 +159,10 @@ func handlePalavriaWebSocket(w http.ResponseWriter, req *http.Request) {
 			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.SubmitAnswer(playerID, d.Text) {
 				broadcastPalavria(room)
 			}
+		case "editAnswer":
+			if room != nil && room.EditAnswer(playerID) {
+				broadcastPalavria(room)
+			}
 		case "vote":
 			var d struct {
 				OptionID string `json:"optionId"`
@@ -173,8 +177,8 @@ func handlePalavriaWebSocket(w http.ResponseWriter, req *http.Request) {
 			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.ExactVote(playerID, d.PlayerID) {
 				broadcastPalavria(room)
 			}
-		case "continue":
-			if room != nil && room.Continue(playerID) {
+		case "revealAnswer":
+			if room != nil && room.RevealAnswer(playerID) {
 				broadcastPalavria(room)
 			}
 		case "leave":

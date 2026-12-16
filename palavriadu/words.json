@@ -4,35 +4,42 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "ato de abafar"
-  },
-  {
-    "word": "Abalamento",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que abalo"
+    "definition": "Ato de abafar"
   },
   {
     "word": "Abastar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Sêr bastante"
+    "definition": "Ser bastante"
   },
   {
-    "word": "Acachapar",
+    "word": "Abrunho",
     "classes": [
-      "Verbo"
+      "Substantivo"
     ],
-    "definition": "O mesmo que acaçapar"
+    "definition": "Fruto do abrunheiro semelhante a uma pequena ameixa azulada"
+  },
+  {
+    "word": "Abscôndito",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Mantido escondido ou colocado em um lugar difícil de encontrar"
+  },
+  {
+    "word": "Abulia",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Falta de vontade que impede uma pessoa de tomar decisões ou agir"
   },
   {
     "word": "Acanular",
     "classes": [
       "Verbo"
     ],
-    "definition": "Dar fórma de cana ou de cânula"
+    "definition": "Dar forma de cana ou de cânula"
   },
   {
     "word": "Acari",
@@ -42,11 +49,18 @@
     "definition": "Bichinho, que se cria no queijo, na farinha e na cera"
   },
   {
-    "word": "Acarrear",
+    "word": "Acendrar",
     "classes": [
       "Verbo"
     ],
-    "definition": "O mesmo que carrear. Occasionar, causar"
+    "definition": "Purificar uma substância ou aperfeiçoar uma qualidade até o grau máximo"
+  },
+  {
+    "word": "Acídia",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Desânimo profundo acompanhado de indiferença e falta de iniciativa"
   },
   {
     "word": "Aconchegado",
@@ -63,11 +77,18 @@
     "definition": "Preparar, dispor"
   },
   {
+    "word": "Acrasia",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Falta de domínio próprio que leva alguém a agir contra o que considera melhor"
+  },
+  {
     "word": "Acrescido",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquillo que acresceu. Annexo, accessório. Dependência"
+    "definition": "Aquilo que acresceu. anexo, acessório. Dependência"
   },
   {
     "word": "Acrimoniar",
@@ -81,7 +102,14 @@
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que vai ao lado; que acompanha para refôrço ou por luxo"
+    "definition": "Que vai ao lado; que acompanha para reforço ou por luxo"
+  },
+  {
+    "word": "Aduela",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Cada uma das peças curvas de madeira que formam o corpo de um barril"
   },
   {
     "word": "Aeração",
@@ -95,7 +123,7 @@
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que se póde aferir"
+    "definition": "Que se pode aferir"
   },
   {
     "word": "Afrontar",
@@ -109,14 +137,14 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "ato de agarrar"
+    "definition": "Ato de agarrar"
   },
   {
     "word": "Agatinhar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Subir, trepando com difficuldade"
+    "definition": "Subir, trepando com dificuldade"
   },
   {
     "word": "Aiar",
@@ -126,11 +154,11 @@
     "definition": "O ato de dar ais de agonia"
   },
   {
-    "word": "Alavercar",
+    "word": "Alcatruz",
     "classes": [
-      "Verbo"
+      "Substantivo"
     ],
-    "definition": "Altercar?"
+    "definition": "Vaso preso a uma roda para tirar água de poços e noras"
   },
   {
     "word": "Aldravar",
@@ -140,25 +168,32 @@
     "definition": "Tocar na aldrava para chamar"
   },
   {
-    "word": "Alembrar",
+    "word": "Alféloa",
     "classes": [
-      "Verbo"
+      "Substantivo"
     ],
-    "definition": "O mesmo que lembrar"
+    "definition": "Massa de açúcar ou melaço levada ao ponto para fazer doces"
+  },
+  {
+    "word": "Algar",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Cavidade natural profunda aberta na terra ou em uma rocha"
   },
   {
     "word": "Algozar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Praticar actos de algoz; fazer morticínio"
+    "definition": "Praticar atos de algoz; fazer morticínio"
   },
   {
     "word": "Aliado",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que entrou numa aliança"
+    "definition": "Aquele que entrou numa aliança"
   },
   {
     "word": "Aliás",
@@ -168,11 +203,11 @@
     "definition": "Outro lugar"
   },
   {
-    "word": "Alpargata",
+    "word": "Almotolia",
     "classes": [
       "Substantivo"
     ],
-    "definition": "O mesmo que alparca"
+    "definition": "Vasilha de bico comprido usada para colocar óleo em peças e mecanismos"
   },
   {
     "word": "Aluir",
@@ -182,20 +217,6 @@
     "definition": "Dobrar-se, vergar"
   },
   {
-    "word": "Aluminar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que alumiar^1"
-  },
-  {
-    "word": "Alvalar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "Oppor vallado a, oppor-se a?"
-  },
-  {
     "word": "Alveitarar",
     "classes": [
       "Verbo"
@@ -203,11 +224,11 @@
     "definition": "Remediar, mondar, emendar"
   },
   {
-    "word": "Alvorar",
+    "word": "Alvíssaras",
     "classes": [
-      "Verbo"
+      "Substantivo"
     ],
-    "definition": "O mesmo que alvorejar"
+    "definition": "Recompensa dada a quem traz uma notícia muito esperada ou feliz"
   },
   {
     "word": "Amassado",
@@ -228,7 +249,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Dar côr de melaço a. Tornar doce, adocicar"
+    "definition": "Dar cor de melaço a. Tornar doce, adocicar"
   },
   {
     "word": "Amistar",
@@ -245,25 +266,32 @@
     "definition": "Elevar-se como montanha. Avolumar-se"
   },
   {
-    "word": "Amortificar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que amortecer"
-  },
-  {
     "word": "Amparável",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que dá amparo. Que proporciona bôa fortuna"
+    "definition": "Que dá amparo. Que proporciona boa fortuna"
+  },
+  {
+    "word": "Anátema",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Condenação solene lançada contra uma pessoa ou uma ideia"
+  },
+  {
+    "word": "Anódino",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que não causa dor, dano ou impressão marcante"
   },
   {
     "word": "Antedizer",
     "classes": [
       "Verbo"
     ],
-    "definition": "Prognosticar. Annunciar. Predizer"
+    "definition": "Prognosticar. anunciar. Predizer"
   },
   {
     "word": "Antiquário",
@@ -284,7 +312,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Sêr padroeiro de"
+    "definition": "Ser padroeiro de"
   },
   {
     "word": "Apatifar",
@@ -294,11 +322,26 @@
     "definition": "Tornar patife, desprezível, reles"
   },
   {
-    "word": "Apender",
+    "word": "Apedeuta",
     "classes": [
-      "Verbo"
+      "Substantivo",
+      "Adjetivo"
     ],
-    "definition": "O mesmo que apensar"
+    "definition": "Pessoa sem instrução ou conhecimento sobre determinado assunto"
+  },
+  {
+    "word": "Apócrifo",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Texto de autoria duvidosa ou que não é reconhecido como autêntico"
+  },
+  {
+    "word": "Apodítico",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Apresentado como verdade indiscutível que não admite contestação"
   },
   {
     "word": "Aportuguesar",
@@ -368,7 +411,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Criada de quartos, criada para serviços domesticos, que não sejam cozinhar nem esfregar e limpar soalhos"
+    "definition": "Criada de quartos, criada para serviços domésticos, que não sejam cozinhar nem esfregar e limpar soalhos"
   },
   {
     "word": "Arrunhar",
@@ -399,6 +442,13 @@
     "definition": "Tornar idiota. Fazer tolamente"
   },
   {
+    "word": "Atávico",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Característica herdada de antepassados muito distantes"
+  },
+  {
     "word": "Atemperar",
     "classes": [
       "Verbo"
@@ -413,13 +463,6 @@
     "definition": "Em que há atenção"
   },
   {
-    "word": "Atermar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que atempar"
-  },
-  {
     "word": "Atramar",
     "classes": [
       "Verbo"
@@ -431,7 +474,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Proceder com acêrto. Discorrer bem, têr tino"
+    "definition": "Proceder com acerto. Discorrer bem, ter tino"
   },
   {
     "word": "Atroçoar",
@@ -459,7 +502,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Tornar-se azul; deixar vêr a sua côr azul"
+    "definition": "Tornar-se azul; deixar ver a sua cor azul"
   },
   {
     "word": "Badanar",
@@ -476,6 +519,13 @@
     "definition": "Instrumento, que determina o pêso dos corpos, em relação a certa unidade, e cuja parte essencial é uma alavanca, travessão ou cutello. Equilibrio"
   },
   {
+    "word": "Barafustar",
+    "classes": [
+      "Verbo"
+    ],
+    "definition": "Mexer o corpo com força para se soltar ou para mostrar fúria"
+  },
+  {
     "word": "Barbatear",
     "classes": [
       "Verbo"
@@ -483,25 +533,11 @@
     "definition": "Dizer com arrogância, com prosápia"
   },
   {
-    "word": "Barrer",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que varrer"
-  },
-  {
     "word": "Bastião",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Moéda de prata. (V. xerafim)"
-  },
-  {
-    "word": "Bazófio",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Que tem bazófia. Em que há bazófia"
+    "definition": "Moéda de prata"
   },
   {
     "word": "Benedita",
@@ -518,6 +554,27 @@
     "definition": "Móvel antigo"
   },
   {
+    "word": "Bestunto",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Outro nome para a cabeça ou para a capacidade de pensar"
+  },
+  {
+    "word": "Betarda",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Ave pernalta de corpo grande que vive em campos e grandes planícies"
+  },
+  {
+    "word": "Bilra",
+    "classes": [
+      "Verbo"
+    ],
+    "definition": "Trabalha uma renda entrelaçando fios com pequenos bilros"
+  },
+  {
     "word": "Bizarria",
     "classes": [
       "Substantivo"
@@ -525,26 +582,11 @@
     "definition": "Qualidade do que é bizarro, esquisito, excêntrico"
   },
   {
-    "word": "Botulínico",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Relativo ao butulismo"
-  },
-  {
     "word": "Brasil",
     "classes": [
       "Substantivo"
     ],
     "definition": "As terras do Brasil; os Brasileiros"
-  },
-  {
-    "word": "Brasiliano",
-    "classes": [
-      "Substantivo",
-      "Adjetivo"
-    ],
-    "definition": "O mesmo que brasileiro"
   },
   {
     "word": "Bulir",
@@ -568,6 +610,27 @@
     "definition": "Esconder, tapar"
   },
   {
+    "word": "Cacimba",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Poço raso cavado em terreno úmido para recolher água"
+  },
+  {
+    "word": "Caliginoso",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Tão escuro ou nebuloso que quase não permite enxergar"
+  },
+  {
+    "word": "Cambito",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Perna muito fina"
+  },
+  {
     "word": "Camiseiro",
     "classes": [
       "Adjetivo"
@@ -575,18 +638,18 @@
     "definition": "Próprio para camisas"
   },
   {
-    "word": "Campestre",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que campo"
-  },
-  {
     "word": "Cantor",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que canta. Aquelle que canta por profissão. Poéta: o cantor dos"
+    "definition": "Aquele que canta. aquele que canta por profissão. Poéta: o cantor dos"
+  },
+  {
+    "word": "Capilé",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Refresco preparado com água e xarope feito da planta avenca"
   },
   {
     "word": "Capiscar",
@@ -600,7 +663,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Us. na loc. prep. á carão de, o mesmo que á carel de. (V. carel)"
+    "definition": "Us. na loc. prep. à carão de, o mesmo que à carel de"
   },
   {
     "word": "Carapinho",
@@ -614,7 +677,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Projéctil, mais conhecido por carcassa. (V. carcassa)"
+    "definition": "Projéctil, mais conhecido por carcassa"
   },
   {
     "word": "Carcavar",
@@ -642,7 +705,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Fazer carnagem ou prover-se de carne de animaes. Fazer em postas ou pedaços os animaes caçados ou mortos, para alimentação do homem"
+    "definition": "Fazer carnagem ou prover-se de carne de animais. Fazer em postas ou pedaços os animais caçados ou mortos, para alimentação do homem"
   },
   {
     "word": "Carpintejar",
@@ -663,21 +726,28 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Conjunto de vasilhas para vinho. Os cascos dos pés dos animaes"
+    "definition": "Conjunto de vasilhas para vinho. Os cascos dos pés dos animais"
   },
   {
     "word": "Cassino",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Certo jôgo de cartas. (V. casino)"
+    "definition": "Certo jogo de cartas"
   },
   {
     "word": "Castanholar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Fazer soar á maneira de castanholas"
+    "definition": "Fazer soar à maneira de castanholas"
+  },
+  {
+    "word": "Cediço",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Alimento alterado pelo tempo ou ideia repetida que perdeu a novidade"
   },
   {
     "word": "Cedo",
@@ -695,25 +765,11 @@
     "definition": "Diz-se de uma pedrinha fina e lisa, que, sobposta ás palpebras, tem a qualidade de expulsar dali quaesquer argueiros, arrastando-os consigo. Pedra argueirinha. Pedra de andorinha"
   },
   {
-    "word": "Chique",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "Pouca coisa?"
-  },
-  {
-    "word": "Chuchurrear",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que gorgolejar"
-  },
-  {
     "word": "Ciar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Têr ciumes"
+    "definition": "Ter ciumes"
   },
   {
     "word": "Cintilar",
@@ -730,11 +786,11 @@
     "definition": "Uma das operações, nas fábricas de papel"
   },
   {
-    "word": "Cobrejar",
+    "word": "Cizânia",
     "classes": [
-      "Verbo"
+      "Substantivo"
     ],
-    "definition": "O mesmo que serpear ou serpentear"
+    "definition": "Intriga criada para provocar desentendimento entre pessoas"
   },
   {
     "word": "Colear",
@@ -748,14 +804,14 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Paixão, irritação, produzida por offensa, ou por um facto que indigna. Sentimento de justiça, que se attribue a Deus. Ferocidade (de animaes). Doença, caracterizada por grandes evacuações, fraqueza e resfriamento. O mesmo que chólera. (V. chólera)"
+    "definition": "Paixão, irritação, produzida por ofensa, ou por um fato que indigna. Sentimento de justiça, que se atribui a Deus. Ferocidade (de animais). Doença, caracterizada por grandes evacuações, fraqueza e resfriamento. O mesmo que chólera"
   },
   {
     "word": "Colérico",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que é atacado da doença chamada cólera. (V. cholérico)"
+    "definition": "Aquele que é atacado da doença chamada cólera"
   },
   {
     "word": "Começante",
@@ -769,14 +825,14 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Substância medicamentosa, comprimida, em fórma de pastilha"
+    "definition": "Substância medicamentosa, comprimida, em forma de pastilha"
   },
   {
     "word": "Concernência",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Qualidade de concernente. Aquillo que diz respeito a alguma coisa"
+    "definition": "Qualidade de concernente. aquilo que diz respeito a alguma coisa"
   },
   {
     "word": "Conclamar",
@@ -784,6 +840,13 @@
       "Verbo"
     ],
     "definition": "Aclamar em commum, aclamar com outros"
+  },
+  {
+    "word": "Concupiscência",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Desejo muito intenso de prazer ou de possuir alguma coisa"
   },
   {
     "word": "Concutir",
@@ -798,6 +861,13 @@
       "Verbo"
     ],
     "definition": "Meditar. Scismar"
+  },
+  {
+    "word": "Cônscio",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que tem plena consciência do que faz ou do que acontece"
   },
   {
     "word": "Consolativo",
@@ -818,21 +888,21 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que é perito em contabilidade"
+    "definition": "Aquele que é perito em contabilidade"
   },
   {
     "word": "Contradistinguir",
     "classes": [
       "Verbo"
     ],
-    "definition": "Mostrar a differença entre (duas coisas)"
+    "definition": "Mostrar a diferença entre (duas coisas)"
   },
   {
     "word": "Contraditável",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que se póde contraditar"
+    "definition": "Que se pode contraditar"
   },
   {
     "word": "Contrapé",
@@ -842,11 +912,25 @@
     "definition": "Apoio, esteio"
   },
   {
+    "word": "Contumaz",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que insiste repetidamente no mesmo comportamento ou erro"
+  },
+  {
     "word": "Corbelha",
     "classes": [
       "Substantivo"
     ],
     "definition": "Cestinho de vimes, vidro ou madeira, para doces, frutas ou brindes"
+  },
+  {
+    "word": "Coruscante",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que emite clarões rápidos ou brilha de maneira intensa"
   },
   {
     "word": "Cotó",
@@ -899,13 +983,6 @@
     "definition": "Percorrer em tôrno. Formar curvas sôbre"
   },
   {
-    "word": "Dançarino",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Relativo a dança"
-  },
-  {
     "word": "Declivar",
     "classes": [
       "Verbo"
@@ -913,11 +990,32 @@
     "definition": "Tornar declive ou íngreme"
   },
   {
+    "word": "Defenestrar",
+    "classes": [
+      "Verbo"
+    ],
+    "definition": "Atirar uma pessoa ou um objeto para fora de uma janela"
+  },
+  {
+    "word": "Deletério",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que prejudica a saúde ou produz consequências destrutivas"
+  },
+  {
+    "word": "Deliquescente",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que absorve umidade do ar até começar a se dissolver"
+  },
+  {
     "word": "Deporte",
     "classes": [
       "Substantivo"
     ],
-    "definition": "ato de deportar; transporte"
+    "definition": "Ato de deportar; transporte"
   },
   {
     "word": "Desabelhar",
@@ -934,13 +1032,6 @@
     "definition": "Separar-se de bordo, largar a nau, que se tinha abordado"
   },
   {
-    "word": "Desalvorar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que desarvorar"
-  },
-  {
     "word": "Desarar",
     "classes": [
       "Verbo"
@@ -952,7 +1043,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que não tem camisa. Maltrapilho"
+    "definition": "Aquele que não tem camisa. Maltrapilho"
   },
   {
     "word": "Descampar",
@@ -973,14 +1064,7 @@
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que se não póde conhecer"
-  },
-  {
-    "word": "Desconjurar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que esconjurar. Offender; desacatar"
+    "definition": "Que se não pode conhecer"
   },
   {
     "word": "Deseliminar",
@@ -990,11 +1074,18 @@
     "definition": "Restabelecer, restituir ao antigo estado. Rehabilitar"
   },
   {
+    "word": "Desiderato",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Objetivo desejado que se pretende alcançar"
+  },
+  {
     "word": "Deslassar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Tornar lasso, torno froixo; alargar. (De des... + lasso) (Cp. desenviolar)"
+    "definition": "Tornar lasso, torno frouxo; alargar. (De des... + lasso) (Cp. desenviolar)"
   },
   {
     "word": "Deslize",
@@ -1039,13 +1130,6 @@
     "definition": "Apagar a pintura de. Destingir"
   },
   {
-    "word": "Despossuir",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que desapossar"
-  },
-  {
     "word": "Desquadrilhar",
     "classes": [
       "Verbo"
@@ -1081,11 +1165,11 @@
     "definition": "Desmanchar a urdidura de; desmanchar; desunir"
   },
   {
-    "word": "Desvarar",
+    "word": "Diatribe",
     "classes": [
-      "Verbo"
+      "Substantivo"
     ],
-    "definition": "O mesmo que desencalhar (embarcação)"
+    "definition": "Crítica longa e agressiva dirigida contra alguém ou alguma coisa"
   },
   {
     "word": "Divisa",
@@ -1106,7 +1190,21 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Elevação de areias, acumuladas pelo vento, á beira-mar. (V. mêdo)"
+    "definition": "Elevação de areias, acumuladas pelo vento, à beira-mar"
+  },
+  {
+    "word": "Eflúvio",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Emanação quase imperceptível que se desprende de um corpo"
+  },
+  {
+    "word": "Elucubração",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Trabalho intelectual produzido depois de longa reflexão"
   },
   {
     "word": "Embandar",
@@ -1151,11 +1249,18 @@
     "definition": "Tornar escuro, brusco. Conturbar, tornar triste"
   },
   {
+    "word": "Empáfia",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Orgulho exagerado demonstrado por gestos ou palavras arrogantes"
+  },
+  {
     "word": "Empapar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Cobrir de papas. Tornar molle, fazendo penetrar um liquido em. Ensopar; encharcar. Tornar froixo ou pouco violento o embate ou pancada de. Tornar inoffensivo o choque de"
+    "definition": "Cobrir de papas. Tornar mole, fazendo penetrar um líquido em. Ensopar; encharcar. Tornar frouxo ou pouco violento o embate ou pancada de. Tornar inofensivo o choque de"
   },
   {
     "word": "Emparentar",
@@ -1172,20 +1277,6 @@
     "definition": "Reduzir (cera) a pelotas ou pequenas bolas, em trabalhos de cirieiro"
   },
   {
-    "word": "Empiscar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que piscar"
-  },
-  {
-    "word": "Empresário",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Relativo a empresa"
-  },
-  {
     "word": "Encavaleirar",
     "classes": [
       "Verbo"
@@ -1197,21 +1288,28 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Dar fórma ou applicação de ceroilas a"
+    "definition": "Dar forma ou aplicação de ceroilas a"
   },
   {
     "word": "Enceroular",
     "classes": [
       "Verbo"
     ],
-    "definition": "Dar fórma ou applicação de ceroilas a"
+    "definition": "Dar forma ou aplicação de ceroilas a"
+  },
+  {
+    "word": "Encômio",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Discurso ou texto feito para elogiar alguém"
   },
   {
     "word": "Encostado",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Individuo protegido ou que vive á custa de outrem"
+    "definition": "Individuo protegido ou que vive à custa de outrem"
   },
   {
     "word": "Encravadouro",
@@ -1263,11 +1361,11 @@
     "definition": "Entroncar"
   },
   {
-    "word": "Engastoar",
+    "word": "Engazopar",
     "classes": [
       "Verbo"
     ],
-    "definition": "O mesmo que engastar"
+    "definition": "Enganar alguém com habilidade ou passar a perna em outra pessoa"
   },
   {
     "word": "Engenho",
@@ -1288,7 +1386,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Dispor como griphos"
+    "definition": "Dispor como grifos"
   },
   {
     "word": "Engulhoso",
@@ -1298,25 +1396,11 @@
     "definition": "Que causa engulho"
   },
   {
-    "word": "Enlhear",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que alhear"
-  },
-  {
     "word": "Enrabichar",
     "classes": [
       "Verbo"
     ],
     "definition": "Apaixonar-se amorosamente"
-  },
-  {
-    "word": "Enramilhetar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que enramalhetar"
   },
   {
     "word": "Enrevesar",
@@ -1340,25 +1424,11 @@
     "definition": "Actualidade; tempo, que está decorrendo"
   },
   {
-    "word": "Entenebrar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que entenebrecer"
-  },
-  {
     "word": "Entojar",
     "classes": [
       "Verbo"
     ],
     "definition": "Causar nojo ou repugnância a; anojar"
-  },
-  {
-    "word": "Entourir",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "Encher. Empaturrar?"
   },
   {
     "word": "Entrepor",
@@ -1379,14 +1449,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Causar enganos innocentes, como no Entrudo"
-  },
-  {
-    "word": "Enverdejar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que enverdecer"
+    "definition": "Causar enganos inocentes, como no Entrudo"
   },
   {
     "word": "Epidemiar",
@@ -1400,7 +1463,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Igualdade de ânimo, deante dos perigos e deante da prosperidade. Serenidade de espírito; imparcialidade; equidade em julgar"
+    "definition": "Igualdade de ânimo, diante dos perigos e diante da prosperidade. Serenidade de espírito; imparcialidade; equidade em julgar"
   },
   {
     "word": "Esbarrigar",
@@ -1414,7 +1477,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Dar relêvo a. Graduar as sombras e o claro-escuro de (um quadro). Adelgaçar ou atenuar (a côr)"
+    "definition": "Dar relêvo a. Graduar as sombras e o claro-escuro de (um quadro). Adelgaçar ou atenuar (a cor)"
   },
   {
     "word": "Esbeiçar",
@@ -1438,6 +1501,13 @@
     "definition": "Converter em pó. Desfazer, desmoronar"
   },
   {
+    "word": "Escabelo",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Banquinho baixo usado para apoiar e descansar os pés"
+  },
+  {
     "word": "Escampar",
     "classes": [
       "Verbo"
@@ -1449,7 +1519,14 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Indicar a quantidade ou medida dos versos, decompondo-os nas suas differentes unidades métricas ou syllábicas"
+    "definition": "Indicar a quantidade ou medida dos versos, decompondo-os nas suas diferentes unidades métricas ou silábicas"
+  },
+  {
+    "word": "Escaninho",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Compartimento pequeno usado para guardar papéis ou objetos miúdos"
   },
   {
     "word": "Escarnefuchar",
@@ -1459,11 +1536,26 @@
     "definition": "Escarnecer, mofar"
   },
   {
+    "word": "Escolástico",
+    "classes": [
+      "Substantivo",
+      "Adjetivo"
+    ],
+    "definition": "Estudante ou partidário da filosofia ensinada nas escolas medievais"
+  },
+  {
+    "word": "Escólio",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Nota curta escrita para explicar ou comentar um texto antigo"
+  },
+  {
     "word": "Esconjurar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Fazer jurar. Tomar juramento a. Exorcizar. Supplicar. Dirigir imprecações a. Amaldiçoar. O mesmo que abjurar"
+    "definition": "Fazer jurar. Tomar juramento a. Exorcizar. suplicar. Dirigir imprecações a. Amaldiçoar. O mesmo que abjurar"
   },
   {
     "word": "Escordar",
@@ -1471,20 +1563,6 @@
       "Verbo"
     ],
     "definition": "Recordar"
-  },
-  {
-    "word": "Escoteiro",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Lépido?"
-  },
-  {
-    "word": "Escrupulear",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que escrupulizar"
   },
   {
     "word": "Escurecer",
@@ -1499,13 +1577,6 @@
       "Verbo"
     ],
     "definition": "Pôr escuro; mostrar-se escuro"
-  },
-  {
-    "word": "Esfaimar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que esfomear"
   },
   {
     "word": "Esfolhear",
@@ -1540,7 +1611,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Subir em espiral, tomar a fórma de espiral"
+    "definition": "Subir em espiral, tomar a forma de espiral"
   },
   {
     "word": "Esponjar",
@@ -1561,14 +1632,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "O encarregado de uma estação, em certas repartições officiaes"
-  },
-  {
-    "word": "Estado",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que estádio"
+    "definition": "O encarregado de uma estação, em certas repartições oficiais"
   },
   {
     "word": "Estarrincar",
@@ -1578,11 +1642,18 @@
     "definition": "Diz-se do ranger dos dentes"
   },
   {
-    "word": "Estocar",
+    "word": "Estentóreo",
     "classes": [
-      "Verbo"
+      "Adjetivo"
     ],
-    "definition": "O mesmo que estoquear; ferir ou matar com estoque"
+    "definition": "Que possui uma voz extremamente forte e retumbante"
+  },
+  {
+    "word": "Estólido",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Pessoa que demonstra pouca inteligência ou falta de bom senso"
   },
   {
     "word": "Estrancinhar",
@@ -1613,13 +1684,6 @@
     "definition": "Estar ardente, effervescente. Ferver. Aquecer muito. Agitar-se em ondas (o mar). Agitar-se, como ondas"
   },
   {
-    "word": "Esvoaçar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que esvoaçar"
-  },
-  {
     "word": "Evolucionar",
     "classes": [
       "Verbo"
@@ -1648,6 +1712,13 @@
     "definition": "Tirar da órbita ou das órbitas"
   },
   {
+    "word": "Exórdio",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Parte inicial de um discurso usada para apresentar o assunto"
+  },
+  {
     "word": "Expansionismo",
     "classes": [
       "Substantivo"
@@ -1659,14 +1730,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que expõe. Obra, que expõe ou elucida uma doutrina: a"
-  },
-  {
-    "word": "Expressionista",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Relativo a expressão"
+    "definition": "Aquele que expõe. Obra, que expõe ou elucida uma doutrina: a"
   },
   {
     "word": "Extravagante",
@@ -1683,13 +1747,6 @@
     "definition": "Expatriar-se. Viver fóra da pátria"
   },
   {
-    "word": "Facinoroso",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que facínora"
-  },
-  {
     "word": "Factível",
     "classes": [
       "Adjetivo"
@@ -1697,18 +1754,32 @@
     "definition": "Que se pôde fazer; possível"
   },
   {
-    "word": "Fanfar",
+    "word": "Facúndia",
     "classes": [
-      "Verbo"
+      "Substantivo"
     ],
-    "definition": "O mesmo que fanfarrear. Retrucar com insolência"
+    "definition": "Facilidade para falar de modo claro, elegante e convincente"
   },
   {
-    "word": "Fantasmático",
+    "word": "Fâmulo",
     "classes": [
-      "Adjetivo"
+      "Substantivo"
     ],
-    "definition": "Relativo a fantasma"
+    "definition": "Criado ou ajudante que presta serviços domésticos a alguém"
+  },
+  {
+    "word": "Fastígio",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Ponto mais alto de uma construção, carreira ou período histórico"
+  },
+  {
+    "word": "Fateixa",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Espécie de âncora usada para fundear barcos pequenos"
   },
   {
     "word": "Faular",
@@ -1729,7 +1800,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "(No sentido de ostentação ou grande luxo, é talvez corruptela de fasto) (V. fasto)"
+    "definition": "(No sentido de ostentação ou grande luxo, é talvez corruptela de fasto)"
   },
   {
     "word": "Feito",
@@ -1753,18 +1824,18 @@
     "definition": "Dar feição ou carácter feminino a. Attribuir gênero feminino a: os antigos feminizaram os vocábulos"
   },
   {
+    "word": "Filáucia",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Amor excessivo que uma pessoa sente por si mesma"
+  },
+  {
     "word": "Forçoso",
     "classes": [
       "Adjetivo"
     ],
     "definition": "Que tem fôrça, vigor. Violento. Necessário, inevitável"
-  },
-  {
-    "word": "Forrageiro",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Relativo a forragem"
   },
   {
     "word": "Fotear",
@@ -1785,7 +1856,21 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Tornar fronde, còpar"
+    "definition": "Tornar fronde, copar"
+  },
+  {
+    "word": "Frugal",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Refeição simples e moderada sem luxo nem excesso"
+  },
+  {
+    "word": "Fulgurante",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que brilha intensamente ou aparece com efeito impressionante"
   },
   {
     "word": "Fumarar",
@@ -1793,13 +1878,6 @@
       "Verbo"
     ],
     "definition": "Expellir ou diffundir como o fumo"
-  },
-  {
-    "word": "Funéreo",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "O mesmo que fúnebre"
   },
   {
     "word": "Furifunar",
@@ -1813,7 +1891,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Traje para actos solemnes"
+    "definition": "Traje para atos solemnes"
   },
   {
     "word": "Galar",
@@ -1834,7 +1912,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Faltar á (escola)"
+    "definition": "Faltar à (escola)"
   },
   {
     "word": "Generalizador",
@@ -1862,7 +1940,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Açúcar de uvas ou do amido. (Do gr. glukus)(V. glycose)"
+    "definition": "Açúcar de uvas ou do amido. (Do gr. glukus)"
   },
   {
     "word": "Gloriar",
@@ -1870,6 +1948,13 @@
       "Verbo"
     ],
     "definition": "Cobrir-se de glória. Ufanar-se; envaidar-se"
+  },
+  {
+    "word": "Gomil",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Jarro de boca estreita usado para servir água ou lavar as mãos"
   },
   {
     "word": "Gongorizar",
@@ -1900,25 +1985,11 @@
     "definition": "Gorduroso"
   },
   {
-    "word": "Gravunhar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que garatujar"
-  },
-  {
     "word": "Grugulejar",
     "classes": [
       "Verbo"
     ],
     "definition": "Cantar (o peru) Imitar a voz do peru"
-  },
-  {
-    "word": "Guina",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que gana"
   },
   {
     "word": "Guinar",
@@ -1928,11 +1999,11 @@
     "definition": "Voltar rapidamente"
   },
   {
-    "word": "Habitacional",
+    "word": "Hecatombe",
     "classes": [
-      "Adjetivo"
+      "Substantivo"
     ],
-    "definition": "Relativo a habitação"
+    "definition": "Acontecimento violento que provoca grande destruição ou muitas mortes"
   },
   {
     "word": "Hermafrodito",
@@ -1947,7 +2018,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Censor exagerado, crítico que nada perdôa"
+    "definition": "Censor exagerado, crítico que nada perdoa"
   },
   {
     "word": "Horizontar",
@@ -1957,11 +2028,18 @@
     "definition": "Occupar o horizonte de; confinar com"
   },
   {
-    "word": "Iluso",
+    "word": "Idiossincrasia",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Conjunto de características próprias que distingue uma pessoa ou um grupo"
+  },
+  {
+    "word": "Ignívomo",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "O mesmo que [[iludido|iludir]]"
+    "definition": "Que lança fogo ou expele material em chamas"
   },
   {
     "word": "Imortalizar",
@@ -1975,7 +2053,7 @@
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que se não póde preencher"
+    "definition": "Que se não pode preencher"
   },
   {
     "word": "Incorrer",
@@ -1985,18 +2063,25 @@
     "definition": "Expor-se a, attrahir sôbre si"
   },
   {
-    "word": "Índio",
+    "word": "Inelutável",
     "classes": [
-      "Substantivo"
+      "Adjetivo"
     ],
-    "definition": "Barco indiano?"
+    "definition": "Que não pode ser evitado ou vencido por nenhum esforço"
   },
   {
     "word": "Inescurecível",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que não póde sêr escurecido ou deslembrado. Digno de memória; memorável"
+    "definition": "Que não pode ser escurecido ou deslembrado. Digno de memória; memorável"
+  },
+  {
+    "word": "Inextricável",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Tão complicado ou emaranhado que não pode ser resolvido"
   },
   {
     "word": "Infantilizar",
@@ -2006,11 +2091,25 @@
     "definition": "Tornar infantil. Dar feição infantil a"
   },
   {
+    "word": "Inócuo",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que não causa dano nem produz efeito prejudicial"
+  },
+  {
     "word": "Inopinável",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que se não póde prever. Que se não póde apreciar"
+    "definition": "Que se não pode prever. Que se não pode apreciar"
+  },
+  {
+    "word": "Insigne",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que se destaca por qualidades extraordinárias ou grande importância"
   },
   {
     "word": "Insurgir",
@@ -2045,7 +2144,7 @@
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que é digno de se invejar; que se póde invejar"
+    "definition": "Que é digno de se invejar; que se pode invejar"
   },
   {
     "word": "Irrespirável",
@@ -2059,7 +2158,7 @@
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que não póde têr rival; inigualável"
+    "definition": "Que não pode ter rival; inigualável"
   },
   {
     "word": "Jaça",
@@ -2067,6 +2166,13 @@
       "Substantivo"
     ],
     "definition": "Substância heterogênea, que se vê nas pedras preciosas. Mancha"
+  },
+  {
+    "word": "Jaez",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Conjunto de arreios usados para ornamentar ou equipar um animal de montaria"
   },
   {
     "word": "Japão",
@@ -2080,7 +2186,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Andar num labirintho. Enredar-se, confundir-se"
+    "definition": "Andar num labirinto. Enredar-se, confundir-se"
   },
   {
     "word": "Laboratorial",
@@ -2090,18 +2196,11 @@
     "definition": "Relativo a laboratório"
   },
   {
-    "word": "Lagrimoso",
+    "word": "Lacônico",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "O mesmo que lacrimoso"
-  },
-  {
-    "word": "Later",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que latejar.--É verbo defectivo. Só vejo empregada a 3.^a pess. do sing. do pres. do indic., como poderia empregar-se a 3.^a do pl"
+    "definition": "Que se expressa usando pouquíssimas palavras"
   },
   {
     "word": "Leirar",
@@ -2122,7 +2221,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Espaço aberto, em fórma de parallelogramo"
+    "definition": "Espaço aberto, em forma de parallelogramo"
   },
   {
     "word": "Litigiar",
@@ -2132,11 +2231,11 @@
     "definition": "Tornar litigioso. Fazer litígio sôbre; pleitear"
   },
   {
-    "word": "Loar",
+    "word": "Lôbrego",
     "classes": [
-      "Verbo"
+      "Adjetivo"
     ],
-    "definition": "O mesmo que louvar"
+    "definition": "Muito escuro, triste ou capaz de causar medo"
   },
   {
     "word": "Louçanear",
@@ -2150,7 +2249,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Jôgo, brinco. Briga de athletas"
+    "definition": "Jogo, brinco. Briga de atletas"
   },
   {
     "word": "Macaqueiro",
@@ -2165,6 +2264,14 @@
       "Substantivo"
     ],
     "definition": "Senhora"
+  },
+  {
+    "word": "Madraço",
+    "classes": [
+      "Substantivo",
+      "Adjetivo"
+    ],
+    "definition": "Pessoa preguiçosa que evita trabalhar"
   },
   {
     "word": "Maestria",
@@ -2199,42 +2306,21 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Têr mau parto. Abortar"
-  },
-  {
-    "word": "Mancebo",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "O mesmo que juvenil"
+    "definition": "Ter mau parto. Abortar"
   },
   {
     "word": "Manicuro",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que se dedica ao tratamento das mãos ou das unhas das mãos"
+    "definition": "Aquele que se dedica ao tratamento das mãos ou das unhas das mãos"
   },
   {
     "word": "Manípulo",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Feixe de erva ou qualquer objecto, que a mão póde abranger. Mão-cheia. Companhia de 200 homens no exército romano"
-  },
-  {
-    "word": "Manjar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que comer"
-  },
-  {
-    "word": "Mano",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que mão, em algumas frases: mano a mano; de mano a mano"
+    "definition": "Feixe de erva ou qualquer objeto, que a mão pode abranger. Mão-cheia. Companhia de 200 homens no exército romano"
   },
   {
     "word": "Mantém",
@@ -2244,18 +2330,11 @@
     "definition": "Toalha de mesa"
   },
   {
-    "word": "Marrão",
+    "word": "Marralhar",
     "classes": [
-      "Substantivo"
+      "Verbo"
     ],
-    "definition": "Amarrão, grande amarra?"
-  },
-  {
-    "word": "Martinho",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "Carneiro, que vai á frente de um rebanho?"
+    "definition": "Insistir com teimosia na tentativa de convencer alguém"
   },
   {
     "word": "Matinada",
@@ -2263,13 +2342,6 @@
       "Substantivo"
     ],
     "definition": "Madrugada; ato de madrugar. Canto de matinas. Estrondo; ruído"
-  },
-  {
-    "word": "Mátrio",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Relativo a mãe"
   },
   {
     "word": "Melar",
@@ -2311,14 +2383,15 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Mais usado, mas menos correcto que milheiral. (V. milheiral)"
+    "definition": "Mais usado, mas menos correcto que milheiral"
   },
   {
-    "word": "Mingar",
+    "word": "Misantropo",
     "classes": [
-      "Verbo"
+      "Substantivo",
+      "Adjetivo"
     ],
-    "definition": "O mesmo que minguar"
+    "definition": "Pessoa que evita o convívio e demonstra aversão à humanidade"
   },
   {
     "word": "Miserar",
@@ -2332,7 +2405,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Urgência; precisão. Aquillo que é forçoso"
+    "definition": "Urgência; precisão. aquilo que é forçoso"
   },
   {
     "word": "Mitrar",
@@ -2349,13 +2422,6 @@
     "definition": "Borracheira, embriaguez"
   },
   {
-    "word": "Mochila",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "Soldado? homem carcunda?"
-  },
-  {
     "word": "Mofar",
     "classes": [
       "Verbo"
@@ -2370,25 +2436,11 @@
     "definition": "Agitar ou mover as velas (o moínho); molinhar"
   },
   {
-    "word": "Mono",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Relativo a macaco"
-  },
-  {
     "word": "Montês",
     "classes": [
       "Adjetivo"
     ],
     "definition": "Que cresce ou vive nos montes. Montanhês; bravío; rústico"
-  },
-  {
-    "word": "Mordomear",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que mordomar"
   },
   {
     "word": "Muralhar",
@@ -2405,25 +2457,19 @@
     "definition": "Talvez o mesmo que calção"
   },
   {
-    "word": "Músico",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "O mesmo que musical"
-  },
-  {
-    "word": "Natura",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que natureza"
-  },
-  {
     "word": "Nectarizar",
     "classes": [
       "Verbo"
     ],
     "definition": "Adoçar; deliciar"
+  },
+  {
+    "word": "Nefelibata",
+    "classes": [
+      "Substantivo",
+      "Adjetivo"
+    ],
+    "definition": "Pessoa sonhadora que vive distante dos assuntos práticos"
   },
   {
     "word": "Nevar",
@@ -2433,11 +2479,25 @@
     "definition": "Tornar-se branco, encanecer"
   },
   {
-    "word": "Oceano",
+    "word": "Numinoso",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "O mesmo que oceânico"
+    "definition": "Que desperta a sensação misteriosa de estar diante do sagrado"
+  },
+  {
+    "word": "Obnubilado",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Com o pensamento confuso ou a capacidade de perceber prejudicada"
+  },
+  {
+    "word": "Obséquio",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Favor ou gentileza feita para ajudar ou agradar outra pessoa"
   },
   {
     "word": "Ocidental",
@@ -2447,11 +2507,18 @@
     "definition": "Relativo ao Ocidente. Situado ao lado do Ocidente"
   },
   {
+    "word": "Oprobrioso",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que provoca vergonha pública ou grande desonra"
+  },
+  {
     "word": "Ordinal",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Relativo á ordem dos números"
+    "definition": "Relativo à ordem dos números"
   },
   {
     "word": "Orelha",
@@ -2461,32 +2528,25 @@
     "definition": "Apparelho ou órgão da audição. Ouvido"
   },
   {
-    "word": "Ousio",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que ousadia"
-  },
-  {
     "word": "Pacau",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Antigo jôgo de cartas"
+    "definition": "Antigo jogo de cartas"
   },
   {
     "word": "Pacientar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Têr paciência"
+    "definition": "Ter paciência"
   },
   {
     "word": "Pactuário",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que pactua; aquelle que tem pacto ou contratos com outrem"
+    "definition": "Aquele que pactua; aquele que tem pacto ou contratos com outrem"
   },
   {
     "word": "Pago",
@@ -2503,11 +2563,11 @@
     "definition": "Patentear; divulgar"
   },
   {
-    "word": "Palhetar",
+    "word": "Panaceia",
     "classes": [
-      "Verbo"
+      "Substantivo"
     ],
-    "definition": "Entreter-se? fazer perguntas capciosas?"
+    "definition": "Solução apresentada como remédio capaz de resolver todos os problemas"
   },
   {
     "word": "Panar",
@@ -2515,13 +2575,6 @@
       "Verbo"
     ],
     "definition": "Deitar pão torrado em (água), coando-o depois, para uso de doentes. Cobrir com pão raiado: costelletas panadas. Relativo a pão"
-  },
-  {
-    "word": "Papejar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que latejar"
   },
   {
     "word": "Papelório",
@@ -2536,14 +2589,6 @@
       "Substantivo"
     ],
     "definition": "Fêmea do pardal"
-  },
-  {
-    "word": "Párvoa",
-    "classes": [
-      "Substantivo",
-      "Adjetivo"
-    ],
-    "definition": "Mulhér, que é parva"
   },
   {
     "word": "Passadouro",
@@ -2609,11 +2654,12 @@
     "definition": "Gente, que anda a pé; peões. Soldados de infantaria"
   },
   {
-    "word": "Percevejar",
+    "word": "Peralvilho",
     "classes": [
-      "Verbo"
+      "Substantivo",
+      "Adjetivo"
     ],
-    "definition": "O mesmo que perceber"
+    "definition": "Pessoa afetada que exagera no capricho da roupa e dos modos"
   },
   {
     "word": "Peregrinar",
@@ -2623,11 +2669,18 @@
     "definition": "Andar em viagem por (terras distantes). Percorrer, viajando"
   },
   {
+    "word": "Perfídia",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Traição praticada por alguém que fingia lealdade ou amizade"
+  },
+  {
     "word": "Perlar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Dar fórma de pérola a; perolizar. Tornar como que revestido de pérolas"
+    "definition": "Dar forma de pérola a; perolizar. Tornar como que revestido de pérolas"
   },
   {
     "word": "Perpassar",
@@ -2655,14 +2708,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Objectos próximos. Qualidades, que se distinguem, estando-se junto das pessôas ou objectos que as possuem"
-  },
-  {
-    "word": "Perueiro",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "Relativo a peru"
+    "definition": "Objetos próximos. Qualidades, que se distinguem, estando-se junto das pessoas ou objetos que as possuem"
   },
   {
     "word": "Pespontar",
@@ -2672,25 +2718,11 @@
     "definition": "Presumir; timbrar"
   },
   {
-    "word": "Pifão",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que bebedeira"
-  },
-  {
     "word": "Pinéu",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Antigo jôgo de meninos, os quaes atiravam uma pedra ao ar, dizendo"
-  },
-  {
-    "word": "Pingue",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que pingo"
+    "definition": "Antigo jogo de meninos, os quaes atiravam uma pedra ao ar, dizendo"
   },
   {
     "word": "Pirangueiro",
@@ -2753,7 +2785,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Sêr o primeiro, têr a primazia ou a preferência. Mostrar-se notável, o mais notável"
+    "definition": "Ser o primeiro, ter a primazia ou a preferência. Mostrar-se notável, o mais notável"
   },
   {
     "word": "Primaverar",
@@ -2767,7 +2799,7 @@
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que póde sêr processado criminalmente"
+    "definition": "Que pode ser processado criminalmente"
   },
   {
     "word": "Professorar",
@@ -2775,6 +2807,13 @@
       "Verbo"
     ],
     "definition": "Exercer as funcções de professor.--Dêste verbo diz Castilho, em annotações inéditas ao Diccion. de Moraes"
+  },
+  {
+    "word": "Prolixo",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que usa palavras demais e demora muito para concluir uma explicação"
   },
   {
     "word": "Promandar",
@@ -2798,18 +2837,11 @@
     "definition": "Que serve de introducção; preliminar. Que prepara ou habilita para receber ensino mais completo: a"
   },
   {
-    "word": "Próspero",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que prosperidade"
-  },
-  {
     "word": "Proto",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Chefe de officina typográphica"
+    "definition": "Chefe de oficina tipográfica"
   },
   {
     "word": "Protocolizar",
@@ -2819,18 +2851,11 @@
     "definition": "Dar feição de protocolo a"
   },
   {
-    "word": "Provocativo",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "O mesmo que provocante"
-  },
-  {
     "word": "Próximo",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Cada pessôa"
+    "definition": "Cada pessoa"
   },
   {
     "word": "Pudente",
@@ -2840,11 +2865,18 @@
     "definition": "Que tem pudor; pudico; casto"
   },
   {
+    "word": "Pusilânime",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Pessoa sem coragem que se assusta ou desiste com facilidade"
+  },
+  {
     "word": "Putativo",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que se suppõe sêr o que não é; reputado"
+    "definition": "Que se suppõe ser o que não é; reputado"
   },
   {
     "word": "Puto",
@@ -2854,18 +2886,18 @@
     "definition": "Corrompido, devasso"
   },
   {
-    "word": "Quantia",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que quantidade"
-  },
-  {
     "word": "Queiro",
     "classes": [
       "Adjetivo"
     ],
     "definition": "Diz-se do chamado dente do siso"
+  },
+  {
+    "word": "Quiescente",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Que permanece em repouso ou temporariamente sem atividade"
   },
   {
     "word": "Quisto",
@@ -2917,32 +2949,11 @@
     "definition": "Soleira da porta"
   },
   {
-    "word": "Rebitar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que arrebitar"
-  },
-  {
-    "word": "Rebolão",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que fanfarrão"
-  },
-  {
     "word": "Rebolir",
     "classes": [
       "Verbo"
     ],
     "definition": "Rebolar-se. Andar muito depressa; girar"
-  },
-  {
-    "word": "Recapacitar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "Introduzir, insinuar?"
   },
   {
     "word": "Recomprar",
@@ -2952,11 +2963,18 @@
     "definition": "Tornar a comprar, comprar de novo"
   },
   {
+    "word": "Recôndito",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Escondido em um lugar muito afastado ou difícil de alcançar"
+  },
+  {
     "word": "Reconhecível",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que se póde reconhecer"
+    "definition": "Que se pode reconhecer"
   },
   {
     "word": "Redescender",
@@ -2984,14 +3002,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Vara das videiras, poupada pelos podadores, para a producção das uvas"
-  },
-  {
-    "word": "Remessar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que arremessar"
+    "definition": "Vara das videiras, poupada pelos podadores, para a produção das uvas"
   },
   {
     "word": "Rentar",
@@ -3033,7 +3044,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Causar aversão ou repulsão; sêr antipáthico. Resistir, sêr contrário, oppor-se"
+    "definition": "Causar aversão ou repulsão; ser antipático. Resistir, ser contrário, opor-se"
   },
   {
     "word": "Resfolegar",
@@ -3041,20 +3052,6 @@
       "Verbo"
     ],
     "definition": "Expellir, respirar. Golfar"
-  },
-  {
-    "word": "Respondência",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que correspondência. Relações. Lucro mercantil"
-  },
-  {
-    "word": "Restelo",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "Restolho?"
   },
   {
     "word": "Retremer",
@@ -3071,13 +3068,6 @@
     "definition": "A parte mais retirada de uma habitação; retiro; esconso"
   },
   {
-    "word": "Revessar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que arrevessar"
-  },
-  {
     "word": "Ringir",
     "classes": [
       "Verbo"
@@ -3092,13 +3082,6 @@
     "definition": "Rivalizar reciprocamente"
   },
   {
-    "word": "Rixar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "Limpar da carne adherente (o sebo)?"
-  },
-  {
     "word": "Rochoso",
     "classes": [
       "Adjetivo"
@@ -3110,7 +3093,7 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Cair orvalho. Cair em fórma de orvalho"
+    "definition": "Cair orvalho. Cair em forma de orvalho"
   },
   {
     "word": "Rodado",
@@ -3155,18 +3138,25 @@
     "definition": "Diz-se de Cardeal de Santa-Sabina, que em Portugal foi legado do Papa em tempo de Sancho II"
   },
   {
-    "word": "Saco",
+    "word": "Sachola",
     "classes": [
       "Substantivo"
     ],
-    "definition": "O mesmo que saque^2"
+    "definition": "Espécie de enxada pequena usada para revolver a terra"
   },
   {
-    "word": "Santiago",
+    "word": "Sal",
     "classes": [
       "Substantivo"
     ],
-    "definition": "O mesmo que derrota^2"
+    "definition": "Substância cristalina de sabor característico usada para temperar e conservar alimentos"
+  },
+  {
+    "word": "Samburá",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Cesto de cipó em que o pescador leva isca e guarda peixes"
   },
   {
     "word": "Saquarema",
@@ -3180,14 +3170,14 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Antiga peça de artilharia, o mesmo que salvagem^2"
+    "definition": "Antiga peça de artilharia, o mesmo que salvagem"
   },
   {
-    "word": "Senhor",
+    "word": "Sempiterno",
     "classes": [
-      "Substantivo"
+      "Adjetivo"
     ],
-    "definition": "O mesmo que senhora"
+    "definition": "Que parece durar para sempre ou não ter fim"
   },
   {
     "word": "Sensabor",
@@ -3196,6 +3186,13 @@
       "Adjetivo"
     ],
     "definition": "O mesmo ou melhor que sem-sabor"
+  },
+  {
+    "word": "Sericaia",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Doce assado feito com ovos, leite, açúcar e canela"
   },
   {
     "word": "Sério",
@@ -3223,14 +3220,14 @@
     "classes": [
       "Verbo"
     ],
-    "definition": "Dar sinal de. Têr o sentido de"
+    "definition": "Dar sinal de. ter o sentido de"
   },
   {
     "word": "Simples",
     "classes": [
       "Substantivo"
     ],
-    "definition": "(Alter. errónea de cimbres.) (V. cimbre)"
+    "definition": "(Alter. errónea de cimbres.)"
   },
   {
     "word": "Singular",
@@ -3268,11 +3265,25 @@
     "definition": "Ligar por baixo do queixo"
   },
   {
+    "word": "Sorumbático",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Pessoa fechada, triste e de aparência pouco sociável"
+  },
+  {
+    "word": "Sovela",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Ferramenta pontuda de sapateiro usada para furar o couro antes de costurar"
+  },
+  {
     "word": "Sovina",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Mesquinho, miserável, (falando-se de coisas ou actos)"
+    "definition": "Mesquinho, miserável, (falando-se de coisas ou atos)"
   },
   {
     "word": "Subir",
@@ -3286,14 +3297,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "Excesso de producção"
-  },
-  {
-    "word": "Tabescente",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "O mesmo que tábido"
+    "definition": "Excesso de produção"
   },
   {
     "word": "Tabidez",
@@ -3301,6 +3305,13 @@
       "Substantivo"
     ],
     "definition": "Estado ou qualidade de tábido"
+  },
+  {
+    "word": "Taciturno",
+    "classes": [
+      "Adjetivo"
+    ],
+    "definition": "Pessoa silenciosa, fechada e pouco disposta a conversar"
   },
   {
     "word": "Tamaral",
@@ -3314,7 +3325,7 @@
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Que tartamudeia. Gago. Que se exprime mal. Que tem difficuldade em lêr pronunciando. Hesitante, entaramelado"
+    "definition": "Que tartamudeia. Gago. Que se exprime mal. Que tem dificuldade em ler pronunciando. Hesitante, entaramelado"
   },
   {
     "word": "Tedioso",
@@ -3331,11 +3342,25 @@
     "definition": "Insistir em. Pretender com insistência"
   },
   {
+    "word": "Temple",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Nome antigo dado à ordem militar dos Templários"
+  },
+  {
     "word": "Terral",
     "classes": [
       "Adjetivo"
     ],
-    "definition": "Relativo á terra; que sopra da terra"
+    "definition": "Relativo à terra; que sopra da terra"
+  },
+  {
+    "word": "Tijuco",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Charco ou terreno cheio de lama em que é fácil atolar"
   },
   {
     "word": "Tolaz",
@@ -3345,18 +3370,11 @@
     "definition": "Muito tolo, pacóvio. Que se deixa enganar facilmente"
   },
   {
-    "word": "Torgo",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que torga"
-  },
-  {
     "word": "Traginante",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que acarreta mercadorias; carreiro"
+    "definition": "Aquele que acarreta mercadorias; carreiro"
   },
   {
     "word": "Transmontar",
@@ -3380,13 +3398,6 @@
     "definition": "Destreza na luta ou na esgrima. Ardil; manha; estratagema"
   },
   {
-    "word": "Trincolejar",
-    "classes": [
-      "Verbo"
-    ],
-    "definition": "O mesmo que telintar"
-  },
-  {
     "word": "Trissar",
     "classes": [
       "Verbo"
@@ -3401,18 +3412,11 @@
     "definition": "Atuchado; endurecido; reforçado"
   },
   {
-    "word": "Universidade",
+    "word": "Ubérrimo",
     "classes": [
-      "Substantivo"
+      "Adjetivo"
     ],
-    "definition": "O mesmo que universalidade"
-  },
-  {
-    "word": "Útil",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "Utilidade; aquillo que é útil"
+    "definition": "Extremamente fértil ou capaz de produzir com muita abundância"
   },
   {
     "word": "Vacum",
@@ -3427,6 +3431,13 @@
       "Adjetivo"
     ],
     "definition": "Que não contém nada. Apenas cheio do ar. Vazio; despejado"
+  },
+  {
+    "word": "Valdevinos",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Indivíduo vadio que gosta de festas e da vida boêmia"
   },
   {
     "word": "Vático",
@@ -3454,7 +3465,7 @@
     "classes": [
       "Substantivo"
     ],
-    "definition": "ato de vedar; prohibição"
+    "definition": "Ato de vedar; proibição"
   },
   {
     "word": "Veludoso",
@@ -3464,18 +3475,11 @@
     "definition": "Semelhante ao veludo; macio como o veludo"
   },
   {
-    "word": "Viminoso",
-    "classes": [
-      "Adjetivo"
-    ],
-    "definition": "O mesmo que vimíneo"
-  },
-  {
-    "word": "Virgem",
+    "word": "Vicissitude",
     "classes": [
       "Substantivo"
     ],
-    "definition": "Aquelle que é virgem"
+    "definition": "Mudança inesperada de circunstâncias que altera o rumo da vida"
   },
   {
     "word": "Voltário",
@@ -3485,18 +3489,11 @@
     "definition": "Volúvel; inconstante"
   },
   {
-    "word": "Zancarrão",
-    "classes": [
-      "Substantivo"
-    ],
-    "definition": "O mesmo que sancarrão"
-  },
-  {
     "word": "Zingar",
     "classes": [
       "Verbo"
     ],
-    "definition": "Manejar a zinga. (V. gingar)"
+    "definition": "Manejar a zinga"
   },
   {
     "word": "Zingrar",
@@ -3504,5 +3501,12 @@
       "Verbo"
     ],
     "definition": "Dizer motejos. Não dar importância"
+  },
+  {
+    "word": "Zurrapa",
+    "classes": [
+      "Substantivo"
+    ],
+    "definition": "Vinho de qualidade ruim ou que já está estragado"
   }
 ]

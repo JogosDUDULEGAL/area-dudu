@@ -21,12 +21,13 @@ const (
 type Phase string
 
 const (
-	PhaseLobby   Phase = "lobby"
-	PhaseRules   Phase = "rules"
-	PhaseWriting Phase = "writing"
-	PhaseVoting  Phase = "voting"
-	PhaseReveal  Phase = "reveal"
-	PhaseFinal   Phase = "final"
+	PhaseLobby         Phase = "lobby"
+	PhaseRules         Phase = "rules"
+	PhaseWriting       Phase = "writing"
+	PhaseVoting        Phase = "voting"
+	PhaseRevealAuthors Phase = "revealAuthors"
+	PhaseReveal        Phase = "reveal"
+	PhaseFinal         Phase = "final"
 )
 
 var Themes = []string{"rosa", "vermelho", "verde", "roxo", "amarelo", "azul"}
@@ -38,7 +39,7 @@ type Word struct {
 }
 type Player struct {
 	ID, SessionToken, Name, Theme, Answer, Vote, ExactVote string
-	Host, Connected, Ready, Submitted, Continued           bool
+	Host, Connected, Ready, Submitted                      bool
 	Score                                                  int
 }
 type Option struct{ ID, Text, OwnerID, OwnerName, Kind string }
@@ -54,6 +55,9 @@ type Room struct {
 	Current          Word
 	Deadline         time.Time
 	Options          []Option
+	LastOptionOrder  string
+	RevealOrder      []string
+	RevealIndex      int
 }
 
 //go:embed words.json
@@ -179,6 +183,17 @@ func (r *Room) SubmitAnswer(id, text string) bool {
 	r.touch()
 	return true
 }
+func (r *Room) EditAnswer(id string) bool {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	p := r.Players[id]
+	if r.Phase != PhaseWriting || p == nil || !p.Submitted || time.Now().After(r.Deadline) {
+		return false
+	}
+	p.Submitted = false
+	r.touch()
+	return true
+}
 func (r *Room) Vote(id, opt string) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
@@ -197,6 +212,19 @@ func (r *Room) Vote(id, opt string) bool {
 	}
 	p.Vote = opt
 	if r.all(func(p *Player) bool { return p.Vote != "" }) {
+		r.beginAuthorReveal()
+	}
+	r.touch()
+	return true
+}
+func (r *Room) RevealAnswer(id string) bool {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	if r.Phase != PhaseRevealAuthors || r.RevealIndex >= len(r.RevealOrder) || r.RevealOrder[r.RevealIndex] != id {
+		return false
+	}
+	r.RevealIndex++
+	if r.RevealIndex >= len(r.RevealOrder) {
 		r.Phase = PhaseReveal
 	}
 	r.touch()
@@ -215,19 +243,6 @@ func (r *Room) ExactVote(id, target string) bool {
 	p.ExactVote = target
 	if r.all(func(p *Player) bool { return p.ExactVote != "" }) {
 		r.scoreRound()
-	}
-	r.touch()
-	return true
-}
-func (r *Room) Continue(id string) bool {
-	r.mu.Lock()
-	defer r.mu.Unlock()
-	p := r.Players[id]
-	if r.Phase != PhaseReveal || p == nil || p.ExactVote == "" || p.Continued {
-		return false
-	}
-	p.Continued = true
-	if r.all(func(p *Player) bool { return p.Continued }) {
 		if r.Round >= Rounds {
 			r.Phase = PhaseFinal
 		} else {
@@ -258,6 +273,8 @@ func (r *Room) beginRound(now time.Time) {
 	r.Current = r.Deck[r.DeckIndex]
 	r.DeckIndex++
 	r.Options = nil
+	r.RevealOrder = nil
+	r.RevealIndex = 0
 	r.Phase = PhaseWriting
 	r.Deadline = now.Add(WritingDuration)
 	for _, p := range r.Players {
@@ -265,51 +282,54 @@ func (r *Room) beginRound(now time.Time) {
 		p.Vote = ""
 		p.ExactVote = ""
 		p.Submitted = false
-		p.Continued = false
 	}
+}
+func (r *Room) beginAuthorReveal() {
+	rotated := append([]string(nil), r.Order...)
+	if len(rotated) > 0 {
+		shift := (r.Round - 1) % len(rotated)
+		rotated = append(rotated[shift:], rotated[:shift]...)
+	}
+	r.RevealOrder = r.RevealOrder[:0]
+	for _, id := range rotated {
+		if p := r.Players[id]; p != nil && p.Connected {
+			r.RevealOrder = append(r.RevealOrder, id)
+		}
+	}
+	r.RevealIndex = 0
+	r.Phase = PhaseRevealAuthors
 }
 func (r *Room) buildOptions() {
 	wrong := r.Deck[(r.DeckIndex+137)%len(r.Deck)]
-	correct := style(r.Current.Definition, r.Current.Word, r.Round)
-	falseText := style(wrong.Definition, r.Current.Word, r.Round+3)
+	correct := normalize(r.Current.Definition)
+	falseText := normalize(wrong.Definition)
 	opts := []Option{{ID: "official", Text: correct, Kind: "correct"}, {ID: "decoy", Text: falseText, Kind: "wrong"}}
 	for _, id := range r.Order {
 		p := r.Players[id]
 		opts = append(opts, Option{ID: "player-" + id, Text: normalize(p.Answer), OwnerID: id, OwnerName: p.Name, Kind: "player"})
 	}
 	rand.Shuffle(len(opts), func(i, j int) { opts[i], opts[j] = opts[j], opts[i] })
+	orderKey := optionOrderKey(opts)
+	if orderKey == r.LastOptionOrder && len(opts) > 1 {
+		opts[0], opts[1] = opts[1], opts[0]
+		orderKey = optionOrderKey(opts)
+	}
+	r.LastOptionOrder = orderKey
 	r.Options = opts
 	r.Phase = PhaseVoting
 }
-func style(base, word string, n int) string {
-	base = normalize(base)
-	switch n % 6 {
-	case 0:
-		return base
-	case 1:
-		return normalize("É " + lowerFirst(base))
-	case 2:
-		return normalize("A palavra " + word + " significa " + lowerFirst(base))
-	case 3:
-		return normalize("Em poucas palavras, " + lowerFirst(base))
-	case 4:
-		return normalize("Nome dado a " + lowerFirst(base))
-	default:
-		return normalize("Diz respeito a " + lowerFirst(base))
+func optionOrderKey(options []Option) string {
+	ids := make([]string, len(options))
+	for i, option := range options {
+		ids[i] = option.ID
 	}
+	return strings.Join(ids, "|")
 }
 func normalize(s string) string {
 	s = strings.TrimSpace(strings.TrimRight(strings.TrimSpace(s), ".!;:"))
 	rr := []rune(s)
 	if len(rr) > 0 {
 		rr[0] = unicode.ToUpper(rr[0])
-	}
-	return string(rr)
-}
-func lowerFirst(s string) string {
-	rr := []rune(s)
-	if len(rr) > 0 {
-		rr[0] = unicode.ToLower(rr[0])
 	}
 	return string(rr)
 }
@@ -404,27 +424,33 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 	players := []map[string]any{}
 	for _, pid := range r.Order {
 		p := r.Players[pid]
-		row := map[string]any{"id": p.ID, "name": p.Name, "theme": p.Theme, "host": p.Host, "connected": p.Connected, "ready": p.Ready, "submitted": p.Submitted, "voted": p.Vote != "", "exactVoted": p.ExactVote != "", "continued": p.Continued}
+		row := map[string]any{"id": p.ID, "name": p.Name, "theme": p.Theme, "host": p.Host, "connected": p.Connected, "ready": p.Ready, "submitted": p.Submitted, "voted": p.Vote != "", "exactVoted": p.ExactVote != ""}
 		if r.Phase == PhaseFinal {
 			row["score"] = p.Score
 		}
 		players = append(players, row)
 	}
-	view := map[string]any{"type": "state", "code": r.Code, "phase": r.Phase, "round": r.Round, "rounds": Rounds, "players": players, "me": map[string]any{"id": id, "host": me.Host, "theme": me.Theme, "submitted": me.Submitted, "voted": me.Vote != "", "exactVoted": me.ExactVote != "", "continued": me.Continued}, "revision": r.Revision}
-	if r.Phase == PhaseWriting || r.Phase == PhaseVoting || r.Phase == PhaseReveal {
+	view := map[string]any{"type": "state", "code": r.Code, "phase": r.Phase, "round": r.Round, "rounds": Rounds, "players": players, "me": map[string]any{"id": id, "host": me.Host, "theme": me.Theme, "submitted": me.Submitted, "voted": me.Vote != "", "exactVoted": me.ExactVote != ""}, "revision": r.Revision}
+	if r.Phase == PhaseWriting || r.Phase == PhaseVoting || r.Phase == PhaseRevealAuthors || r.Phase == PhaseReveal {
 		view["word"] = r.Current.Word
 		view["classes"] = r.Current.Classes
 	}
 	if r.Phase == PhaseWriting {
 		view["deadline"] = r.Deadline.UnixMilli()
+		view["answer"] = me.Answer
 	}
-	if r.Phase == PhaseVoting || r.Phase == PhaseReveal {
+	if r.Phase == PhaseVoting || r.Phase == PhaseRevealAuthors || r.Phase == PhaseReveal {
 		opts := []map[string]any{}
 		for _, o := range r.Options {
 			x := map[string]any{"id": o.ID, "text": o.Text, "isOwn": o.OwnerID == id}
-			if r.Phase == PhaseReveal {
+			ownerRevealed := r.Phase == PhaseReveal || (r.Phase == PhaseRevealAuthors && o.OwnerID != "" && indexOf(r.RevealOrder, o.OwnerID) < r.RevealIndex)
+			if ownerRevealed {
 				x["ownerName"] = o.OwnerName
-				x["kind"] = o.Kind
+				if r.Phase == PhaseReveal {
+					x["kind"] = o.Kind
+				}
+			}
+			if r.Phase == PhaseRevealAuthors || r.Phase == PhaseReveal {
 				voters := []string{}
 				for _, p := range r.Players {
 					if p.Vote == o.ID {
@@ -432,10 +458,22 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 					}
 				}
 				x["voters"] = voters
+				exactVoters := []string{}
+				for _, p := range r.Players {
+					if o.OwnerID != "" && p.ExactVote == o.OwnerID {
+						exactVoters = append(exactVoters, p.Name)
+					}
+				}
+				x["exactVoters"] = exactVoters
 			}
 			opts = append(opts, x)
 		}
 		view["options"] = opts
+	}
+	if r.Phase == PhaseRevealAuthors && r.RevealIndex < len(r.RevealOrder) {
+		view["revealPlayerId"] = r.RevealOrder[r.RevealIndex]
+		view["revealPlayerName"] = r.Players[r.RevealOrder[r.RevealIndex]].Name
+		view["revealedCount"] = r.RevealIndex
 	}
 	if r.Phase == PhaseFinal {
 		ranking := append([]map[string]any(nil), players...)
@@ -443,4 +481,13 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 		view["ranking"] = ranking
 	}
 	return view
+}
+
+func indexOf(items []string, wanted string) int {
+	for i, item := range items {
+		if item == wanted {
+			return i
+		}
+	}
+	return len(items)
 }
