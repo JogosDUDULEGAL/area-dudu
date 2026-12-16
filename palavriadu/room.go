@@ -66,8 +66,8 @@ var wordPool = loadWords()
 
 func loadWords() []Word {
 	var w []Word
-	if json.Unmarshal(wordsJSON, &w) != nil || len(w) != 500 {
-		panic("palavriadu: words.json precisa ter 500 palavras")
+	if json.Unmarshal(wordsJSON, &w) != nil || len(w) < 700 {
+		panic("palavriadu: words.json precisa ter ao menos 700 palavras verificadas")
 	}
 	return w
 }
@@ -183,6 +183,17 @@ func (r *Room) SubmitAnswer(id, text string) bool {
 	r.touch()
 	return true
 }
+func (r *Room) SaveDraft(id, text string) bool {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	p := r.Players[id]
+	text = strings.TrimSpace(text)
+	if r.Phase != PhaseWriting || p == nil || p.Submitted || len([]rune(text)) > 360 {
+		return false
+	}
+	p.Answer = text
+	return true
+}
 func (r *Room) EditAnswer(id string) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
@@ -260,7 +271,9 @@ func (r *Room) AdvanceExpired(now time.Time) bool {
 	}
 	for _, p := range r.Players {
 		if !p.Submitted {
-			p.Answer = "Não consegui definir a palavra"
+			if strings.TrimSpace(p.Answer) == "" {
+				p.Answer = "Não consegui definir a palavra"
+			}
 			p.Submitted = true
 		}
 	}
@@ -306,7 +319,7 @@ func (r *Room) buildOptions() {
 	opts := []Option{{ID: "official", Text: correct, Kind: "correct"}, {ID: "decoy", Text: falseText, Kind: "wrong"}}
 	for _, id := range r.Order {
 		p := r.Players[id]
-		opts = append(opts, Option{ID: "player-" + id, Text: normalize(p.Answer), OwnerID: id, OwnerName: p.Name, Kind: "player"})
+		opts = append(opts, Option{ID: "player-" + id, Text: strings.TrimSpace(p.Answer), OwnerID: id, OwnerName: p.Name, Kind: "player"})
 	}
 	rand.Shuffle(len(opts), func(i, j int) { opts[i], opts[j] = opts[j], opts[i] })
 	orderKey := optionOrderKey(opts)
@@ -340,7 +353,10 @@ func (r *Room) scoreRound() {
 			counts[p.ExactVote]++
 		}
 	}
-	threshold := (len(r.Order)-1)/2 + 1
+	// Metade dos votos elegíveis já vale a cravada: num empate de 1 a 1,
+	// por exemplo, a resposta indicada recebe os cinco pontos.
+	eligible := len(r.Order) - 1
+	threshold := (eligible + 1) / 2
 	exact := map[string]bool{}
 	for id, n := range counts {
 		exact[id] = n >= threshold

@@ -18,8 +18,8 @@ func roomWithPlayers(t *testing.T) (*Room, string, string) {
 	return r, "a", "b"
 }
 
-func TestPoolHasExactly500VerifiedWords(t *testing.T) {
-	if len(wordPool) != 500 {
+func TestPoolHasAtLeast700VerifiedWords(t *testing.T) {
+	if len(wordPool) < 700 {
 		t.Fatalf("pool=%d", len(wordPool))
 	}
 	seen := map[string]bool{}
@@ -153,7 +153,7 @@ func TestAuthorsAndExactVotesAppearProgressively(t *testing.T) {
 }
 
 func TestWordsFollowDisplayFormat(t *testing.T) {
-	required := map[string]bool{"Almotolia": false, "Alféloa": false, "Marralhar": false, "Engazopar": false, "Cambito": false, "Temple": false, "Alcatruz": false, "Samburá": false, "Escolástico": false, "Sachola": false, "Bestunto": false, "Zurrapa": false, "Peralvilho": false, "Sal": false, "Sovela": false, "Sericaia": false, "Betarda": false, "Valdevinos": false, "Gomil": false, "Fateixa": false, "Barafustar": false, "Abrunho": false, "Bilra": false, "Madraço": false, "Escabelo": false, "Tijuco": false, "Algar": false, "Capilé": false}
+	required := map[string]bool{"Abantesma": false, "Alcatruz": false, "Barafustar": false, "Bestunto": false, "Cambito": false, "Capilé": false, "Dacriocisto": false, "Pusilânime": false, "Samburá": false, "Sericaia": false, "Sovela": false, "Zurrapa": false}
 	for _, w := range wordPool {
 		if strings.ContainsAny(w.Word, "/\\") || strings.Contains(w.Word, "formaDeEscrever") {
 			t.Fatalf("grafia inválida: %s", w.Word)
@@ -190,5 +190,44 @@ func TestWritingTimeoutBuildsVote(t *testing.T) {
 	}
 	if r.Phase != PhaseVoting || len(r.Options) != 4 {
 		t.Fatalf("fase=%s opções=%d", r.Phase, len(r.Options))
+	}
+}
+
+func TestWritingTimeoutKeepsUnsubmittedDraft(t *testing.T) {
+	r, a, b := roomWithPlayers(t)
+	r.Start(a)
+	r.Ready(a)
+	r.Ready(b)
+	if !r.SaveDraft(a, "Uma definição ainda incompleta") {
+		t.Fatal("rascunho rejeitado")
+	}
+	r.AdvanceExpired(time.Now().Add(WritingDuration + time.Second))
+	found := false
+	for _, option := range r.Options {
+		if option.OwnerID == a {
+			found = true
+			if option.Text != "Uma definição ainda incompleta" {
+				t.Fatalf("rascunho=%q", option.Text)
+			}
+		}
+	}
+	if !found {
+		t.Fatal("resposta do jogador ausente")
+	}
+}
+
+func TestExactAnswerWinsWithOneToOneTie(t *testing.T) {
+	r := NewRoom("ABCD")
+	for i, id := range []string{"a", "b", "c"} {
+		if _, reason := r.AddPlayer(id, id, i == 0); reason != "" {
+			t.Fatal(reason)
+		}
+	}
+	r.Players["a"].ExactVote = "c"
+	r.Players["b"].ExactVote = "c"
+	r.Players["c"].ExactVote = "a"
+	r.scoreRound()
+	if r.Players["c"].Score != 5 {
+		t.Fatalf("pontuação=%d", r.Players["c"].Score)
 	}
 }

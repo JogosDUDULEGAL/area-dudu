@@ -159,6 +159,13 @@ func handlePalavriaWebSocket(w http.ResponseWriter, req *http.Request) {
 			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.SubmitAnswer(playerID, d.Text) {
 				broadcastPalavria(room)
 			}
+		case "answerDraft":
+			var d struct {
+				Text string `json:"text"`
+			}
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil {
+				room.SaveDraft(playerID, d.Text)
+			}
 		case "editAnswer":
 			if room != nil && room.EditAnswer(playerID) {
 				broadcastPalavria(room)
