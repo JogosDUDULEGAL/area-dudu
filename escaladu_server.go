@@ -151,7 +151,8 @@ func handleEscalaWebSocket(w http.ResponseWriter, req *http.Request) {
 				broadcastEscala(room)
 			}
 		case "start":
-			if room != nil && room.Start(playerID, time.Now()) {
+			if room != nil {
+				room.Start(playerID, time.Now())
 				broadcastEscala(room)
 			}
 		case "bid":
@@ -163,6 +164,40 @@ func handleEscalaWebSocket(w http.ResponseWriter, req *http.Request) {
 			}
 		case "readyMatch":
 			if room != nil && room.ReadyMatch(playerID, time.Now()) {
+				broadcastEscala(room)
+			}
+		case "place":
+			var d struct {
+				CardID string `json:"cardId"`
+				Target int    `json:"target"`
+			}
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.Place(playerID, d.CardID, d.Target) {
+				broadcastEscala(room)
+			} else {
+				escalaError(conn, "posicao_invalida")
+			}
+		case "tactics":
+			var d struct {
+				Tactics escaladu.Tactics `json:"tactics"`
+				Confirm bool             `json:"confirm"`
+			}
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.SetTactics(playerID, d.Tactics, d.Confirm) {
+				broadcastEscala(room)
+			} else {
+				escalaError(conn, "tatica_invalida")
+			}
+		case "liveTactic":
+			var d struct {
+				Kind  string `json:"kind"`
+				Value int    `json:"value"`
+			}
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.LiveTactic(playerID, d.Kind, d.Value) {
+				broadcastEscala(room)
+			} else {
+				escalaError(conn, "aguarde_tatica")
+			}
+		case "pass":
+			if room != nil && room.Pass(playerID, time.Now()) {
 				broadcastEscala(room)
 			}
 		case "nextRound":

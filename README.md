@@ -6,7 +6,21 @@ Jogo multiplayer de blefe com sete palavras raras. Cada rodada dá 90 segundos p
 
 A seleção de 500 vocábulos é validada contra o [Unitex-PB](https://github.com/datasets-br/unitex-pt-br) (LGPL-LR). As definições de referência derivam do [Dicionário Aberto](https://dicionario-aberto.net/recursos) (CC BY-SA 2.5 Portugal). O script `scripts/generate_palavriadu_words.ps1` documenta e reproduz o cruzamento das fontes.
 
-Quatro jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
+Cinco jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
+
+## EscalaDu
+
+Salas de 2 a 30 técnicos, 20 clubes em carrossel manual e seis formações fixas: 1-1-2, 1-2-1, 2-0-2, 1-3, 2-1-1 e 3-1. A base contém as 240 cartas com clubes, perfis e overalls fornecidos para o jogo. `scripts/import_escaladu_players.ps1 -Source caminho-do-arquivo.txt` reproduz a importação.
+
+O leilão oferece exatamente 7 cartas únicas por participante (até 210), com preferência global pelas faixas de overall 10/20/30/25/15%, redistribuição por escassez e prioridade à viabilidade das posições. Cada técnico termina com cinco titulares e dois reservas. As compras aguardam o posicionamento no campo; os híbridos podem trocar de vaga legal durante o leilão, sem mudar a formação. Cartas faltantes são preenchidas pelo menor overall compatível disponível no lote, preservando a possibilidade de completar os demais times.
+
+Cada oferta dura 10 segundos; lances nos últimos 5 acrescentam 1 segundo. Todos passando antecipam a resolução. O campo e o saldo de todos os participantes são públicos e atualizados por WebSocket.
+
+Depois do leilão, todos confirmam sete configurações táticas. O simulador `tactics-v1` executa 90 ticks em 40 segundos (20 por tempo), com peso competitivo de 65% para qualidade e 35% para táticas/encaixe. Atributos derivam exclusivamente do perfil e overall. Energia, faltas, cartões e expulsões afetam os lances seguintes. Apenas plano e estilo podem ser alterados ao vivo, com intervalo de cinco ticks por controle. Não há substituições durante as partidas.
+
+O campeonato é todos contra todos e final entre os dois primeiros. A rodada seguinte aguarda todos os confrontos. A final empatada é decidida nos pênaltis, separadamente do placar dos 90 minutos simulados.
+
+Verificação: `go test ./...` inclui leilão com 30 participantes, escalações, exemplo numérico da especificação, comandos ao vivo, liga até o campeão e calibração de 10.000 partidas por cenário. Para testes rápidos: `go test ./... -short`. O roteiro `scripts/test_escaladu_ui.cjs` usa Playwright em `.ui-test` e servidor local na porta 8080 para testar desktop e celular, incluindo final e nova partida.
 
 ## Rodar localmente
 
@@ -20,6 +34,8 @@ Acesse `http://localhost:8080`. O portal permite escolher entre:
 - `http://localhost:8080/tier-du`: o Tier Du original.
 - `http://localhost:8080/dusic`: o jogo musical de adivinhar anos.
 - `http://localhost:8080/perdufil`: o jogo de dedução por dicas com tabuleiro online.
+- `http://localhost:8080/palavriadu`: o jogo de palavras e blefes.
+- `http://localhost:8080/escaladu`: leilão, escalação e campeonato de futebol.
 
 ## PerDufil
 

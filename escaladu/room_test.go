@@ -1,13 +1,14 @@
 package escaladu
 
 import (
+	"fmt"
 	"testing"
 	"time"
 )
 
 func TestCatalogAndFormations(t *testing.T) {
-	if len(footballers) != 200 {
-		t.Fatalf("catálogo = %d; esperado 200", len(footballers))
+	if len(footballers) != 240 {
+		t.Fatalf("catálogo = %d; esperado 240", len(footballers))
 	}
 	goalkeepers := 0
 	for _, p := range footballers {
@@ -18,7 +19,7 @@ func TestCatalogAndFormations(t *testing.T) {
 	if goalkeepers < 15 {
 		t.Fatalf("goleiros = %d; esperado ao menos 15", goalkeepers)
 	}
-	if len(Formations) != 10 || len(Representatives) != 20 {
+	if len(Formations) != 6 || len(Representatives) != 20 {
 		t.Fatalf("configuração incompleta: %d formações, %d representantes", len(Formations), len(Representatives))
 	}
 	for _, f := range Formations {
@@ -45,11 +46,11 @@ func TestLobbyAuctionAndSchedule(t *testing.T) {
 	if !r.Start("a", time.Now()) || r.Phase != PhaseAuction {
 		t.Fatal("anfitrião não iniciou o leilão")
 	}
-	if len(r.AuctionPool) != 48 {
-		t.Fatalf("lote = %d; esperado 48", len(r.AuctionPool))
+	if len(r.AuctionPool) != 28 {
+		t.Fatalf("lote = %d; esperado 28", len(r.AuctionPool))
 	}
 	r.finishAuction()
-	if r.Phase != PhaseLeague || len(r.Rounds) != 3 {
+	if r.Phase != PhaseTactics || len(r.Rounds) != 3 {
 		t.Fatalf("campeonato inválido: fase %s, rodadas %d", r.Phase, len(r.Rounds))
 	}
 	matches := 0
@@ -61,10 +62,34 @@ func TestLobbyAuctionAndSchedule(t *testing.T) {
 	}
 }
 
-func TestAuctionAlwaysOffersTwelvePerPlayer(t *testing.T) {
+func TestAuctionAlwaysOffersSevenPerPlayer(t *testing.T) {
 	for count := 2; count <= MaxPlayers; count++ {
-		if got := len(buildAuctionPool(count)); got != 12*count {
-			t.Fatalf("%d jogadores receberam lote de %d; esperado %d", count, got, 12*count)
+		pool := testRoom(t, count).AuctionPool
+		if got := len(pool); got != OffersPerPlayer*count {
+			t.Fatalf("%d participantes receberam %d ofertas; esperado %d", count, got, OffersPerPlayer*count)
 		}
+		seen := map[string]bool{}
+		for _, player := range pool {
+			if seen[player.ID] {
+				t.Fatalf("jogador repetido: %s", player.ID)
+			}
+			seen[player.ID] = true
+		}
+	}
+}
+
+func TestRoomAcceptsThirtyParticipants(t *testing.T) {
+	r := NewRoom("FULL")
+	for i := 0; i < 30; i++ {
+		id := fmt.Sprintf("p%d", i)
+		if _, reason := r.AddPlayer(id, id, i == 0); reason != "" {
+			t.Fatal(reason)
+		}
+	}
+	if _, reason := r.AddPlayer("extra", "extra", false); reason != "sala_cheia" {
+		t.Fatalf("31º participante: %s", reason)
+	}
+	if got := len(testRoom(t, 30).AuctionPool); got != 210 {
+		t.Fatalf("ofertas para sala cheia: %d", got)
 	}
 }

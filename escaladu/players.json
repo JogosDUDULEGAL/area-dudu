@@ -1,2101 +1,2458 @@
 [
   {
-    "id": "937958",
-    "name": "Lamine Yamal",
-    "club": "FC Barcelona",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 220.0
-  },
-  {
-    "id": "418560",
-    "name": "Erling Haaland",
-    "club": "Manchester City",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 220.0
-  },
-  {
-    "id": "342229",
-    "name": "Kylian Mbappé",
+    "id": "fc27-1",
+    "name": "Thibaut Courtois",
     "club": "Real Madrid",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 200.0
-  },
-  {
-    "id": "566723",
-    "name": "Michael Olise",
-    "club": "FC Bayern Munich",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 180.0
-  },
-  {
-    "id": "581678",
-    "name": "Jude Bellingham",
-    "club": "Real Madrid",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 160.0
-  },
-  {
-    "id": "683840",
-    "name": "Pedri",
-    "club": "FC Barcelona",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 150.0
-  },
-  {
-    "id": "487469",
-    "name": "Vitinha",
-    "club": "Paris Saint-Germain",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 140.0
-  },
-  {
-    "id": "502670",
-    "name": "Khvicha Kvaratskhelia",
-    "club": "Paris Saint-Germain",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 140.0
-  },
-  {
-    "id": "670681",
-    "name": "João Neves",
-    "club": "Paris Saint-Germain",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 140.0
-  },
-  {
-    "id": "371998",
-    "name": "Vinicius Junior",
-    "club": "Real Madrid",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 130.0
-  },
-  {
-    "id": "503743",
-    "name": "Morgan Rogers",
-    "club": "Chelsea FC",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 120.0
-  },
-  {
-    "id": "357662",
-    "name": "Declan Rice",
-    "club": "Arsenal FC",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 120.0
-  },
-  {
-    "id": "567576",
-    "name": "Elliot Anderson",
-    "club": "Manchester City",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 120.0
-  },
-  {
-    "id": "914562",
-    "name": "Désiré Doué",
-    "club": "Paris Saint-Germain",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 120.0
-  },
-  {
-    "id": "1390649",
-    "name": "Yan Diomande",
-    "club": "Real Madrid",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 120.0
-  },
-  {
-    "id": "648195",
-    "name": "Enzo Fernández",
-    "club": "Manchester City",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 120.0
-  },
-  {
-    "id": "576024",
-    "name": "Julián Álvarez",
-    "club": "Atlético de Madrid",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 110.0
-  },
-  {
-    "id": "433177",
-    "name": "Bukayo Saka",
-    "club": "Arsenal FC",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 110.0
-  },
-  {
-    "id": "636703",
-    "name": "Fermín López",
-    "club": "FC Barcelona",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 110.0
-  },
-  {
-    "id": "607223",
-    "name": "Rayan Cherki",
-    "club": "Manchester City",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 110.0
-  },
-  {
-    "id": "568177",
-    "name": "Cole Palmer",
-    "club": "Chelsea FC",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 110.0
-  },
-  {
-    "id": "962110",
-    "name": "Pau Cubarsí",
-    "club": "FC Barcelona",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 100.0
-  },
-  {
-    "id": "288230",
-    "name": "Ousmane Dembélé",
-    "club": "Paris Saint-Germain",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 100.0
-  },
-  {
-    "id": "708265",
-    "name": "Bradley Barcola",
-    "club": "Liverpool FC",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 100.0
-  },
-  {
-    "id": "687626",
-    "name": "Moisés Caicedo",
-    "club": "Chelsea FC",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 100.0
-  },
-  {
-    "id": "861410",
-    "name": "Arda Güler",
-    "club": "Real Madrid",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 100.0
-  },
-  {
-    "id": "626724",
-    "name": "João Pedro",
-    "club": "Chelsea FC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 100.0
-  },
-  {
-    "id": "495666",
-    "name": "William Saliba",
-    "club": "Arsenal FC",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 100.0
-  },
-  {
-    "id": "451276",
-    "name": "Dominik Szoboszlai",
-    "club": "Liverpool FC",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 100.0
-  },
-  {
-    "id": "792380",
-    "name": "Aleksandar Pavlovic",
-    "club": "FC Bayern Munich",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 90.0
-  },
-  {
-    "id": "349066",
-    "name": "Alexander Isak",
-    "club": "Liverpool FC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 90.0
-  },
-  {
-    "id": "1097139",
-    "name": "Ayyoub Bouaddi",
-    "club": "Manchester City",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 90.0
-  },
-  {
-    "id": "369081",
-    "name": "Federico Valverde",
-    "club": "Real Madrid",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 90.0
-  },
-  {
-    "id": "397033",
-    "name": "Sandro Tonali",
-    "club": "Tottenham Hotspur",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 90.0
-  },
-  {
-    "id": "598577",
-    "name": "Florian Wirtz",
-    "club": "Liverpool FC",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 85.0
-  },
-  {
-    "id": "406625",
-    "name": "Lautaro Martínez",
-    "club": "Inter Milan",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 85.0
-  },
-  {
-    "id": "810092",
-    "name": "Warren Zaïre-Emery",
-    "club": "Paris Saint-Germain",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "398073",
-    "name": "Achraf Hakimi",
-    "club": "Paris Saint-Germain",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "948294",
-    "name": "Nico Paz",
-    "club": "Como 1907",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "583255",
-    "name": "Antoine Semenyo",
-    "club": "Manchester City",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "580195",
-    "name": "Jamal Musiala",
-    "club": "FC Bayern Munich",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "709726",
-    "name": "Hugo Ekitiké",
-    "club": "Liverpool FC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "1056993",
-    "name": "Estêvão",
-    "club": "Chelsea FC",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "429014",
-    "name": "Morgan Gibbs-White",
-    "club": "Nottingham Forest",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "316264",
-    "name": "Martin Ødegaard",
-    "club": "Arsenal FC",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "503733",
-    "name": "Anthony Gordon",
-    "club": "FC Barcelona",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "616341",
-    "name": "Nuno Mendes",
-    "club": "Paris Saint-Germain",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "661171",
-    "name": "Willian Pacho",
-    "club": "Paris Saint-Germain",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 80.0
-  },
-  {
-    "id": "344695",
-    "name": "Dayot Upamecano",
-    "club": "FC Bayern Munich",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "627442",
-    "name": "Benjamin Šeško",
-    "club": "Manchester United",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "820374",
-    "name": "Kobbie Mainoo",
-    "club": "Manchester United",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "413039",
-    "name": "Bryan Mbeumo",
-    "club": "Manchester United",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "744149",
-    "name": "Adam Wharton",
-    "club": "Crystal Palace",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "517894",
-    "name": "Matheus Cunha",
-    "club": "Manchester United",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "392757",
-    "name": "Marc Guéhi",
-    "club": "Manchester City",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "845654",
-    "name": "Kenan Yıldız",
-    "club": "Juventus FC",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "478573",
-    "name": "Ryan Gravenberch",
-    "club": "Liverpool FC",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "434675",
-    "name": "Cody Gakpo",
-    "club": "Liverpool FC",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "475959",
-    "name": "Josko Gvardiol",
-    "club": "Manchester City",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "486049",
-    "name": "Jérémy Doku",
-    "club": "Manchester City",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "520624",
-    "name": "Bruno Guimarães",
-    "club": "Arsenal FC",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "435338",
-    "name": "Gabriel",
-    "club": "Arsenal FC",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 75.0
-  },
-  {
-    "id": "955357",
-    "name": "Junior Kroupi",
-    "club": "AFC Bournemouth",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "855256",
-    "name": "Alex Scott",
-    "club": "AFC Bournemouth",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "413112",
-    "name": "Aurélien Tchouaméni",
-    "club": "Real Madrid",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "880245",
-    "name": "Mateus Fernandes",
-    "club": "Tottenham Hotspur",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "534033",
-    "name": "Alexis Mac Allister",
-    "club": "Liverpool FC",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "480692",
-    "name": "Luis Díaz",
-    "club": "FC Bayern Munich",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "775605",
-    "name": "Pablo Barrios",
-    "club": "Atlético de Madrid",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "743413",
-    "name": "Nico O'Reilly",
-    "club": "Manchester City",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "411295",
-    "name": "Raphinha",
-    "club": "FC Barcelona",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "420243",
-    "name": "Jurriën Timber",
-    "club": "Arsenal FC",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 70.0
-  },
-  {
-    "id": "739443",
-    "name": "Igor Thiago",
-    "club": "Brentford FC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "315853",
-    "name": "Alessandro Bastoni",
-    "club": "Inter Milan",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "502821",
-    "name": "Riccardo Calafiori",
-    "club": "Arsenal FC",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "406635",
-    "name": "Phil Foden",
-    "club": "Manchester City",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "623570",
-    "name": "Iliman Ndiaye",
-    "club": "Manchester City",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "423440",
-    "name": "Martín Zubimendi",
-    "club": "Arsenal FC",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "890721",
-    "name": "Myles Lewis-Skelly",
-    "club": "Arsenal FC",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "406640",
-    "name": "Felix Nmecha",
-    "club": "Borussia Dortmund",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "927353",
-    "name": "Johan Manzambi",
-    "club": "Aston Villa",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "892160",
-    "name": "Luka Vuskovic",
-    "club": "Brighton & Hove Albion",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "1004301",
-    "name": "Jérémy Jacquet",
-    "club": "Liverpool FC",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "973085",
-    "name": "Carlos Baleba",
-    "club": "Manchester United",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 65.0
-  },
-  {
-    "id": "610442",
-    "name": "Rasmus Højlund",
-    "club": "SSC Napoli",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "309400",
-    "name": "Kai Havertz",
-    "club": "Arsenal FC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "479999",
-    "name": "Eberechi Eze",
-    "club": "Arsenal FC",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "434224",
-    "name": "Maxence Lacroix",
-    "club": "Chelsea FC",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "487465",
-    "name": "Pedro Neto",
-    "club": "Chelsea FC",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "472423",
-    "name": "Reece James",
-    "club": "Chelsea FC",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "576314",
-    "name": "Jan Paul van Hecke",
-    "club": "Tottenham Hotspur",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "314353",
-    "name": "Trent Alexander-Arnold",
-    "club": "Real Madrid",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "624690",
-    "name": "Manu Koné",
-    "club": "AS Roma",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "284857",
-    "name": "Marc Cucurella",
-    "club": "Real Madrid",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "293385",
-    "name": "Dani Olmo",
-    "club": "FC Barcelona",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "357565",
-    "name": "Rodri",
-    "club": "FC Barcelona",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "132098",
-    "name": "Harry Kane",
-    "club": "FC Bayern Munich",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "1012564",
-    "name": "Rayan",
-    "club": "AFC Bournemouth",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "890290",
-    "name": "Dean Huijsen",
-    "club": "Real Madrid",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "1075147",
-    "name": "Lennart Karl",
-    "club": "FC Bayern Munich",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 60.0
-  },
-  {
-    "id": "326029",
-    "name": "Donyell Malen",
-    "club": "AS Roma",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "580451",
-    "name": "Martin Baturina",
-    "club": "Como 1907",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "411975",
-    "name": "Jules Koundé",
-    "club": "FC Barcelona",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "388198",
-    "name": "Nico Schlotterbeck",
-    "club": "Borussia Dortmund",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "325443",
-    "name": "Viktor Gyökeres",
-    "club": "Arsenal FC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "724129",
-    "name": "Matias Fernandez-Pardo",
-    "club": "Newcastle United",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "702869",
-    "name": "Ismael Saibari",
-    "club": "FC Bayern Munich",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "398184",
-    "name": "Ferran Torres",
-    "club": "Paris Saint-Germain",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "670858",
-    "name": "Lewis Hall",
-    "club": "Newcastle United",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "1012534",
-    "name": "Yankuba Minteh",
-    "club": "Brighton & Hove Albion",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "918969",
-    "name": "Lamine Camara",
-    "club": "AS Monaco",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 55.0
-  },
-  {
-    "id": "614258",
-    "name": "Levi Colwill",
-    "club": "Chelsea FC",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "659813",
-    "name": "Piero Hincapié",
-    "club": "Arsenal FC",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "811778",
-    "name": "Álvaro Carreras",
-    "club": "Real Madrid",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "640428",
-    "name": "Eduardo Camavinga",
-    "club": "Real Madrid",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "318528",
-    "name": "Marcus Thuram",
-    "club": "Inter Milan",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "1067904",
-    "name": "Bazoumana Touré",
-    "club": "Newcastle United",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "733576",
-    "name": "Alberto Moleiro",
-    "club": "Villarreal CF",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "1168219",
-    "name": "Said El Mala",
-    "club": "1.FC Köln",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "745200",
-    "name": "Maghnes Akliouche",
-    "club": "Paris Saint-Germain",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "844637",
-    "name": "Marc Pubill",
-    "club": "Atlético de Madrid",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "521964",
-    "name": "Malick Thiaw",
-    "club": "Newcastle United",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "255942",
-    "name": "Nicolò Barella",
-    "club": "Inter Milan",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "473169",
-    "name": "Brian Brobbey",
-    "club": "Sunderland AFC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "930781",
-    "name": "Pio Esposito",
-    "club": "Inter Milan",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "618472",
-    "name": "Castello Lukeba",
-    "club": "RB Leipzig",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "905011",
-    "name": "Ibrahim Maza",
-    "club": "Bayer 04 Leverkusen",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "1185888",
-    "name": "Ibrahim Mbaye",
-    "club": "Aston Villa",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "1108466",
-    "name": "Rio Ngumoha",
-    "club": "Liverpool FC",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "394327",
-    "name": "Boubacar Kamara",
-    "club": "Aston Villa",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "466805",
-    "name": "Nico González",
-    "club": "Newcastle United",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "550550",
-    "name": "Gonçalo Ramos",
-    "club": "AC Milan",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "258004",
-    "name": "Rúben Dias",
-    "club": "Manchester City",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "808348",
-    "name": "Mamadou Sangaré",
-    "club": "Brentford FC",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "441986",
-    "name": "Yann Bisseck",
-    "club": "Inter Milan",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "455661",
-    "name": "Nick Woltemade",
-    "club": "Juventus FC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "632349",
-    "name": "Jarell Quansah",
-    "club": "Bayer 04 Leverkusen",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "473050",
-    "name": "Kevin Schade",
-    "club": "Brentford FC",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "445939",
-    "name": "Omar Marmoush",
-    "club": "Tottenham Hotspur",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "1005649",
-    "name": "Murillo",
-    "club": "Nottingham Forest",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "557459",
-    "name": "Micky van de Ven",
-    "club": "Tottenham Hotspur",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "503770",
-    "name": "Folarin Balogun",
-    "club": "AS Monaco",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "505219",
-    "name": "James Garner",
-    "club": "Everton FC",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "413403",
-    "name": "Ezri Konsa",
-    "club": "Arsenal FC",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "763079",
-    "name": "Abdukodir Khusanov",
-    "club": "Manchester City",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "198116",
-    "name": "Federico Dimarco",
-    "club": "Inter Milan",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "691892",
-    "name": "Nathaniel Brown",
-    "club": "FC Bayern Munich",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "743591",
-    "name": "Sávio",
-    "club": "Tottenham Hotspur",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "1187629",
-    "name": "Max Dowman",
-    "club": "Arsenal FC",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 50.0
-  },
-  {
-    "id": "548111",
-    "name": "Álex Baena",
-    "club": "Atlético de Madrid",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "461496",
-    "name": "Morten Hjulmand",
-    "club": "Atlético de Madrid",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "667287",
-    "name": "Yasin Ayari",
-    "club": "Brighton & Hove Albion",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "424204",
-    "name": "Alphonso Davies",
-    "club": "FC Bayern Munich",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "776890",
-    "name": "Nicolas Jackson",
-    "club": "Aston Villa",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "743600",
-    "name": "Andrey Santos",
-    "club": "Manchester United",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "904802",
-    "name": "Jorrel Hato",
-    "club": "Chelsea FC",
-    "position": "Left-Back",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "601883",
-    "name": "Matheus Nunes",
-    "club": "Manchester City",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "895937",
-    "name": "Marco Palestra",
-    "club": "Chelsea FC",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "536835",
-    "name": "Amad Diallo",
-    "club": "Manchester United",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "822959",
-    "name": "Tom Bischof",
-    "club": "FC Bayern Munich",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "410225",
-    "name": "Ismaïla Sarr",
-    "club": "Crystal Palace",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "543499",
-    "name": "Mohammed Kudus",
-    "club": "Tottenham Hotspur",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "553875",
-    "name": "Pedro Porro",
-    "club": "Tottenham Hotspur",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "1057316",
-    "name": "Franco Mastantuono",
-    "club": "ACF Fiorentina",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "894914",
-    "name": "Antonio Nusa",
-    "club": "RB Leipzig",
-    "position": "Left Winger",
-    "slots": [
-      "ME",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "466794",
-    "name": "Eric García",
-    "club": "FC Barcelona",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "503987",
-    "name": "Noni Madueke",
-    "club": "Arsenal FC",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "668207",
-    "name": "Petar Sučić",
-    "club": "Inter Milan",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "443710",
-    "name": "Angelo Stiller",
-    "club": "VfB Stuttgart",
-    "position": "Defensive Midfield",
-    "slots": [
-      "MC",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "948278",
-    "name": "Jacobo Ramón",
-    "club": "Como 1907",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "655006",
-    "name": "Diego Moreira",
-    "club": "AC Milan",
-    "position": "Left Midfield",
-    "slots": [
-      "ME",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "561613",
-    "name": "Joan García",
-    "club": "FC Barcelona",
-    "position": "Goalkeeper",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 45.0
+    "overall": 90
   },
   {
-    "id": "816585",
-    "name": "Can Uzun",
-    "club": "Eintracht Frankfurt",
-    "position": "Attacking Midfield",
-    "slots": [
-      "MC",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "357119",
-    "name": "Ibrahima Konaté",
-    "club": "Real Madrid",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "412363",
-    "name": "Rodrygo",
-    "club": "Real Madrid",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "480762",
-    "name": "Lisandro Martínez",
-    "club": "Manchester United",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "461607",
-    "name": "Estéban Lepaul",
-    "club": "Stade Rennais FC",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "923831",
-    "name": "Leny Yoro",
-    "club": "Manchester United",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "503981",
-    "name": "Tino Livramento",
-    "club": "Newcastle United",
-    "position": "Right-Back",
-    "slots": [
-      "MD",
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "315858",
+    "id": "fc27-2",
     "name": "Gianluigi Donnarumma",
     "club": "Manchester City",
-    "position": "Goalkeeper",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 45.0
+    "overall": 88
   },
   {
-    "id": "661053",
-    "name": "Jarrad Branthwaite",
-    "club": "Everton FC",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 45.0
-  },
-  {
-    "id": "974982",
-    "name": "Ousmane Diomande",
-    "club": "Nottingham Forest",
-    "position": "Centre-Back",
-    "slots": [
-      "ZAG"
-    ],
-    "value": 42.0
-  },
-  {
-    "id": "1138758",
-    "name": "Geovany Quenda",
-    "club": "Chelsea FC",
-    "position": "Right Winger",
-    "slots": [
-      "MD",
-      "ATA"
-    ],
-    "value": 42.0
-  },
-  {
-    "id": "729814",
-    "name": "Georges Mikautadze",
-    "club": "Villarreal CF",
-    "position": "Centre-Forward",
-    "slots": [
-      "ATA"
-    ],
-    "value": 40.0
-  },
-  {
-    "id": "903693",
-    "name": "Senny Mayulu",
-    "club": "Paris Saint-Germain",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 40.0
-  },
-  {
-    "id": "565093",
-    "name": "Bart Verbruggen",
-    "club": "Brighton & Hove Albion",
-    "position": "Goalkeeper",
+    "id": "fc27-3",
+    "name": "Jan Oblak",
+    "club": "Atlético de Madrid",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 40.0
+    "overall": 88
   },
   {
-    "id": "257814",
+    "id": "fc27-4",
+    "name": "David Raya",
+    "club": "Arsenal",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-5",
+    "name": "Alisson",
+    "club": "Liverpool",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-6",
+    "name": "Mike Maignan",
+    "club": "Milan",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-7",
     "name": "Gregor Kobel",
     "club": "Borussia Dortmund",
-    "position": "Goalkeeper",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 40.0
+    "overall": 87
   },
   {
-    "id": "607854",
-    "name": "Éderson",
-    "club": "Atalanta BC",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 40.0
-  },
-  {
-    "id": "485963",
-    "name": "Pape Gueye",
-    "club": "Villarreal CF",
-    "position": "Central Midfield",
-    "slots": [
-      "MC"
-    ],
-    "value": 40.0
-  },
-  {
-    "id": "566799",
-    "name": "James Trafford",
-    "club": "Leeds United",
-    "position": "Goalkeeper",
+    "id": "fc27-8",
+    "name": "Diogo Costa",
+    "club": "Porto",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 35.0
+    "overall": 86
   },
   {
-    "id": "503883",
+    "id": "fc27-9",
+    "name": "Joan García",
+    "club": "Barcelona",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-10",
+    "name": "Marco Carnesecchi",
+    "club": "Atalanta",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-11",
+    "name": "Unai Simón",
+    "club": "Athletic Bilbao",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-12",
+    "name": "Jordan Pickford",
+    "club": "Everton",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-13",
+    "name": "Mile Svilar",
+    "club": "Roma",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-14",
+    "name": "Emiliano Martínez",
+    "club": "Chelsea",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-15",
+    "name": "Matvey Safonov",
+    "club": "PSG",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-16",
+    "name": "Oliver Baumann",
+    "club": "Hoffenheim",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-17",
+    "name": "Wladimiro Falcone",
+    "club": "Lecce",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-18",
+    "name": "Yann Sommer",
+    "club": "Club Brugge",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-19",
+    "name": "Giorgi Mamardashvili",
+    "club": "Liverpool",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-20",
+    "name": "Ivan Provedel",
+    "club": "Inter de Milão",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-21",
+    "name": "Marc-André ter Stegen",
+    "club": "Ajax",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-22",
+    "name": "David de Gea",
+    "club": "Fiorentina",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-23",
+    "name": "Ederson",
+    "club": "Fenerbahçe",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-24",
+    "name": "Yassine Bounou",
+    "club": "Al-Hilal",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-25",
+    "name": "Bart Verbruggen",
+    "club": "Brighton",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-26",
+    "name": "Koen Casteels",
+    "club": "Al-Qadsiah",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-27",
+    "name": "Péter Gulácsi",
+    "club": "Villarreal",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-28",
+    "name": "Dean Henderson",
+    "club": "Crystal Palace",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-29",
+    "name": "Juan Musso",
+    "club": "Atlético de Madrid",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-30",
+    "name": "Édouard Mendy",
+    "club": "Al-Ahli",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-31",
     "name": "Senne Lammens",
     "club": "Manchester United",
-    "position": "Goalkeeper",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 35.0
+    "overall": 81
   },
   {
-    "id": "338670",
-    "name": "Mile Svilar",
-    "club": "AS Roma",
-    "position": "Goalkeeper",
+    "id": "fc27-32",
+    "name": "Álex Remiro",
+    "club": "Real Sociedad",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 35.0
+    "overall": 81
   },
   {
-    "id": "340918",
+    "id": "fc27-33",
+    "name": "Kamil Grabara",
+    "club": "Juventus",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-34",
     "name": "Caoimhín Kelleher",
-    "club": "Brentford FC",
-    "position": "Goalkeeper",
+    "club": "Brentford",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 32.0
+    "overall": 81
   },
   {
-    "id": "459763",
-    "name": "Marco Carnesecchi",
-    "club": "Atalanta BC",
-    "position": "Goalkeeper",
-    "slots": [
-      "GOL"
-    ],
-    "value": 30.0
-  },
-  {
-    "id": "262749",
-    "name": "David Raya",
-    "club": "Arsenal FC",
-    "position": "Goalkeeper",
-    "slots": [
-      "GOL"
-    ],
-    "value": 30.0
-  },
-  {
-    "id": "432298",
-    "name": "Zion Suzuki",
-    "club": "Aston Villa",
-    "position": "Goalkeeper",
-    "slots": [
-      "GOL"
-    ],
-    "value": 30.0
-  },
-  {
-    "id": "743515",
-    "name": "Robin Risser",
-    "club": "RC Lens",
-    "position": "Goalkeeper",
-    "slots": [
-      "GOL"
-    ],
-    "value": 30.0
-  },
-  {
-    "id": "318470",
-    "name": "Matvey Safonov",
-    "club": "Paris Saint-Germain",
-    "position": "Goalkeeper",
-    "slots": [
-      "GOL"
-    ],
-    "value": 30.0
-  },
-  {
-    "id": "646991",
+    "id": "fc27-35",
     "name": "Robin Roefs",
-    "club": "Sunderland AFC",
-    "position": "Goalkeeper",
+    "club": "Sunderland",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 30.0
+    "overall": 81
   },
   {
-    "id": "465555",
-    "name": "Djordje Petrović",
-    "club": "AFC Bournemouth",
-    "position": "Goalkeeper",
+    "id": "fc27-36",
+    "name": "Robin Risser",
+    "club": "Lens",
+    "position": "GOL",
     "slots": [
       "GOL"
     ],
-    "value": 28.0
+    "overall": 81
+  },
+  {
+    "id": "fc27-37",
+    "name": "Dominik Greif",
+    "club": "Lyon",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-38",
+    "name": "Rui Silva",
+    "club": "Sporting",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-39",
+    "name": "Manuel Neuer",
+    "club": "Bayern de Munique",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-40",
+    "name": "Andriy Lunin",
+    "club": "Real Madrid",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-41",
+    "name": "Brice Samba",
+    "club": "Rennes",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-42",
+    "name": "Bento",
+    "club": "Al-Nassr",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-43",
+    "name": "Guglielmo Vicario",
+    "club": "Juventus",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-44",
+    "name": "Anatoliy Trubin",
+    "club": "Benfica",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-201",
+    "name": "Wojciech Szczęsny",
+    "club": "Barcelona",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-202",
+    "name": "Alex Meret",
+    "club": "Napoli",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-203",
+    "name": "Matz Sels",
+    "club": "Nottingham Forest",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-204",
+    "name": "Michele Di Gregorio",
+    "club": "Juventus",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-205",
+    "name": "Gerónimo Rulli",
+    "club": "Olympique de Marseille",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-206",
+    "name": "Robert Sánchez",
+    "club": "Chelsea",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-207",
+    "name": "Keylor Navas",
+    "club": "Pumas",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-208",
+    "name": "Vanja Milinković-Savić",
+    "club": "Napoli",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 80
+  },
+  {
+    "id": "fc27-209",
+    "name": "Bernd Leno",
+    "club": "Fulham",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 79
+  },
+  {
+    "id": "fc27-210",
+    "name": "André Onana",
+    "club": "Trabzonspor",
+    "position": "GOL",
+    "slots": [
+      "GOL"
+    ],
+    "overall": 78
+  },
+  {
+    "id": "fc27-45",
+    "name": "Gabriel Magalhães",
+    "club": "Arsenal",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 89
+  },
+  {
+    "id": "fc27-46",
+    "name": "Nuno Mendes",
+    "club": "PSG",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 89
+  },
+  {
+    "id": "fc27-47",
+    "name": "Willian Pacho",
+    "club": "PSG",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 89
+  },
+  {
+    "id": "fc27-48",
+    "name": "Virgil van Dijk",
+    "club": "Liverpool",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-49",
+    "name": "William Saliba",
+    "club": "Arsenal",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-50",
+    "name": "Achraf Hakimi",
+    "club": "PSG",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-51",
+    "name": "Dayot Upamecano",
+    "club": "Bayern de Munique",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-52",
+    "name": "Marquinhos",
+    "club": "PSG",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-53",
+    "name": "Nico Schlotterbeck",
+    "club": "Borussia Dortmund",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-54",
+    "name": "Rúben Dias",
+    "club": "Manchester City",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-55",
+    "name": "Alessandro Bastoni",
+    "club": "Inter de Milão",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-56",
+    "name": "Pau Cubarsí",
+    "club": "Barcelona",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-57",
+    "name": "Bremer",
+    "club": "Juventus",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-58",
+    "name": "Marc Cucurella",
+    "club": "Real Madrid",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-59",
+    "name": "Jonathan Tah",
+    "club": "Bayern de Munique",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-60",
+    "name": "Federico Dimarco",
+    "club": "Inter de Milão",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-61",
+    "name": "Joško Gvardiol",
+    "club": "Manchester City",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-62",
+    "name": "Jules Koundé",
+    "club": "Barcelona",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-63",
+    "name": "Marc Guéhi",
+    "club": "Manchester City",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-64",
+    "name": "Eric García",
+    "club": "Barcelona",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-65",
+    "name": "Éder Militão",
+    "club": "Real Madrid",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-66",
+    "name": "Ibrahima Konaté",
+    "club": "Real Madrid",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-67",
+    "name": "Jurriën Timber",
+    "club": "Arsenal",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-68",
+    "name": "Ezri Konsa",
+    "club": "Arsenal",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-69",
+    "name": "Piero Hincapié",
+    "club": "Arsenal",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-70",
+    "name": "Gianluca Mancini",
+    "club": "Roma",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-71",
+    "name": "Waldemar Anton",
+    "club": "Borussia Dortmund",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-72",
+    "name": "Antonio Rüdiger",
+    "club": "Real Madrid",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-73",
+    "name": "Aymeric Laporte",
+    "club": "Athletic Bilbao",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-74",
+    "name": "João Cancelo",
+    "club": "Barcelona",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-75",
+    "name": "Manuel Akanji",
+    "club": "Inter de Milão",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-76",
+    "name": "Pedro Porro",
+    "club": "Tottenham",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-77",
+    "name": "Riccardo Calafiori",
+    "club": "Arsenal",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-78",
+    "name": "Iñigo Martínez",
+    "club": "Al-Nassr",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-79",
+    "name": "Lewis Hall",
+    "club": "Newcastle",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-80",
+    "name": "Willi Orbán",
+    "club": "RB Leipzig",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-81",
+    "name": "Matthias Ginter",
+    "club": "Freiburg",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-82",
+    "name": "Dávid Hancko",
+    "club": "Atlético de Madrid",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-83",
+    "name": "Alphonso Davies",
+    "club": "Bayern de Munique",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-84",
+    "name": "Theo Hernández",
+    "club": "Al-Hilal",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-85",
+    "name": "Matthijs de Ligt",
+    "club": "Manchester United",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-86",
+    "name": "Dean Huijsen",
+    "club": "Real Madrid",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-87",
+    "name": "Cristian Romero",
+    "club": "Atlético de Madrid",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-88",
+    "name": "Dani Carvajal",
+    "club": "Getafe",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-211",
+    "name": "Edmond Tapsoba",
+    "club": "Bayer Leverkusen",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-212",
+    "name": "Nikola Milenković",
+    "club": "Nottingham Forest",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-213",
+    "name": "Stefan de Vrij",
+    "club": "Inter de Milão",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-214",
+    "name": "José María Giménez",
+    "club": "Atlético de Madrid",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-215",
+    "name": "Lisandro Martínez",
+    "club": "Manchester United",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-216",
+    "name": "Denzel Dumfries",
+    "club": "Inter de Milão",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-217",
+    "name": "Lucas Hernández",
+    "club": "PSG",
+    "position": "DEF",
+    "slots": [
+      "DEF"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-89",
+    "name": "Rodri",
+    "club": "Barcelona",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 90
+  },
+  {
+    "id": "fc27-90",
+    "name": "Joshua Kimmich",
+    "club": "Bayern de Munique",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-91",
+    "name": "Declan Rice",
+    "club": "Arsenal",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-92",
+    "name": "Moisés Caicedo",
+    "club": "Chelsea",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-93",
+    "name": "Ryan Gravenberch",
+    "club": "Liverpool",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-94",
+    "name": "Sandro Tonali",
+    "club": "Tottenham",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-95",
+    "name": "Konrad Laimer",
+    "club": "Bayern de Munique",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-96",
+    "name": "Marcos Llorente",
+    "club": "Atlético de Madrid",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-97",
+    "name": "Granit Xhaka",
+    "club": "Sunderland",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-98",
+    "name": "Hakan Çalhanoğlu",
+    "club": "Inter de Milão",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-99",
+    "name": "Rúben Neves",
+    "club": "Al-Hilal",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-100",
+    "name": "Alejandro Grimaldo",
+    "club": "Atlético de Madrid",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-101",
+    "name": "Trent Alexander-Arnold",
+    "club": "Real Madrid",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-102",
+    "name": "Aurélien Tchouaméni",
+    "club": "Real Madrid",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-103",
+    "name": "Martín Zubimendi",
+    "club": "Arsenal",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-104",
+    "name": "Manuel Locatelli",
+    "club": "Juventus",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-105",
+    "name": "Reece James",
+    "club": "Chelsea",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-106",
+    "name": "N'Golo Kanté",
+    "club": "Fenerbahçe",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-107",
+    "name": "Casemiro",
+    "club": "Inter Miami",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-108",
+    "name": "Matheus Nunes",
+    "club": "Manchester City",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-218",
+    "name": "Nico O'Reilly",
+    "club": "Manchester City",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-219",
+    "name": "João Palhinha",
+    "club": "Tottenham",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-220",
+    "name": "João Gomes",
+    "club": "Wolverhampton",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-221",
+    "name": "James Garner",
+    "club": "Everton",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-222",
+    "name": "Boubacar Kamara",
+    "club": "Aston Villa",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-223",
+    "name": "Manuel Ugarte",
+    "club": "Manchester United",
+    "position": "DEF/MC",
+    "slots": [
+      "DEF",
+      "MC"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-109",
+    "name": "Pedri",
+    "club": "Barcelona",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 90
+  },
+  {
+    "id": "fc27-110",
+    "name": "Vitinha",
+    "club": "PSG",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 90
+  },
+  {
+    "id": "fc27-111",
+    "name": "Jude Bellingham",
+    "club": "Real Madrid",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 90
+  },
+  {
+    "id": "fc27-112",
+    "name": "João Neves",
+    "club": "PSG",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-113",
+    "name": "Bruno Fernandes",
+    "club": "Manchester United",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-114",
+    "name": "Federico Valverde",
+    "club": "Real Madrid",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-115",
+    "name": "Nicolò Barella",
+    "club": "Inter de Milão",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-116",
+    "name": "Fabián Ruiz",
+    "club": "PSG",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-117",
+    "name": "Martin Ødegaard",
+    "club": "Arsenal",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-118",
+    "name": "Frenkie de Jong",
+    "club": "Barcelona",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-119",
+    "name": "Bruno Guimarães",
+    "club": "Arsenal",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-120",
+    "name": "Enzo Fernández",
+    "club": "Manchester City",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-121",
+    "name": "Scott McTominay",
+    "club": "Napoli",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-122",
+    "name": "Dominik Szoboszlai",
+    "club": "Liverpool",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-123",
+    "name": "Luka Modrić",
+    "club": "Milan",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-124",
+    "name": "Kevin De Bruyne",
+    "club": "Napoli",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-125",
+    "name": "Florian Wirtz",
+    "club": "Liverpool",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-126",
+    "name": "Felix Nmecha",
+    "club": "Borussia Dortmund",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-127",
+    "name": "Elliot Anderson",
+    "club": "Manchester City",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-128",
+    "name": "Adrien Rabiot",
+    "club": "Milan",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-129",
+    "name": "Youri Tielemans",
+    "club": "Manchester United",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-130",
+    "name": "Bernardo Silva",
+    "club": "Real Madrid",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-131",
+    "name": "Alexis Mac Allister",
+    "club": "Liverpool",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-132",
+    "name": "Sergej Milinković-Savić",
+    "club": "Al-Hilal",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-133",
+    "name": "Tijjani Reijnders",
+    "club": "Al-Qadsiah",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-134",
+    "name": "Rodrigo De Paul",
+    "club": "Inter Miami",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-224",
+    "name": "Mikel Merino",
+    "club": "Arsenal",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-225",
+    "name": "Orkun Kökçü",
+    "club": "Beşiktaş",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-226",
+    "name": "Mateo Kovačić",
+    "club": "Manchester City",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-227",
+    "name": "Marcel Sabitzer",
+    "club": "Borussia Dortmund",
+    "position": "MC",
+    "slots": [
+      "MC"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-135",
+    "name": "Michael Olise",
+    "club": "Bayern de Munique",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 90
+  },
+  {
+    "id": "fc27-136",
+    "name": "Lionel Messi",
+    "club": "Inter Miami",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 89
+  },
+  {
+    "id": "fc27-137",
+    "name": "Luis Díaz",
+    "club": "Bayern de Munique",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-138",
+    "name": "Mohamed Salah",
+    "club": "Trabzonspor",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-139",
+    "name": "Désiré Doué",
+    "club": "PSG",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-140",
+    "name": "Jamal Musiala",
+    "club": "Bayern de Munique",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-141",
+    "name": "Rayan Cherki",
+    "club": "Manchester City",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-142",
+    "name": "Cole Palmer",
+    "club": "Chelsea",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-143",
+    "name": "Paulo Dybala",
+    "club": "Roma",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-144",
+    "name": "Arda Güler",
+    "club": "Real Madrid",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-145",
+    "name": "Morgan Rogers",
+    "club": "Chelsea",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-146",
+    "name": "Fermín López",
+    "club": "Barcelona",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-147",
+    "name": "Phil Foden",
+    "club": "Manchester City",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-148",
+    "name": "Kenan Yıldız",
+    "club": "Juventus",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-149",
+    "name": "Nico Paz",
+    "club": "Como",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-150",
+    "name": "Dani Olmo",
+    "club": "Barcelona",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-151",
+    "name": "Matheus Cunha",
+    "club": "Manchester United",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-152",
+    "name": "Bryan Mbeumo",
+    "club": "Manchester United",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-153",
+    "name": "Eberechi Eze",
+    "club": "Arsenal",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-154",
+    "name": "Álex Baena",
+    "club": "Atlético de Madrid",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-155",
+    "name": "João Félix",
+    "club": "Al-Nassr",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-156",
+    "name": "Serge Gnabry",
+    "club": "Bayern de Munique",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-157",
+    "name": "Christian Pulisic",
+    "club": "Milan",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-158",
+    "name": "Kingsley Coman",
+    "club": "Al-Nassr",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-228",
+    "name": "Mason Greenwood",
+    "club": "Olympique de Marseille",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-229",
+    "name": "Karim Adeyemi",
+    "club": "Borussia Dortmund",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-230",
+    "name": "Ricardo Horta",
+    "club": "Braga",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-231",
+    "name": "Takefusa Kubo",
+    "club": "Real Sociedad",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-232",
+    "name": "Mohammed Kudus",
+    "club": "Tottenham",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-233",
+    "name": "Iliman Ndiaye",
+    "club": "Manchester City",
+    "position": "MC/ATA",
+    "slots": [
+      "MC",
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-159",
+    "name": "Kylian Mbappé",
+    "club": "Real Madrid",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 91
+  },
+  {
+    "id": "fc27-160",
+    "name": "Erling Haaland",
+    "club": "Manchester City",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 91
+  },
+  {
+    "id": "fc27-161",
+    "name": "Lamine Yamal",
+    "club": "Barcelona",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 90
+  },
+  {
+    "id": "fc27-162",
+    "name": "Ousmane Dembélé",
+    "club": "PSG",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 90
+  },
+  {
+    "id": "fc27-163",
+    "name": "Harry Kane",
+    "club": "Bayern de Munique",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 90
+  },
+  {
+    "id": "fc27-164",
+    "name": "Raphinha",
+    "club": "Barcelona",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 89
+  },
+  {
+    "id": "fc27-165",
+    "name": "Khvicha Kvaratskhelia",
+    "club": "PSG",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 89
+  },
+  {
+    "id": "fc27-166",
+    "name": "Vinícius Júnior",
+    "club": "Real Madrid",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 88
+  },
+  {
+    "id": "fc27-167",
+    "name": "Lautaro Martínez",
+    "club": "Inter de Milão",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-168",
+    "name": "Bukayo Saka",
+    "club": "Arsenal",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 87
+  },
+  {
+    "id": "fc27-169",
+    "name": "Julián Álvarez",
+    "club": "Atlético de Madrid",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-170",
+    "name": "Victor Osimhen",
+    "club": "Galatasaray",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-171",
+    "name": "Alexander Isak",
+    "club": "Liverpool",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 86
+  },
+  {
+    "id": "fc27-172",
+    "name": "Viktor Gyökeres",
+    "club": "Arsenal",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-173",
+    "name": "Bradley Barcola",
+    "club": "Liverpool",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-174",
+    "name": "Serhou Guirassy",
+    "club": "Borussia Dortmund",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-175",
+    "name": "Marcus Thuram",
+    "club": "Inter de Milão",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-176",
+    "name": "Hugo Ekitiké",
+    "club": "Liverpool",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-177",
+    "name": "Antoine Semenyo",
+    "club": "Manchester City",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 85
+  },
+  {
+    "id": "fc27-178",
+    "name": "Cristiano Ronaldo",
+    "club": "Al-Nassr",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-179",
+    "name": "Robert Lewandowski",
+    "club": "Chicago Fire",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-180",
+    "name": "Antoine Griezmann",
+    "club": "Orlando City",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-181",
+    "name": "Rodrygo",
+    "club": "Real Madrid",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-182",
+    "name": "Nico Williams",
+    "club": "Athletic Bilbao",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-183",
+    "name": "Jérémy Doku",
+    "club": "Manchester City",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-184",
+    "name": "João Pedro",
+    "club": "Chelsea",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-185",
+    "name": "Patrik Schick",
+    "club": "Bayer Leverkusen",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-186",
+    "name": "Mikel Oyarzabal",
+    "club": "Real Sociedad",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-187",
+    "name": "Donyell Malen",
+    "club": "Roma",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-188",
+    "name": "Yan Diomande",
+    "club": "Real Madrid",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 84
+  },
+  {
+    "id": "fc27-189",
+    "name": "Ferran Torres",
+    "club": "PSG",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-190",
+    "name": "Ollie Watkins",
+    "club": "Al-Hilal",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-191",
+    "name": "Ivan Toney",
+    "club": "Al-Ahli",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-192",
+    "name": "Jarrod Bowen",
+    "club": "West Ham",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-193",
+    "name": "Rafael Leão",
+    "club": "Galatasaray",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-194",
+    "name": "Sadio Mané",
+    "club": "Al-Nassr",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-195",
+    "name": "Kai Havertz",
+    "club": "Arsenal",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-196",
+    "name": "Benjamin Šeško",
+    "club": "Manchester United",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-197",
+    "name": "Son Heung-min",
+    "club": "Los Angeles FC",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-198",
+    "name": "Romelu Lukaku",
+    "club": "Fenerbahçe",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-199",
+    "name": "Ángel Di María",
+    "club": "Rosario Central",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-200",
+    "name": "Marcus Rashford",
+    "club": "Manchester United",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-234",
+    "name": "Alexander Sørloth",
+    "club": "Atlético de Madrid",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 83
+  },
+  {
+    "id": "fc27-235",
+    "name": "Ademola Lookman",
+    "club": "Atalanta",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-236",
+    "name": "Darwin Núñez",
+    "club": "Al-Hilal",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-237",
+    "name": "Dušan Vlahović",
+    "club": "Juventus",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 82
+  },
+  {
+    "id": "fc27-238",
+    "name": "Gerard Moreno",
+    "club": "Villarreal",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-239",
+    "name": "Gabriel Martinelli",
+    "club": "Arsenal",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 81
+  },
+  {
+    "id": "fc27-240",
+    "name": "Richarlison",
+    "club": "Tottenham",
+    "position": "ATA",
+    "slots": [
+      "ATA"
+    ],
+    "overall": 81
   }
 ]
