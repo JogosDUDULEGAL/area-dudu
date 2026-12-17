@@ -402,6 +402,7 @@ func main() {
 	http.HandleFunc("/perdufil/ws", handlePerfilWebSocket)
 	http.HandleFunc("/palavriadu/ws", handlePalavriaWebSocket)
 	http.HandleFunc("/escaladu/ws", handleEscalaWebSocket)
+	http.HandleFunc("/dusenhe/ws", handleDusenheWebSocket)
 	http.HandleFunc("/escaladu/templates", handleEscalaTemplates)
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "text/plain; charset=utf-8")
@@ -426,6 +427,8 @@ func main() {
 			http.ServeFile(w, r, "static/escaladu.html")
 		case "/contos-de-durmir", "/contos-de-durmir/":
 			http.ServeFile(w, r, "static/contos-de-durmir.html")
+		case "/dusenhe", "/dusenhe/":
+			http.ServeFile(w, r, "static/dusenhe.html")
 		default:
 			http.NotFound(w, r)
 		}
@@ -439,6 +442,7 @@ func main() {
 	go runPerfilExpiryTicker()
 	go runPalavriaExpiryTicker()
 	go runEscalaExpiryTicker()
+	go runDusenheTicker()
 	log.Printf("Área Dudu rodando em http://localhost:%s", port)
 	log.Fatal(http.ListenAndServe(":"+port, nil))
 }

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "character-1",
+    "name": "Mickey Mouse",
+    "categories": [
+      "Disney"
+    ],
+    "image": "/static/dusenhe/references/character-1.png",
+    "source": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mickey-Mouse.png/500px-Mickey-Mouse.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-2",
+    "name": "Minnie Mouse",
+    "categories": [
+      "Disney"
+    ],
+    "image": "/static/dusenhe/references/character-2.png",
+    "source": "https://en.wikipedia.org/wiki/Minnie_Mouse",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Minnie_Mouse.svg/500px-Minnie_Mouse.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-3",
+    "name": "Pato Donald",
+    "categories": [
+      "Disney"
+    ],
+    "image": "/static/dusenhe/references/character-3.png",
+    "source": "https://en.wikipedia.org/wiki/Donald_Duck",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/a/a5/Donald_Duck_angry_transparent_background.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-4",
+    "name": "Pateta",
+    "categories": [
+      "Disney"
+    ],
+    "image": "/static/dusenhe/references/character-4.png",
+    "source": "https://en.wikipedia.org/wiki/Goofy",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/5/50/Goofy_Duckipedia.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-5",
+    "name": "Stitch",
+    "categories": [
+      "Disney"
+    ],
+    "image": "/static/dusenhe/references/character-5.png",
+    "source": "https://en.wikipedia.org/wiki/Stitch_(Lilo_%26_Stitch)",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d2/Stitch_%28Lilo_%26_Stitch%29.svg/500px-Stitch_%28Lilo_%26_Stitch%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-6",
+    "name": "Simba",
+    "categories": [
+      "Disney"
+    ],
+    "image": "/static/dusenhe/references/character-6.png",
+    "source": "https://en.wikipedia.org/wiki/Simba",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/9/94/Simba_%28_Disney_character_-_adult%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-7",
+    "name": "Elsa",
+    "categories": [
+      "Disney"
+    ],
+    "image": "/static/dusenhe/references/character-7.png",
+    "source": "https://en.wikipedia.org/wiki/Elsa_(Frozen)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/5/5e/Elsa_from_Disney%27s_Frozen.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-8",
+    "name": "Aladdin",
+    "categories": [
+      "Disney"
+    ],
+    "image": "/static/dusenhe/references/character-8.png",
+    "source": "https://en.wikipedia.org/wiki/Aladdin_(Disney_character)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/b/be/Aladdin_Disney_pose.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-9",
+    "name": "Woody",
+    "categories": [
+      "Pixar"
+    ],
+    "image": "/static/dusenhe/references/character-9.jpg",
+    "source": "https://en.wikipedia.org/wiki/Woody_(Toy_Story)",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Woody_at_Toy_Story_Land%2C_Hong_Kong.jpg/500px-Woody_at_Toy_Story_Land%2C_Hong_Kong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-10",
+    "name": "Buzz Lightyear",
+    "categories": [
+      "Pixar"
+    ],
+    "image": "/static/dusenhe/references/character-10.jpg",
+    "source": "https://en.wikipedia.org/wiki/Buzz_Lightyear",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Buzz_Lightyear_sculpture_of_Toy_Story_Hotel_Shanghai_%28cropped%29.jpg/500px-Buzz_Lightyear_sculpture_of_Toy_Story_Hotel_Shanghai_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-23",
+    "name": "Vegeta",
+    "categories": [
+      "Animes"
+    ],
+    "image": "/static/dusenhe/references/character-23.jpg",
+    "source": "https://en.wikipedia.org/wiki/Vegeta",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/8/88/Vegeta_Dragon_Ball.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-40",
+    "name": "Homem-Aranha",
+    "categories": [
+      "Filmes"
+    ],
+    "image": "/static/dusenhe/references/character-40.png",
+    "source": "https://en.wikipedia.org/wiki/Spider-Man",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/2/21/Web_of_Spider-Man_Vol_1_129-1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-11",
+    "name": "Wall-E",
+    "categories": [
+      "Pixar"
+    ],
+    "image": "/static/dusenhe/references/character-11.png",
+    "source": "https://en.wikipedia.org/wiki/WALL-E_(character)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/6/68/WALL-E_%28character%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-12",
+    "name": "Mike Wazowski",
+    "categories": [
+      "Pixar"
+    ],
+    "image": "/static/dusenhe/references/character-12.png",
+    "source": "https://en.wikipedia.org/wiki/Mike_Wazowski",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/6/6a/Mike_Wazowski.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-14",
+    "name": "Relâmpago McQueen",
+    "categories": [
+      "Pixar"
+    ],
+    "image": "/static/dusenhe/references/character-14.jpg",
+    "source": "https://en.wikipedia.org/wiki/Lightning_McQueen",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lightning_McQueen_at_Disney%27s_Hollywood_Studios_%286746004967%29_%28cropped%29.jpg/330px-Lightning_McQueen_at_Disney%27s_Hollywood_Studios_%286746004967%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-15",
+    "name": "Merida",
+    "categories": [
+      "Pixar"
+    ],
+    "image": "/static/dusenhe/references/character-15.png",
+    "source": "https://en.wikipedia.org/wiki/Merida_(Brave)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/e/e8/Merida_disney.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-16",
+    "name": "Sr. Incrível",
+    "categories": [
+      "Pixar"
+    ],
+    "image": "/static/dusenhe/references/character-16.png",
+    "source": "https://en.wikipedia.org/wiki/Mr._Incredible",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/2/22/Mr._Incredible.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-17",
+    "name": "Naruto",
+    "categories": [
+      "Animes"
+    ],
+    "image": "/static/dusenhe/references/character-17.png",
+    "source": "https://en.wikipedia.org/wiki/Naruto_Uzumaki",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/9/9a/NarutoUzumaki.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-18",
+    "name": "Goku",
+    "categories": [
+      "Animes"
+    ],
+    "image": "/static/dusenhe/references/character-18.png",
+    "source": "https://en.wikipedia.org/wiki/Goku",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/4/4c/GokumangaToriyama.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-19",
+    "name": "Luffy",
+    "categories": [
+      "Animes"
+    ],
+    "image": "/static/dusenhe/references/character-19.png",
+    "source": "https://en.wikipedia.org/wiki/Monkey_D._Luffy",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/c/cb/Monkey_D_Luffy.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-20",
+    "name": "Pikachu",
+    "categories": [
+      "Animes"
+    ],
+    "image": "/static/dusenhe/references/character-20.png",
+    "source": "https://en.wikipedia.org/wiki/Pikachu",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/a/a6/Pok%C3%A9mon_Pikachu_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-21",
+    "name": "Sailor Moon",
+    "categories": [
+      "Animes"
+    ],
+    "image": "/static/dusenhe/references/character-21.jpg",
+    "source": "https://en.wikipedia.org/wiki/Sailor_Moon_(character)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/2/2b/Sailor_Moon_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-22",
+    "name": "Sakura Haruno",
+    "categories": [
+      "Animes"
+    ],
+    "image": "/static/dusenhe/references/character-22.jpg",
+    "source": "https://en.wikipedia.org/wiki/Sakura_Haruno",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/8/80/SakuraKishimoto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-25",
+    "name": "Bob Esponja",
+    "categories": [
+      "Desenhos"
+    ],
+    "image": "/static/dusenhe/references/character-25.png",
+    "source": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants_(character)",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/SpongeBob_character.svg/330px-SpongeBob_character.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-26",
+    "name": "Patrick Estrela",
+    "categories": [
+      "Desenhos"
+    ],
+    "image": "/static/dusenhe/references/character-26.png",
+    "source": "https://en.wikipedia.org/wiki/Patrick_Star",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Patrick_Star_character.png/330px-Patrick_Star_character.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-27",
+    "name": "Homer Simpson",
+    "categories": [
+      "Desenhos"
+    ],
+    "image": "/static/dusenhe/references/character-27.png",
+    "source": "https://en.wikipedia.org/wiki/Homer_Simpson",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/0/02/Homer_Simpson_2006.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-28",
+    "name": "Bart Simpson",
+    "categories": [
+      "Desenhos"
+    ],
+    "image": "/static/dusenhe/references/character-28.png",
+    "source": "https://en.wikipedia.org/wiki/Bart_Simpson",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/a/aa/Bart_Simpson_200px.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-29",
+    "name": "Finn",
+    "categories": [
+      "Desenhos"
+    ],
+    "image": "/static/dusenhe/references/character-29.png",
+    "source": "https://en.wikipedia.org/wiki/Finn_the_Human",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Finn_the_Human_character.svg/330px-Finn_the_Human_character.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-30",
+    "name": "Jake",
+    "categories": [
+      "Desenhos"
+    ],
+    "image": "/static/dusenhe/references/character-30.png",
+    "source": "https://en.wikipedia.org/wiki/Jake_the_Dog",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Jake_the_Dog_character.svg/330px-Jake_the_Dog_character.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-31",
+    "name": "Pernalonga",
+    "categories": [
+      "Desenhos"
+    ],
+    "image": "/static/dusenhe/references/character-31.png",
+    "source": "https://en.wikipedia.org/wiki/Bugs_Bunny",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/Bugs_Bunny.svg/330px-Bugs_Bunny.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-32",
+    "name": "Scooby-Doo",
+    "categories": [
+      "Desenhos"
+    ],
+    "image": "/static/dusenhe/references/character-32.png",
+    "source": "https://en.wikipedia.org/wiki/Scooby-Doo_(character)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/5/53/Scooby-Doo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-33",
+    "name": "Shrek",
+    "categories": [
+      "Filmes"
+    ],
+    "image": "/static/dusenhe/references/character-33.png",
+    "source": "https://en.wikipedia.org/wiki/Shrek_(character)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/4/4d/Shrek_%28character%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-34",
+    "name": "Burro",
+    "categories": [
+      "Filmes"
+    ],
+    "image": "/static/dusenhe/references/character-34.png",
+    "source": "https://en.wikipedia.org/wiki/Donkey_(Shrek)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/6/6c/Donkey_%28Shrek%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-35",
+    "name": "Gato de Botas",
+    "categories": [
+      "Filmes"
+    ],
+    "image": "/static/dusenhe/references/character-35.png",
+    "source": "https://en.wikipedia.org/wiki/Puss_in_Boots_(Shrek)",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/8/8a/Puss_in_Boots_from_Shrek.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-36",
+    "name": "Darth Vader",
+    "categories": [
+      "Filmes"
+    ],
+    "image": "/static/dusenhe/references/character-36.jpg",
+    "source": "https://en.wikipedia.org/wiki/Darth_Vader",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/0/0b/Darth_Vader_in_The_Empire_Strikes_Back.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-37",
+    "name": "Yoda",
+    "categories": [
+      "Filmes"
+    ],
+    "image": "/static/dusenhe/references/character-37.png",
+    "source": "https://en.wikipedia.org/wiki/Yoda",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/en/9/9b/Yoda_Empire_Strikes_Back.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "character-38",
+    "name": "Gollum",
+    "categories": [
+      "Filmes"
+    ],
+    "image": "/static/dusenhe/references/character-38.jpg",
+    "source": "https://en.wikipedia.org/wiki/Gollum",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Gollum_%2814425300495%29_%28cropped%29.jpg/330px-Gollum_%2814425300495%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "character-39",
+    "name": "Groot",
+    "categories": [
+      "Filmes"
+    ],
+    "image": "/static/dusenhe/references/character-39.jpg",
+    "source": "https://en.wikipedia.org/wiki/Groot_(Marvel_Cinematic_Universe)",
+    "imageSource": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Vin_Diesel_as_Groot.jpeg/330px-Vin_Diesel_as_Groot.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  }
+]
