@@ -1,4 +1,4 @@
-# Área Dudu — Tier Du, Dusic, PerDufil, PalavriaDu e EscalaDu
+# Área Dudu — Tier Du, Dusic, PerDufil, PalavriaDu, EscalaDu e Contos de Durmir
 
 ## PalavriaDu
 
@@ -6,7 +6,13 @@ Jogo multiplayer de blefe com sete palavras raras. Cada rodada dá 90 segundos p
 
 A seleção de 500 vocábulos é validada contra o [Unitex-PB](https://github.com/datasets-br/unitex-pt-br) (LGPL-LR). As definições de referência derivam do [Dicionário Aberto](https://dicionario-aberto.net/recursos) (CC BY-SA 2.5 Portugal). O script `scripts/generate_palavriadu_words.ps1` documenta e reproduz o cruzamento das fontes.
 
-Cinco jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-first.
+Seis jogos web com interface mobile-first. Os jogos de sala usam Go + WebSocket; Contos de Durmir é um arquivo de enigmas para jogar presencialmente, sem sala.
+
+## Contos de Durmir
+
+Em `/contos-de-durmir`, o arquivo exibe os 50 enigmas enviados, com títulos e ilustrações SVG próprias baseadas apenas nos títulos. As regras aparecem ao entrar: uma pessoa conhece a solução e narra a história; o grupo investiga com perguntas de sim/não/irrelevante. A solução fica oculta até o narrador revelá-la e volta a ficar escondida ao trocar ou fechar uma carta.
+
+Há busca por título ou número, sorteio, navegação anterior/próxima e marcação opcional de contos desvendados em `localStorage`. O progresso pertence apenas a este navegador; o jogo não exige conta nem sala. Histórias e soluções estão em `static/contos/cards.json`, importadas sem reescrita por `node scripts/import_contos.cjs caminho-do-arquivo.txt`.
 
 ## EscalaDu
 

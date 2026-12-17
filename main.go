@@ -424,6 +424,8 @@ func main() {
 			http.ServeFile(w, r, "static/palavriadu.html")
 		case "/escaladu", "/escaladu/":
 			http.ServeFile(w, r, "static/escaladu.html")
+		case "/contos-de-durmir", "/contos-de-durmir/":
+			http.ServeFile(w, r, "static/contos-de-durmir.html")
 		default:
 			http.NotFound(w, r)
 		}
