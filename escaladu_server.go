@@ -115,7 +115,18 @@ func handleEscalaWebSocket(w http.ResponseWriter, req *http.Request) {
 					continue
 				}
 				if join.Code == "" {
+					var customCards []escaladu.Footballer
+					if join.TemplateID != "" {
+						var ok bool
+						customCards, ok = templateCards(join.TemplateID)
+						if !ok {
+							escalaError(conn, "catalogo_nao_encontrado")
+							continue
+						}
+					}
 					room = createEscalaRoom()
+					room.Catalog = customCards
+					room.TemplateID = join.TemplateID
 				} else {
 					room = getEscalaRoom(join.Code)
 					if room == nil {
@@ -149,10 +160,33 @@ func handleEscalaWebSocket(w http.ResponseWriter, req *http.Request) {
 			}
 			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.Choose(playerID, d.FormationID, d.RepresentativeID) {
 				broadcastEscala(room)
+			} else {
+				escalaError(conn, "clube_indisponivel")
 			}
 		case "start":
 			if room != nil {
 				room.Start(playerID, time.Now())
+				broadcastEscala(room)
+			}
+		case "competition":
+			var d struct {
+				LeagueLimit int `json:"leagueLimit"`
+				CupSize     int `json:"cupSize"`
+			}
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.Competition(playerID, d.LeagueLimit, d.CupSize) {
+				broadcastEscala(room)
+			}
+		case "restart":
+			if room != nil && room.Restart(playerID) {
+				broadcastEscala(room)
+			}
+		case "penaltyChoice":
+			var d struct {
+				FixtureID string `json:"fixtureId"`
+				PenaltyID string `json:"penaltyId"`
+				Corner    int    `json:"corner"`
+			}
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.PenaltyChoice(playerID, d.FixtureID, d.PenaltyID, d.Corner) {
 				broadcastEscala(room)
 			}
 		case "bid":

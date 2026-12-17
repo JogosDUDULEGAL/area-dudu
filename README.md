@@ -10,17 +10,25 @@ Cinco jogos web multiplayer em tempo real com Go + WebSocket e interface mobile-
 
 ## EscalaDu
 
-Salas de 2 a 30 técnicos, 20 clubes em carrossel manual e seis formações fixas: 1-1-2, 1-2-1, 2-0-2, 1-3, 2-1-1 e 3-1. A base contém as 240 cartas com clubes, perfis e overalls fornecidos para o jogo. `scripts/import_escaladu_players.ps1 -Source caminho-do-arquivo.txt` reproduz a importação.
+Salas de 2 a 30 técnicos, 30 clubes exclusivos em carrossel manual e seis formações fixas: 1-1-2, 1-2-1, 2-0-2, 1-3, 2-1-1 e 3-1. A base contém as 240 cartas com clubes, perfis e overalls fornecidos para o jogo. `scripts/import_escaladu_players.ps1 -Source caminho-do-arquivo.txt` reproduz a importação.
 
-O leilão oferece exatamente 7 cartas únicas por participante (até 210), com preferência global pelas faixas de overall 10/20/30/25/15%, redistribuição por escassez e prioridade à viabilidade das posições. Cada técnico termina com cinco titulares e dois reservas. As compras aguardam o posicionamento no campo; os híbridos podem trocar de vaga legal durante o leilão, sem mudar a formação. Cartas faltantes são preenchidas pelo menor overall compatível disponível no lote, preservando a possibilidade de completar os demais times.
+O leilão oferece exatamente 7 cartas únicas por participante (até 210), com preferência global pelas faixas de overall 10/20/30/25/15%, redistribuição por escassez e prioridade à viabilidade das posições. Cada técnico termina com cinco titulares, sem reservas. Os descartados formam o banco do leilão: só entram para completar vagas pelo menor overall compatível disponível, preservando a possibilidade de completar os demais times. Os híbridos podem trocar de vaga legal durante o leilão, sem mudar a formação.
 
-Cada oferta dura 10 segundos; lances nos últimos 5 acrescentam 1 segundo. Todos passando antecipam a resolução. O campo e o saldo de todos os participantes são públicos e atualizados por WebSocket.
+Cada oferta dura 10 segundos; lances nos últimos 5 acrescentam 1 segundo. Quem não pode comprar e quem lidera o lance passa automaticamente; quando ninguém mais disputa, a oferta se resolve. Sem comprador possível, a carta aparece por um minuto com aviso antes de avançar. O all-in e todos os lances guardam uma moeda para cada outra vaga restante. O campo e o saldo de todos são públicos e atualizados por WebSocket.
 
-Depois do leilão, todos confirmam sete configurações táticas. O simulador `tactics-v1` executa 90 ticks em 40 segundos (20 por tempo), com peso competitivo de 65% para qualidade e 35% para táticas/encaixe. Atributos derivam exclusivamente do perfil e overall. Energia, faltas, cartões e expulsões afetam os lances seguintes. Apenas plano e estilo podem ser alterados ao vivo, com intervalo de cinco ticks por controle. Não há substituições durante as partidas.
+Depois do leilão, todos confirmam sete configurações táticas. O simulador `tactics-v2-interactive` executa 90 ticks em 40 segundos (20 por tempo), com peso competitivo de 65% para qualidade e 35% para táticas/encaixe. Energia, faltas, cartões e expulsões afetam os lances seguintes. Plano e estilo mudam ao vivo, sem cooldown. Uma parcela de 10% dos jogos agenda uma zebra; na copa, 25% são agendados para terminar empatados e ir aos pênaltis. Esses eventos de design são sorteados pelo servidor e não expostos antes do resultado.
 
-O campeonato é todos contra todos e final entre os dois primeiros. A rodada seguinte aguarda todos os confrontos. A final empatada é decidida nos pênaltis, separadamente do placar dos 90 minutos simulados.
+O host escolhe todos contra todos ou 3/5/10 rodadas e copa começando na final, semifinal, quartas ou oitavas, conforme o número de participantes. Cada fase espera todos os jogos; as classificações da copa têm animação antes da próxima fase. O host pode jogar novamente com a mesma sala; Novo Campeonato retorna à entrada.
 
-Verificação: `go test ./...` inclui leilão com 30 participantes, escalações, exemplo numérico da especificação, comandos ao vivo, liga até o campeão e calibração de 10.000 partidas por cenário. Para testes rápidos: `go test ./... -short`. O roteiro `scripts/test_escaladu_ui.cjs` usa Playwright em `.ui-test` e servidor local na porta 8080 para testar desktop e celular, incluindo final e nova partida.
+Há 25% de chance de um pênalti no tempo normal. O jogo pausa, anuncia por 1,5 segundo e espera atacante e defensor escolherem um dos cinco cantos, em segredo. Mesmo canto defende; cantos diferentes marcam. A animação dura dois segundos. Disputas da copa usam cinco cobranças por lado e alternadas, com encerramento antecipado quando não há mais possibilidade de empate. O tempo de jogo não corre durante as escolhas e animações.
+
+### Salas personalizadas e persistência
+
+O catálogo público permite pesquisar e criar conjuntos de 14 a 300 cartas, cada uma com nome, overall de 1 a 99, posição e foto opcional (a interface reduz imagens para JPEG). Cada catálogo pode originar várias partidas independentes com seus próprios códigos. A capacidade é `min(30, quantidade de cartas / 7)`, sem repetir cartas na mesma partida.
+
+O arquivo de catálogo é `data/escaladu-custom.json` por padrão. Configure `ESCALADU_DATA_DIR` para apontar a uma pasta em volume persistente, por exemplo `/var/data/escaladu`. O servidor faz gravações atômicas e recarrega o catálogo do arquivo. **Em hospedagem com disco efêmero, os catálogos não sobrevivem a uma nova publicação sem configurar esse volume.** O volume não é criado nem contratado automaticamente pelo projeto.
+
+Verificação: `go test ./...` inclui leilão com 30 participantes, escalações, all-in, passes automáticos, exemplos táticos, pênaltis secretos, copa até o campeão, rematch e catálogo persistido. Para testes rápidos: `go test ./... -short`. `scripts/test_escaladu_v3_ui.cjs` usa Playwright em `.ui-test` e servidor local na porta 8080 para testar desktop e celular, inclusive fotos e partidas personalizadas independentes.
 
 ## Rodar localmente
 

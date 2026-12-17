@@ -9,8 +9,11 @@ import (
 // Rating quotas are global. Scarce bands spill into the nearest available band.
 // The starter matching may override quotas when formation coverage requires it.
 func preferredCatalog(total int) []Footballer {
+	return preferredFrom(footballers, total)
+}
+func preferredFrom(source []Footballer, total int) []Footballer {
 	groups := [5][]Footballer{}
-	for _, c := range footballers {
+	for _, c := range source {
 		b := 4
 		if c.Overall >= 89 {
 			b = 0

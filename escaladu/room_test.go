@@ -19,7 +19,7 @@ func TestCatalogAndFormations(t *testing.T) {
 	if goalkeepers < 15 {
 		t.Fatalf("goleiros = %d; esperado ao menos 15", goalkeepers)
 	}
-	if len(Formations) != 6 || len(Representatives) != 20 {
+	if len(Formations) != 6 || len(Representatives) != 30 {
 		t.Fatalf("configuração incompleta: %d formações, %d representantes", len(Formations), len(Representatives))
 	}
 	for _, f := range Formations {

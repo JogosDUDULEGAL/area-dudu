@@ -80,6 +80,7 @@ type Footballer struct {
 	Position string   `json:"position"`
 	Slots    []string `json:"slots"`
 	Overall  int      `json:"overall"`
+	Photo    string   `json:"photo,omitempty"`
 }
 
 type SquadPlayer struct {
@@ -108,6 +109,13 @@ type MatchEvent struct {
 }
 
 type Fixture struct {
+	Penalty              *Penalty
+	PenaltyTick          int
+	PenaltySide          int
+	LastUpdate           time.Time
+	ForceDraw            bool
+	UpsetWinnerID        string
+	ShootoutHistory      [2][]bool
 	Tick                 int
 	RNG                  *rand.Rand
 	Sides                [2]*MatchSide
@@ -145,11 +153,20 @@ type Room struct {
 	Passed            map[string]bool
 	PlacementDeadline time.Time
 
-	Rounds       [][]*Fixture
-	CurrentRound int
-	FixtureReady map[string]map[string]bool
-	FinalFixture *Fixture
-	ChampionID   string
+	Rounds         [][]*Fixture
+	CurrentRound   int
+	FixtureReady   map[string]map[string]bool
+	FinalFixture   *Fixture
+	ChampionID     string
+	LeagueLimit    int
+	CupSize        int
+	CupRounds      [][]*Fixture
+	CupRound       int
+	BracketVersion int
+	NoBuyer        bool
+	Catalog        []Footballer
+	TemplateID     string
+	BracketReadyAt time.Time
 }
 
 //go:embed players.json
@@ -165,7 +182,7 @@ func loadFootballers() []Footballer {
 }
 
 func NewRoom(code string) *Room {
-	return &Room{Code: code, Phase: PhaseLobby, Players: map[string]*Player{}, Sold: map[string]bool{}, FixtureReady: map[string]map[string]bool{}}
+	return &Room{Code: code, Phase: PhaseLobby, Players: map[string]*Player{}, Sold: map[string]bool{}, FixtureReady: map[string]map[string]bool{}, CupSize: 2}
 }
 
 func (r *Room) AddPlayer(id, name string, host bool) (*Player, string) {
@@ -174,7 +191,7 @@ func (r *Room) AddPlayer(id, name string, host bool) (*Player, string) {
 	if r.Phase != PhaseLobby {
 		return nil, "partida_em_andamento"
 	}
-	if len(r.Order) >= MaxPlayers {
+	if len(r.Order) >= r.maxPlayers() {
 		return nil, "sala_cheia"
 	}
 	name = strings.TrimSpace(name)
@@ -226,6 +243,11 @@ func (r *Room) Choose(id, formationID, representativeID string) bool {
 	if r.Phase != PhaseLobby || p == nil || formationByID(formationID) == nil || representativeByID(representativeID) == nil {
 		return false
 	}
+	for _, other := range r.Players {
+		if other.ID != id && other.RepresentativeID == representativeID {
+			return false
+		}
+	}
 	p.FormationID, p.RepresentativeID = formationID, representativeID
 	r.touch()
 	return true
@@ -238,23 +260,24 @@ func (r *Room) Bid(id string, increment int) bool {
 	if increment != 1 && increment != 5 && increment != 10 && increment != -1 {
 		return false
 	}
-	if r.Phase != PhaseAuction || p == nil || p.Departed || r.pendingPlacement() || time.Now().After(r.AuctionDeadline) || !r.canFit(p, r.CurrentAuction) || !r.purchaseSafe(p, r.CurrentAuction) {
+	if r.Phase != PhaseAuction || p == nil || p.Departed || r.HighBidder == id || r.pendingPlacement() || time.Now().After(r.AuctionDeadline) || !r.canFit(p, r.CurrentAuction) || !r.purchaseSafe(p, r.CurrentAuction) {
 		return false
 	}
 	var bid int
 	if increment < 0 {
-		bid = p.Budget
+		bid = r.bidLimit(p)
 	} else {
 		bid = r.HighBid + increment
 	}
-	if bid <= r.HighBid || bid > p.Budget || bid < 1 {
+	if bid <= r.HighBid || bid > r.bidLimit(p) || bid < 1 {
 		return false
 	}
 	r.HighBid, r.HighBidder = bid, id
-	r.Passed = map[string]bool{}
+	delete(r.Passed, id)
 	if time.Until(r.AuctionDeadline) <= 5*time.Second {
 		r.AuctionDeadline = r.AuctionDeadline.Add(time.Second)
 	}
+	r.autoResolveAuction(time.Now())
 	r.touch()
 	return true
 }
@@ -262,7 +285,7 @@ func (r *Room) Bid(id string, increment int) bool {
 func (r *Room) ReadyMatch(id string, now time.Time) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
-	if r.Phase != PhaseLeague || r.Players[id] == nil || !validLineup(r.Players[id]) {
+	if r.Phase != PhaseLeague || r.Players[id] == nil || !validLineup(r.Players[id]) || now.Before(r.BracketReadyAt) {
 		return false
 	}
 	for _, fixture := range r.activeFixtures() {
@@ -282,36 +305,19 @@ func (r *Room) ReadyMatch(id string, now time.Time) bool {
 	return false
 }
 
-func (r *Room) NextRound(id string) bool {
-	r.mu.Lock()
-	defer r.mu.Unlock()
-	p := r.Players[id]
-	if r.Phase != PhaseLeague || p == nil || !p.Host || !r.roundComplete() {
-		return false
-	}
-	if r.FinalFixture != nil {
-		return false
-	}
-	if r.CurrentRound+1 < len(r.Rounds) {
-		r.CurrentRound++
-		r.touch()
-		return true
-	}
-	table := r.standings()
-	if len(table) < 2 {
-		return false
-	}
-	r.FinalFixture = &Fixture{ID: "final", Round: len(r.Rounds) + 1, HomeID: table[0].PlayerID, AwayID: table[1].PlayerID, Final: true}
-	r.FixtureReady["final"] = map[string]bool{}
-	r.touch()
-	return true
-}
-
 func (r *Room) beginAuction(now time.Time) {
 	r.Passed = map[string]bool{}
 	r.CurrentAuction = r.AuctionPool[r.AuctionIndex]
 	r.HighBid, r.HighBidder = 0, ""
 	r.AuctionDeadline = now.Add(AuctionDuration)
+	r.NoBuyer = false
+	if !r.anyEligible() {
+		r.NoBuyer = true
+		r.AuctionDeadline = now.Add(time.Minute)
+		r.PhaseMessage = "Ninguém pode comprá-lo"
+	} else if r.PhaseMessage == "Ninguém pode comprá-lo" {
+		r.PhaseMessage = "Lances abertos"
+	}
 }
 
 // Passar antecipa a resolução sem apagar uma proposta já registrada.
@@ -322,15 +328,7 @@ func (r *Room) Pass(id string, now time.Time) bool {
 		return false
 	}
 	r.Passed[id] = true
-	all := true
-	for _, pid := range r.Order {
-		if !r.Passed[pid] && !r.Players[pid].Departed {
-			all = false
-		}
-	}
-	if all {
-		r.resolveAuction(now)
-	}
+	r.autoResolveAuction(now)
 	r.touch()
 	return true
 }
@@ -355,11 +353,11 @@ func (r *Room) standings() []Standing {
 			h.GA += f.AwayGoals
 			a.GF += f.AwayGoals
 			a.GA += f.HomeGoals
-			if f.WinnerID == f.HomeID || f.HomeGoals > f.AwayGoals {
+			if f.WinnerID == f.HomeID || (f.WinnerID == "" && f.HomeGoals > f.AwayGoals) {
 				h.Won++
 				a.Lost++
 				h.Points += 3
-			} else if f.WinnerID == f.AwayID || f.HomeGoals < f.AwayGoals {
+			} else if f.WinnerID == f.AwayID || (f.WinnerID == "" && f.HomeGoals < f.AwayGoals) {
 				a.Won++
 				h.Lost++
 				a.Points += 3
@@ -372,8 +370,8 @@ func (r *Room) standings() []Standing {
 		}
 	}
 	result := make([]Standing, 0, len(rows))
-	for _, row := range rows {
-		result = append(result, *row)
+	for _, id := range r.Order {
+		result = append(result, *rows[id])
 	}
 	sort.SliceStable(result, func(i, j int) bool {
 		if result[i].Points != result[j].Points {
@@ -408,6 +406,9 @@ func makeSchedule(ids []string) [][]*Fixture {
 }
 
 func (r *Room) activeFixtures() []*Fixture {
+	if len(r.CupRounds) > 0 {
+		return r.CupRounds[r.CupRound]
+	}
 	if r.FinalFixture != nil {
 		return []*Fixture{r.FinalFixture}
 	}
@@ -520,6 +521,12 @@ func (r *Room) remove(id string) {
 	if was && len(r.Order) > 0 {
 		r.Players[r.Order[0]].Host = true
 	}
+	if r.CupSize > len(r.Order) {
+		r.CupSize = 2
+	}
+	if r.LeagueLimit > len(r.Order)-1 {
+		r.LeagueLimit = 0
+	}
 }
 func (r *Room) touch() { r.Revision++ }
 
@@ -547,6 +554,9 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 		players = append(players, row)
 	}
 	view := map[string]any{"type": "state", "code": r.Code, "phase": r.Phase, "players": players, "me": map[string]any{"id": id, "host": me.Host, "budget": me.Budget}, "revision": r.Revision, "maxPlayers": MaxPlayers, "formations": Formations, "representatives": Representatives, "message": r.PhaseMessage}
+	view["maxPlayers"], view["leagueLimit"], view["cupSize"], view["bracketVersion"], view["templateId"] = r.maxPlayers(), r.LeagueLimit, r.CupSize, r.BracketVersion, r.TemplateID
+	view["bracketReadyAt"] = r.BracketReadyAt.UnixMilli()
+	view["competitionEditable"] = r.competitionEditable()
 	if r.Phase == PhaseAuction {
 		view["auction"] = map[string]any{"player": r.CurrentAuction, "index": r.AuctionIndex + 1, "total": len(r.AuctionPool), "highBid": r.HighBid, "highBidder": r.HighBidder, "highBidderName": func() string {
 			if p := r.Players[r.HighBidder]; p != nil {
@@ -555,7 +565,8 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 			return ""
 		}(), "deadline": r.AuctionDeadline.UnixMilli(), "canBid": r.canFit(me, r.CurrentAuction)}
 		a := view["auction"].(map[string]any)
-		a["paused"], a["passed"], a["canBid"] = r.pendingPlacement(), r.Passed[id], !r.pendingPlacement() && r.canFit(me, r.CurrentAuction) && r.purchaseSafe(me, r.CurrentAuction)
+		a["paused"], a["passed"], a["canBid"] = r.pendingPlacement(), r.Passed[id] || !r.eligible(id), !r.pendingPlacement() && r.eligible(id)
+		a["noBuyer"], a["bidLimit"] = r.NoBuyer, r.bidLimit(me)
 	}
 	if r.Phase == PhaseLeague || r.Phase == PhaseFinal {
 		view["round"] = r.CurrentRound + 1
@@ -563,7 +574,8 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 		view["fixtures"] = r.fixtureViews(id)
 		view["standings"] = r.standings()
 		view["roundComplete"] = r.roundComplete()
-		view["finalStage"] = r.FinalFixture != nil
+		view["finalStage"] = len(r.CupRounds) > 0 && len(r.activeFixtures()) == 1
+		view["cupStage"], view["cupRound"], view["bracket"] = len(r.CupRounds) > 0, r.CupRound, r.bracketView()
 	}
 	if r.Phase == PhaseFinal {
 		view["championId"] = r.ChampionID
@@ -577,6 +589,8 @@ func (r *Room) fixtureViews(id string) []map[string]any {
 	for _, f := range r.activeFixtures() {
 		ready := r.FixtureReady[f.ID]
 		result = append(result, map[string]any{"id": f.ID, "round": f.Round, "final": f.Final, "homeId": f.HomeID, "awayId": f.AwayID, "home": r.teamName(f.HomeID), "away": r.teamName(f.AwayID), "homeGoals": f.HomeGoals, "awayGoals": f.AwayGoals, "started": f.Started, "done": f.Done, "startedAt": f.StartedAt.UnixMilli(), "endsAt": f.EndsAt.UnixMilli(), "events": f.Events, "homeReady": ready != nil && ready[f.HomeID], "awayReady": ready != nil && ready[f.AwayID], "isMine": f.HomeID == id || f.AwayID == id})
+		row := result[len(result)-1]
+		row["tick"], row["penalty"], row["winnerId"] = f.Tick, r.penaltyView(f, id), f.WinnerID
 	}
 	return result
 }

@@ -30,6 +30,10 @@ func TestAuctionPlacementAndCompletion(t *testing.T) {
 		}
 		unique := map[string]bool{}
 		for r.Phase == PhaseAuction {
+			if r.NoBuyer {
+				r.AdvanceExpired(r.AuctionDeadline)
+				continue
+			}
 			buyer := ""
 			for _, id := range r.Order {
 				p := r.Players[id]
@@ -43,8 +47,14 @@ func TestAuctionPlacementAndCompletion(t *testing.T) {
 					t.Fatal("lance recusado")
 				}
 			}
-			for _, id := range r.Order {
-				r.Pass(id, time.Now())
+			if !r.pendingPlacement() {
+				rev := r.AuctionIndex
+				for _, id := range r.Order {
+					if r.AuctionIndex != rev || r.pendingPlacement() {
+						break
+					}
+					r.Pass(id, time.Now())
+				}
 			}
 			if r.pendingPlacement() {
 				p := r.Players[buyer]
@@ -62,7 +72,7 @@ func TestAuctionPlacementAndCompletion(t *testing.T) {
 			}
 		}
 		for _, p := range r.Players {
-			if len(p.Squad) != 7 || !validLineup(p) {
+			if len(p.Squad) != 5 || !validLineup(p) {
 				t.Fatal("elenco incompleto")
 			}
 			for _, c := range p.Squad {
@@ -77,6 +87,10 @@ func TestAuctionPlacementAndCompletion(t *testing.T) {
 func TestPassNoBidAndFallback(t *testing.T) {
 	r := testRoom(t, 4)
 	for r.Phase == PhaseAuction {
+		if r.NoBuyer {
+			r.AdvanceExpired(r.AuctionDeadline)
+			continue
+		}
 		for _, id := range r.Order {
 			r.Pass(id, time.Now())
 		}
@@ -100,6 +114,7 @@ func TestPassNoBidAndFallback(t *testing.T) {
 		if !f.Started {
 			t.Fatal("partida não iniciou")
 		}
+		f.PenaltyTick = 0
 	}
 	if r.NextRound("0") {
 		t.Fatal("avançou antes do fim")
@@ -152,13 +167,16 @@ func TestDeterministicTicksAndLiveTactics(t *testing.T) {
 	f := r.activeFixtures()[0]
 	r.ReadyMatch(f.HomeID, time.Now())
 	r.ReadyMatch(f.AwayID, time.Now())
-	if !r.LiveTactic(f.HomeID, "plan", 3) || r.LiveTactic(f.HomeID, "plan", 1) {
-		t.Fatal("cooldown")
+	if !r.LiveTactic(f.HomeID, "plan", 3) || !r.LiveTactic(f.HomeID, "plan", 1) {
+		t.Fatal("táticas em tempo real")
 	}
 	if r.SetTactics(f.HomeID, DefaultTactics(), false) {
 		t.Fatal("alterou parâmetros bloqueados")
 	}
 	f.RNG = rand.New(rand.NewSource(42))
+	f.PenaltyTick = 0
+	f.UpsetWinnerID = ""
+	f.ForceDraw = false
 	f2 := &Fixture{HomeID: f.HomeID, AwayID: f.AwayID, RNG: rand.New(rand.NewSource(42))}
 	for i, s := range f.Sides {
 		copySide := *s
@@ -242,6 +260,11 @@ func TestLeagueToChampionAndDepartures(t *testing.T) {
 	for r.Phase == PhaseLeague {
 		for _, id := range r.Order {
 			r.ReadyMatch(id, now)
+		}
+		for _, f := range r.activeFixtures() {
+			f.PenaltyTick = 0
+			f.ForceDraw = false
+			f.UpsetWinnerID = ""
 		}
 		r.AdvanceExpired(now.Add(40 * time.Second))
 		if r.Phase == PhaseFinal {

@@ -7,7 +7,7 @@ import (
 	"time"
 )
 
-const BalanceVersion = "tactics-v1"
+const BalanceVersion = "tactics-v2-interactive"
 
 type Tactics struct {
 	Plan     int  `json:"plan"`
@@ -29,7 +29,7 @@ var offsets = map[string][6]int{"DEF": {-4, -22, -4, -6, 5, 6}, "MC": {-2, -6, 5
 func Attributes(c Footballer) [6]int {
 	a := offsets[c.Position]
 	for i := range a {
-		a[i] += c.Overall
+		a[i] = min(99, max(1, a[i]+c.Overall))
 	}
 	return a
 }
@@ -271,7 +271,7 @@ func (r *Room) SetTactics(id string, t Tactics, confirm bool) bool {
 		}
 	}
 	if confirm {
-		if len(p.Squad) != 7 || !validLineup(p) {
+		if len(p.Squad) != 5 || !validLineup(p) {
 			return false
 		}
 		p.Ready = true
@@ -311,9 +311,6 @@ func (r *Room) LiveTactic(id, kind string, value int) bool {
 		} else if kind != "plan" {
 			return false
 		}
-		if f.Tick-f.LastChange[side][k] < 5 {
-			return false
-		}
 		f.LastChange[side][k] = f.Tick
 		if k == 0 {
 			f.Sides[side].Tactics.Plan = value
@@ -330,6 +327,7 @@ func (r *Room) LiveTactic(id, kind string, value int) bool {
 func (r *Room) simulate(f *Fixture, now time.Time) {
 	f.Started = true
 	f.StartedAt = now
+	f.LastUpdate = now
 	f.EndsAt = now.Add(MatchDuration)
 	f.RNG = rand.New(rand.NewSource(rand.Int63()))
 	f.Events = []MatchEvent{{Kind: "start", Text: "Bola rolando!", Minute: 0}}
@@ -342,6 +340,29 @@ func (r *Room) simulate(f *Fixture, now time.Time) {
 		}
 		f.Sides[k] = s
 		f.LastChange[k] = [2]int{-5, -5}
+	}
+	if f.RNG.Float64() < .25 {
+		f.PenaltyTick = 5 + f.RNG.Intn(80)
+		f.PenaltySide = f.RNG.Intn(2)
+	}
+	if f.Final {
+		f.ForceDraw = f.RNG.Float64() < .25
+	}
+	probability := .10
+	if f.Final {
+		probability = .10 / .75
+	}
+	if !f.ForceDraw && f.RNG.Float64() < probability {
+		a, b := f.Sides[0], f.Sides[1]
+		m := clamp(matrixJ[a.Tactics.Plan][b.Tactics.Plan]+a.counter(b)-b.counter(a), -2, 2)
+		advantage := .65*clamp((a.quality()-b.quality())/10, -1.3, 1.3) + .35*(a.score(b, m)-b.score(a, -m))/30
+		if advantage == 0 {
+			f.UpsetWinnerID = []string{f.HomeID, f.AwayID}[f.RNG.Intn(2)]
+		} else if advantage > 0 {
+			f.UpsetWinnerID = f.AwayID
+		} else {
+			f.UpsetWinnerID = f.HomeID
+		}
 	}
 }
 func rngPoisson(rng *rand.Rand, l float64) int {
@@ -385,7 +406,15 @@ func pickActor(s *MatchSide, rng *rand.Rand, shoot bool) int {
 	return -1
 }
 func (r *Room) matchTick(f *Fixture) {
+	if f.Penalty != nil || f.Done {
+		return
+	}
 	f.Tick++
+	if f.PenaltyTick > 0 && f.Tick == f.PenaltyTick {
+		r.openPenalty(f, f.PenaltySide, false)
+		f.Events = append(f.Events, MatchEvent{TeamID: []string{f.HomeID, f.AwayID}[f.PenaltySide], Minute: f.Tick, Second: f.Tick * 40 / 90, Kind: "penalty", Text: "🥅 Pênalti! Preparando a cobrança"})
+		return
+	}
 	a, b := f.Sides[0], f.Sides[1]
 	m := clamp(matrixJ[a.Tactics.Plan][b.Tactics.Plan]+a.counter(b)-b.counter(a), -2, 2)
 	z := .65*clamp((a.quality()-b.quality())/10, -1.3, 1.3) + .35*(a.score(b, m)-b.score(a, -m))/30
@@ -404,10 +433,6 @@ func (r *Room) matchTick(f *Fixture) {
 				continue
 			}
 			who := s.Actors[i].Card.Name
-			penalty := f.RNG.Float64() < .012
-			if penalty {
-				add(side, "penalty", "🥅 Pênalti! "+who+" vai para a cobrança")
-			}
 			actionWeights := [5][5]int{{55, 15, 10, 15, 5}, {10, 55, 15, 10, 10}, {10, 15, 55, 10, 10}, {15, 10, 10, 60, 5}, {10, 20, 10, 10, 50}}
 			roll := f.RNG.Intn(100)
 			action := 0
@@ -419,9 +444,6 @@ func (r *Room) matchTick(f *Fixture) {
 				}
 			}
 			actionText := [5]string{"Após um lançamento direto, ", "Na troca de passes, ", "Pela jogada no corredor, ", "Em contra-ataque, ", "De longe, "}[action]
-			if penalty {
-				actionText = "Na cobrança do pênalti, "
-			}
 			if f.RNG.Float64() < lambdas[side]/shots {
 				if side == 0 {
 					f.HomeGoals++
@@ -522,15 +544,56 @@ func (r *Room) matchTick(f *Fixture) {
 		add(0, "halftime", "Intervalo — começa o segundo tempo")
 	}
 	if f.Tick >= 90 {
+		addGoal := func(side int) {
+			i := pickActor(f.Sides[side], f.RNG, true)
+			name := "O ataque"
+			if i >= 0 {
+				name = f.Sides[side].Actors[i].Card.Name
+			}
+			if side == 0 {
+				f.HomeGoals++
+			} else {
+				f.AwayGoals++
+			}
+			add(side, "goal", "⚽ Gol nos acréscimos! "+name)
+		}
+		if f.ForceDraw {
+			for f.HomeGoals < f.AwayGoals {
+				addGoal(0)
+			}
+			for f.AwayGoals < f.HomeGoals {
+				addGoal(1)
+			}
+		} else if f.UpsetWinnerID != "" {
+			side := 0
+			if f.UpsetWinnerID == f.AwayID {
+				side = 1
+			}
+			if side == 0 {
+				for f.HomeGoals <= f.AwayGoals {
+					addGoal(0)
+				}
+			} else {
+				for f.AwayGoals <= f.HomeGoals {
+					addGoal(1)
+				}
+			}
+		} else if f.Final && f.HomeGoals == f.AwayGoals {
+			addGoal(f.RNG.Intn(2))
+		}
 		f.Done = true
 		if f.HomeGoals > f.AwayGoals {
 			f.WinnerID = f.HomeID
 		} else if f.AwayGoals > f.HomeGoals {
 			f.WinnerID = f.AwayID
 		} else if f.Final {
-			f.WinnerID = ids[f.RNG.Intn(2)]
-			add(0, "penalties", "Decisão nos pênaltis: "+r.teamName(f.WinnerID)+" venceu")
+			f.Done = false
+			r.openPenalty(f, 0, true)
 		}
-		add(0, "end", fmt.Sprintf("Fim de jogo: %d × %d", f.HomeGoals, f.AwayGoals))
+		if f.Penalty != nil && f.Penalty.Shootout {
+			add(0, "shootoutStart", fmt.Sprintf("Tempo normal: %d × %d. Vamos para a disputa de pênaltis!", f.HomeGoals, f.AwayGoals))
+		} else {
+			add(0, "end", fmt.Sprintf("Fim de jogo: %d × %d", f.HomeGoals, f.AwayGoals))
+		}
 	}
 }

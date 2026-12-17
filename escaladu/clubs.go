@@ -22,5 +22,15 @@ func init() {
 		{"liverpool", "Liverpool", "Clube", "🐦‍🔥", "#d32525", "#fff"},
 		{"united", "Manchester United", "Clube", "🔱", "#d32525", "#ffd21c"},
 		{"man-city", "Manchester City", "Clube", "🩵", "#65b7eb", "#fff"},
+		{"borussia", "Borussia Dortmund", "Clube", "🟡", "#ffd21c", "#111"},
+		{"juventus", "Juventus", "Clube", "🦓", "#111", "#fff"},
+		{"inter", "Inter de Milão", "Clube", "🐍", "#07347a", "#111"},
+		{"milan", "Milan", "Clube", "👹", "#db2234", "#111"},
+		{"tottenham", "Tottenham", "Clube", "🐔", "#fff", "#07347a"},
+		{"arsenal", "Arsenal", "Clube", "💣", "#db2234", "#fff"},
+		{"bahia", "Bahia", "Clube", "🇱🇷", "#1874cf", "#d32525"},
+		{"athletico", "Athletico Paranaense", "Clube", "🌪️", "#db2234", "#fff"},
+		{"inter-miami", "Inter Miami", "Clube", "🩷", "#f19bc7", "#fff"},
+		{"al-nassr", "Al-Nassr", "Clube", "💛", "#ffd21c", "#07347a"},
 	}
 }

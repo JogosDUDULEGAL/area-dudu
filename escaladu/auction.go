@@ -48,21 +48,14 @@ func (r *Room) openSlot(p *Player, c Footballer) string {
 			return pos
 		}
 	}
-	if validLineup(p) && len(p.Squad) < 7 {
-		for _, pos := range f.Slots {
-			if contains(c.Slots, pos) {
-				return "BENCH"
-			}
-		}
-	}
 	return ""
 }
 func (r *Room) canFit(p *Player, c Footballer) bool {
-	return p != nil && len(p.Squad) < 7 && p.PendingID == "" && r.openSlot(p, c) != ""
+	return p != nil && len(p.Squad) < 5 && p.PendingID == "" && r.openSlot(p, c) != ""
 }
 func (r *Room) allTeamsComplete() bool {
 	for _, id := range r.Order {
-		if len(r.Players[id].Squad) != 7 || !validLineup(r.Players[id]) || r.Players[id].PendingID != "" {
+		if len(r.Players[id].Squad) != 5 || !validLineup(r.Players[id]) || r.Players[id].PendingID != "" {
 			return false
 		}
 	}
@@ -77,49 +70,6 @@ type vacancy struct {
 	pos   string
 }
 
-func (r *Room) completion(candidates []Footballer) (map[vacancy]Footballer, bool) {
-	slots := []vacancy{}
-	for _, id := range r.Order {
-		p := r.Players[id]
-		f := formationByID(p.FormationID)
-		if f == nil {
-			return nil, false
-		}
-		for i, pos := range f.Slots {
-			if p.Lineup[i] == "" {
-				slots = append(slots, vacancy{id, i, pos})
-			}
-		}
-	}
-	assigned := map[string]int{}
-	chosen := map[int]Footballer{}
-	var visit func(int, map[string]bool) bool
-	visit = func(s int, seen map[string]bool) bool {
-		for _, c := range candidates {
-			if r.Sold[c.ID] || seen[c.ID] || !contains(c.Slots, slots[s].pos) {
-				continue
-			}
-			seen[c.ID] = true
-			other, used := assigned[c.ID]
-			if !used || visit(other, seen) {
-				assigned[c.ID] = s
-				chosen[s] = c
-				return true
-			}
-		}
-		return false
-	}
-	for s := range slots {
-		if !visit(s, map[string]bool{}) {
-			return nil, false
-		}
-	}
-	result := map[vacancy]Footballer{}
-	for i, c := range chosen {
-		result[slots[i]] = c
-	}
-	return result, true
-}
 func (r *Room) purchaseSafe(p *Player, c Footballer) bool {
 	pos := r.openSlot(p, c)
 	if pos == "" {
@@ -157,7 +107,11 @@ func (r *Room) Start(id string, now time.Time) bool {
 			return false
 		}
 	}
-	candidates := preferredCatalog(OffersPerPlayer * len(r.Order))
+	if !r.validCompetition(r.LeagueLimit, r.CupSize) {
+		r.PhaseMessage = "A configuração do campeonato não corresponde ao número de técnicos"
+		return false
+	}
+	candidates := preferredFrom(r.sourceCards(), OffersPerPlayer*len(r.Order))
 	allocation, ok := r.completion(candidates)
 	if !ok {
 		r.PhaseMessage = "Estas formações exigem mais atletas de uma posição do que existem na lista. Redistribuam as formações."
@@ -268,30 +222,23 @@ func (r *Room) finishAuction() {
 			}
 		}
 	}
-	for _, id := range r.Order {
-		p := r.Players[id]
-		for _, c := range candidates {
-			if len(p.Squad) == 7 {
-				break
-			}
-			if !r.Sold[c.ID] {
-				p.Squad = append(p.Squad, SquadPlayer{Footballer: c, Slot: "BENCH"})
-				r.Sold[c.ID] = true
-			}
-		}
+	for _, p := range r.Players {
 		p.Ready = p.Departed
 	}
 	r.Rounds = makeSchedule(r.Order)
+	if r.LeagueLimit > 0 && r.LeagueLimit < len(r.Rounds) {
+		r.Rounds = r.Rounds[:r.LeagueLimit]
+	}
 	r.CurrentRound = 0
 	r.Phase = PhaseTactics
 	r.AuctionDeadline = time.Time{}
-	r.PhaseMessage = "Elencos completos: cinco titulares e dois reservas. Defina suas táticas."
+	r.PhaseMessage = "Cinco titulares, sem reservas. Defina suas táticas."
 }
 func (r *Room) Place(id, cardID string, target int) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
 	p := r.Players[id]
-	if p == nil || r.Phase != PhaseAuction || target < 0 || target > 6 {
+	if p == nil || r.Phase != PhaseAuction || target < 0 || target > 4 {
 		return false
 	}
 	c := card(p, cardID)
@@ -342,6 +289,14 @@ func (r *Room) Place(id, cardID string, target int) bool {
 		p.PendingID = ""
 		r.nextOffer(time.Now())
 	}
+	if r.Phase == PhaseAuction && !r.pendingPlacement() {
+		r.autoResolveAuction(time.Now())
+	}
+	if r.Phase == PhaseAuction && r.NoBuyer && r.anyEligible() {
+		r.NoBuyer = false
+		r.AuctionDeadline = time.Now().Add(AuctionDuration)
+		r.PhaseMessage = "Uma posição foi liberada: os lances estão abertos"
+	}
 	r.touch()
 	return true
 }
@@ -380,26 +335,40 @@ func (r *Room) AdvanceExpired(now time.Time) bool {
 		for _, f := range r.activeFixtures() {
 			if !f.Done && (r.Players[f.HomeID].Departed || r.Players[f.AwayID].Departed) {
 				f.Done = true
+				f.Penalty = nil
 				if !r.Players[f.HomeID].Departed {
 					f.WinnerID = f.HomeID
 				} else if !r.Players[f.AwayID].Departed {
 					f.WinnerID = f.AwayID
+				} else {
+					f.WinnerID = f.HomeID
 				}
 				f.Events = append(f.Events, MatchEvent{Kind: "end", Text: "Partida encerrada por desistência"})
 				changed = true
 			}
 			if f.Started && !f.Done {
+				if f.Penalty != nil {
+					f.StartedAt = f.StartedAt.Add(now.Sub(f.LastUpdate))
+					f.LastUpdate = now
+					r.advancePenalty(f, now)
+					changed = true
+					continue
+				}
 				target := min(90, int(now.Sub(f.StartedAt)*90/MatchDuration))
 				before := f.Tick
 				for f.Tick < target && !f.Done {
 					r.matchTick(f)
+					if f.Penalty != nil {
+						break
+					}
 				}
+				f.LastUpdate = now
 				changed = changed || f.Tick != before
 			}
 		}
-		if r.FinalFixture != nil && r.FinalFixture.Done {
+		if len(r.CupRounds) > 0 && len(r.activeFixtures()) == 1 && r.activeFixtures()[0].Done {
 			r.Phase = PhaseFinal
-			r.ChampionID = r.FinalFixture.WinnerID
+			r.ChampionID = r.activeFixtures()[0].WinnerID
 		}
 	}
 	if changed {
