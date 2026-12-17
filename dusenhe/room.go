@@ -51,16 +51,18 @@ type Player struct {
 	DisconnectedAt time.Time `json:"-"`
 }
 type Artwork struct {
-	Author  string         `json:"author"`
-	Image   string         `json:"image"`
-	Ratings map[string]int `json:"-"`
+	Author    string         `json:"author"`
+	Image     string         `json:"image"`
+	Ratings   map[string]int `json:"-"`
+	Character string         `json:"-"`
 }
 type Score struct {
-	ID       string    `json:"id"`
-	Name     string    `json:"name"`
-	Average  float64   `json:"average"`
-	Rounds   []float64 `json:"rounds"`
-	Drawings []string  `json:"drawings"`
+	ID         string    `json:"id"`
+	Name       string    `json:"name"`
+	Average    float64   `json:"average"`
+	Rounds     []float64 `json:"rounds"`
+	Drawings   []string  `json:"drawings"`
+	Characters []string  `json:"characters"`
 }
 type View struct {
 	Type          string     `json:"type"`
@@ -114,9 +116,7 @@ func (r *Room) Join(id, name, token string) error {
 	if r.Phase != "lobby" {
 		return errors.New("A partida já começou")
 	}
-	if len(r.Players) >= 12 {
-		return errors.New("A sala está cheia (12 artistas)")
-	}
+
 	name = strings.TrimSpace(name)
 	if name == "" || len([]rune(name)) > 20 {
 		return errors.New("Use um nome de 1 a 20 caracteres")
@@ -286,7 +286,7 @@ func (r *Room) reveal() {
 	r.Deadline = time.Now().Add(5 * time.Second)
 	arts := []*Artwork{}
 	for _, p := range r.Players {
-		arts = append(arts, &Artwork{Author: p.ID, Image: p.Draft, Ratings: map[string]int{}})
+		arts = append(arts, &Artwork{Author: p.ID, Image: p.Draft, Ratings: map[string]int{}, Character: r.Character.Name})
 	}
 	rand.Shuffle(len(arts), func(i, j int) { arts[i], arts[j] = arts[j], arts[i] })
 	r.Artworks = append(r.Artworks, arts)
@@ -331,8 +331,8 @@ func (r *Room) Rate(id string, version, index, stars int) error {
 	if r.Player(id) == nil || a == nil || a.Author == id {
 		return errors.New("Você não pode avaliar a própria arte")
 	}
-	if stars < 0 || stars > 5 {
-		return errors.New("A nota deve ser de 0 a 5")
+	if stars < 1 || stars > 5 {
+		return errors.New("A nota deve ser de 1 a 5")
 	}
 	if _, ok := a.Ratings[id]; ok {
 		return errors.New("Sua avaliação já foi enviada")
@@ -456,6 +456,7 @@ func (r *Room) View(id string) View {
 						}
 						s.Rounds = append(s.Rounds, avg)
 						s.Drawings = append(s.Drawings, a.Image)
+						s.Characters = append(s.Characters, a.Character)
 						s.Average += avg
 					}
 				}

@@ -1,8 +1,8 @@
 # Dusenhe
 
-Jogo de desenho de memória para 2 a 12 participantes, com três rodadas de 90 segundos. A categoria é escolhida pelo anfitrião. Uma maioria absoluta pode trocar o personagem; isso limpa as telas e reinicia o tempo. Todos prontos também encerram o desenho antes do prazo.
+Jogo de desenho de memória para grupos a partir de 2 participantes, com três rodadas de 90 segundos. A categoria é escolhida pelo anfitrião. Uma maioria absoluta pode trocar o personagem; isso limpa as telas e reinicia o tempo. Todos prontos também encerram o desenho antes do prazo.
 
-Depois de cinco segundos de revelação, cada desenho é avaliado pelos outros participantes, de zero a cinco estrelas. As notas individuais não são enviadas aos clientes. O ranking final usa a média das três médias recebidas por cada artista. Quem sai deixa de ser um avaliador necessário; uma desconexão oferece 90 segundos para voltar antes de remover o participante. Com menos de dois participantes, a sala retorna à espera.
+Depois de cinco segundos de revelação, cada desenho é avaliado pelos outros participantes, de uma a cinco estrelas. As notas individuais não são enviadas aos clientes. O ranking final usa a média das três médias recebidas por cada artista. Quem sai deixa de ser um avaliador necessário; uma desconexão oferece 90 segundos para voltar antes de remover o participante. Com menos de dois participantes, a sala retorna à espera.
 
 ## Referências
 
@@ -12,4 +12,4 @@ As referências e os desenhos alheios são omitidos do estado enviado durante o 
 
 ## Verificação
 
-`go test ./... -short` verifica o fluxo, as permissões, os dados privados, as médias, as notas zero, as saídas e a integridade das referências. Com o servidor local aberto, `node scripts/test_dusenhe_ui.cjs` executa uma partida completa entre computador e celular usando Playwright instalado em `.ui-test/node_modules`.
+`go test ./... -short` verifica o fluxo, as permissões, os dados privados, as médias, a rejeição de notas zero, as saídas e a integridade das referências. Com o servidor local aberto, `node scripts/test_dusenhe_ui.cjs` executa uma partida completa entre computador e celular usando Playwright instalado em `.ui-test/node_modules`.

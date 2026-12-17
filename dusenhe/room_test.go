@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"encoding/base64"
 	"encoding/json"
+	"fmt"
 	"image"
 	"image/png"
 	"os"
@@ -77,7 +78,7 @@ func TestCategoriesSwapAndPrivateView(t *testing.T) {
 		t.Fatal("own draft missing")
 	}
 }
-func TestThreeRoundsZeroRatingsAndFinalMeans(t *testing.T) {
+func TestThreeRoundsRatingsAndFinalMeans(t *testing.T) {
 	r := testRoom(t)
 	beginDrawing(t, r)
 	seen := map[string]bool{}
@@ -112,7 +113,7 @@ func TestThreeRoundsZeroRatingsAndFinalMeans(t *testing.T) {
 				if p.ID == a.Author {
 					continue
 				}
-				stars := 0
+				stars := 1
 				if a.Author == "a" {
 					stars = 5
 				}
@@ -129,7 +130,7 @@ func TestThreeRoundsZeroRatingsAndFinalMeans(t *testing.T) {
 	if v.Phase != "finished" || len(v.Scores) != 3 {
 		t.Fatal(v.Phase)
 	}
-	if v.Scores[0].ID != "a" || v.Scores[0].Average != 5 || v.Scores[1].Average != 0 {
+	if v.Scores[0].ID != "a" || v.Scores[0].Average != 5 || v.Scores[1].Average != 1 {
 		t.Fatal(v.Scores)
 	}
 	if len(v.Scores[0].Rounds) != 3 {
@@ -182,7 +183,7 @@ func TestLeaveUnblocksVoting(t *testing.T) {
 			if waiting == "" {
 				waiting = p.ID
 			} else {
-				_ = r.Rate(p.ID, version, index, 0)
+				_ = r.Rate(p.ID, version, index, 1)
 			}
 		}
 	}
@@ -248,5 +249,22 @@ func TestExchangesReserveRemainingRounds(t *testing.T) {
 	}
 	if r.Round != 2 || r.Phase != "drawing" {
 		t.Fatal("second round lost", r.Round, r.Phase)
+	}
+}
+
+func TestNoArtistCapAndRejectZero(t *testing.T) {
+	r := NewRoom("MANY")
+	for i := 0; i < 25; i++ {
+		id := fmt.Sprint(i)
+		if e := r.Join(id, id, id); e != nil {
+			t.Fatal(e)
+		}
+	}
+	r.Phase = "rating"
+	r.Round = 1
+	r.Version = 1
+	r.Artworks = [][]*Artwork{{{Author: "0", Ratings: map[string]int{}}}}
+	if r.Rate("1", 1, 0, 0) == nil {
+		t.Fatal("zero allowed")
 	}
 }
