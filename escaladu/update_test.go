@@ -39,22 +39,22 @@ func TestReservedAllInAndAutoPass(t *testing.T) {
 		t.Fatal("aumentou o próprio lance")
 	}
 }
-func TestNoBuyerWaitsOneMinute(t *testing.T) {
+func TestNoBuyerWaitsOneAndHalfSeconds(t *testing.T) {
 	r := testRoom(t, 2)
 	for _, p := range r.Players {
 		p.Budget = 0
 	}
 	now := time.Now()
 	r.beginAuction(now)
-	if !r.NoBuyer || r.AuctionDeadline.Sub(now) != time.Minute {
+	if !r.NoBuyer || r.AuctionDeadline.Sub(now) != 1500*time.Millisecond {
 		t.Fatal("aviso sem comprador")
 	}
 	index := r.AuctionIndex
-	r.AdvanceExpired(now.Add(59 * time.Second))
+	r.AdvanceExpired(now.Add(1499 * time.Millisecond))
 	if r.AuctionIndex != index {
-		t.Fatal("pulou antes de um minuto")
+		t.Fatal("pulou antes de 1,5 segundo")
 	}
-	r.AdvanceExpired(now.Add(time.Minute))
+	r.AdvanceExpired(now.Add(1500 * time.Millisecond))
 	if r.AuctionIndex != index+1 {
 		t.Fatal("não avançou")
 	}

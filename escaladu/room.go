@@ -313,7 +313,7 @@ func (r *Room) beginAuction(now time.Time) {
 	r.NoBuyer = false
 	if !r.anyEligible() {
 		r.NoBuyer = true
-		r.AuctionDeadline = now.Add(time.Minute)
+		r.AuctionDeadline = now.Add(1500 * time.Millisecond)
 		r.PhaseMessage = "Ninguém pode comprá-lo"
 	} else if r.PhaseMessage == "Ninguém pode comprá-lo" {
 		r.PhaseMessage = "Lances abertos"
