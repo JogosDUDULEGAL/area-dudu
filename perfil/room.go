@@ -26,6 +26,7 @@ const (
 	PhaseRules                 Phase = "rules"
 	PhaseOrder                 Phase = "order"
 	PhasePlay                  Phase = "play"
+	PhaseChooseCard            Phase = "chooseCard"
 	PhaseBonus                 Phase = "bonus"
 	PhaseRoundEnd              Phase = "roundEnd"
 	PhaseFinal                 Phase = "final"
@@ -94,13 +95,15 @@ type Room struct {
 	Order   []string
 	Phase   Phase
 
-	Deck      []Card
-	source    []Card
-	DeckIndex int
-	Round     int
-	Current   Card
-	Mediator  string
-	Turn      string
+	Deck        []Card
+	source      []Card
+	DeckIndex   int
+	Round       int
+	Current     Card
+	CardChoices []Card
+	Guesses     map[string]bool
+	Mediator    string
+	Turn        string
 
 	UsedHints map[int]bool
 	Revealed  []RevealedHint
@@ -389,17 +392,30 @@ func (r *Room) AdvanceExpired(now time.Time) bool {
 		r.LastEvent = "Agora é a vez de " + r.Players[r.RollQueue[r.RollIndex]].Name + "."
 		return true
 	}
-	joinIndex := map[string]int{}
-	for i, id := range r.Order {
-		joinIndex[id] = i
-	}
-	sort.SliceStable(r.Order, func(i, j int) bool {
-		left, right := r.Players[r.Order[i]], r.Players[r.Order[j]]
-		if left.Roll == right.Roll {
-			return joinIndex[left.ID] < joinIndex[right.ID]
+	rolled := append([]string(nil), r.RollQueue...)
+	sort.SliceStable(rolled, func(i, j int) bool { return r.Players[rolled[i]].Roll > r.Players[rolled[j]].Roll })
+	ordered := append([]string(nil), rolled...)
+	for _, id := range r.Order {
+		if !contains(rolled, id) {
+			ordered = append(ordered, id)
 		}
-		return left.Roll > right.Roll
-	})
+	}
+	r.Order = ordered
+	leaders := []string{}
+	for _, id := range rolled {
+		if r.Players[id].Roll == r.Players[rolled[0]].Roll {
+			leaders = append(leaders, id)
+		}
+	}
+	if len(leaders) > 1 {
+		r.RollQueue = leaders
+		r.RollIndex = 0
+		for _, id := range leaders {
+			r.Players[id].Roll = 0
+		}
+		r.LastEvent = "Empate no maior resultado! Os empatados lançam novamente."
+		return true
+	}
 	r.beginRoundLocked()
 	return true
 }
@@ -423,7 +439,9 @@ func (r *Room) beginRoundLocked() {
 		return
 	}
 	r.Round++
-	r.Current = r.nextCardLocked()
+	r.CardChoices = []Card{r.nextCardLocked(), r.nextCardLocked()}
+	r.Current = Card{}
+	r.Guesses = map[string]bool{}
 	mediatorIndex := (r.Round - 1) % len(r.Order)
 	r.Mediator = r.Order[mediatorIndex]
 	r.Turn = r.Order[(mediatorIndex+1)%len(r.Order)]
@@ -431,8 +449,8 @@ func (r *Room) beginRoundLocked() {
 	r.Revealed = nil
 	r.CanGuess = false
 	r.Summary = RoundSummary{}
-	r.Phase = PhasePlay
-	r.LastEvent = r.Players[r.Turn].Name + " escolhe a primeira dica."
+	r.Phase = PhaseChooseCard
+	r.LastEvent = "O mediador está escolhendo entre duas cartas."
 	for _, p := range r.Players {
 		p.Acknowledged = false
 	}
@@ -520,6 +538,14 @@ func (r *Room) SubmitGuess(playerID, guess string) bool {
 	if r.Phase != PhasePlay || r.Turn != playerID || !r.CanGuess || strings.TrimSpace(guess) == "" {
 		return false
 	}
+	key := normalize(guess)
+	if r.Guesses[key] {
+		return false
+	}
+	if r.Guesses == nil {
+		r.Guesses = map[string]bool{}
+	}
+	r.Guesses[key] = true
 	if cardMatches(r.Current, guess) {
 		r.finishCorrectLocked(playerID)
 		return true
@@ -885,6 +911,10 @@ func (r *Room) removePlayerLocked(playerID string) {
 		r.LastEvent = "A rodada foi encerrada porque uma pessoa saiu da partida."
 		r.Phase = PhaseRoundEnd
 	}
+	if r.Phase == PhaseChooseCard && (playerID == r.Mediator || playerID == r.Turn) {
+		r.Round--
+		r.beginRoundLocked()
+	}
 	if r.Phase == PhaseBonus && playerID == r.BonusPlayer {
 		r.LastEvent = "O desafio surpresa foi encerrado porque a pessoa saiu."
 		r.finishBonusLocked(0)
@@ -941,6 +971,13 @@ func (r *Room) ViewForPlayer(playerID string) map[string]any {
 		view["rollShowingResult"] = r.RollShowingResult
 		view["rollEndsAt"] = r.RollAvailableAt.UnixMilli()
 	}
+	if r.Phase == PhaseChooseCard && playerID == r.Mediator {
+		choices := []map[string]string{}
+		for _, c := range r.CardChoices {
+			choices = append(choices, map[string]string{"answer": c.Answer, "category": c.Category})
+		}
+		view["cardChoices"] = choices
+	}
 	if r.Phase == PhasePlay {
 		view["category"] = r.Current.Category
 		view["revealed"] = r.Revealed
@@ -982,4 +1019,23 @@ func sortedHintNumbers(values map[int]bool) []int {
 	}
 	sort.Ints(numbers)
 	return numbers
+}
+
+func (r *Room) ChooseCard(id string, index int) bool {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	if r.Phase != PhaseChooseCard || id != r.Mediator || index < 0 || index >= len(r.CardChoices) {
+		return false
+	}
+	r.Current = r.CardChoices[index]
+	r.CardChoices = nil
+	r.Phase = PhasePlay
+	r.LastEvent = r.Players[r.Turn].Name + " escolhe a primeira dica."
+	r.Revision++
+	return true
+}
+func (r *Room) GuessWasUsed(guess string) bool {
+	r.mu.RLock()
+	defer r.mu.RUnlock()
+	return r.Guesses[normalize(guess)]
 }

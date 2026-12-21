@@ -15,6 +15,7 @@ import (
 )
 
 type escalaTemplate struct {
+	OwnerID   string                `json:"ownerId,omitempty"`
 	ID        string                `json:"id"`
 	Name      string                `json:"name"`
 	Cards     []escaladu.Footballer `json:"cards"`
@@ -95,6 +96,21 @@ func handleEscalaTemplates(w http.ResponseWriter, req *http.Request) {
 		return
 	}
 	if req.Method == "GET" {
+		account := currentEscalaAccount(req)
+		if id := req.URL.Query().Get("id"); id != "" {
+			for _, t := range rows {
+				if t.ID == id {
+					if account == nil || t.OwnerID == "" || t.OwnerID != account.ID {
+						http.Error(w, "Somente o criador pode editar este catálogo", 403)
+						return
+					}
+					json.NewEncoder(w).Encode(t)
+					return
+				}
+			}
+			http.NotFound(w, req)
+			return
+		}
 		q := strings.ToLower(strings.TrimSpace(req.URL.Query().Get("q")))
 		list := []map[string]any{}
 		for i := len(rows) - 1; i >= 0; i-- {
@@ -109,17 +125,22 @@ func handleEscalaTemplates(w http.ResponseWriter, req *http.Request) {
 				}
 				previews = append(previews, c)
 			}
-			list = append(list, map[string]any{"id": t.ID, "name": t.Name, "count": len(t.Cards), "maxPlayers": min(30, len(t.Cards)/7), "previews": previews})
+			list = append(list, map[string]any{"id": t.ID, "name": t.Name, "count": len(t.Cards), "maxPlayers": min(30, len(t.Cards)/7), "previews": previews, "canEdit": account != nil && t.OwnerID != "" && t.OwnerID == account.ID})
 		}
 		json.NewEncoder(w).Encode(list)
 		return
 	}
-	if req.Method != "POST" {
+	if req.Method != "POST" && req.Method != "PUT" {
 		w.WriteHeader(405)
 		return
 	}
 	if !upgrader.CheckOrigin(req) {
 		http.Error(w, "Origem inválida", 403)
+		return
+	}
+	account := currentEscalaAccount(req)
+	if account == nil {
+		http.Error(w, "Entre em sua conta para criar ou editar catálogos", 401)
 		return
 	}
 	var draft escalaTemplate
@@ -133,8 +154,28 @@ func handleEscalaTemplates(w http.ResponseWriter, req *http.Request) {
 		http.Error(w, "Use um nome de 2–60 caracteres e 14–300 cartas", 400)
 		return
 	}
-	draft.ID = uuid.NewString()
-	draft.CreatedAt = time.Now()
+	updateIndex := -1
+	if req.Method == "PUT" {
+		for i, t := range rows {
+			if t.ID == draft.ID {
+				updateIndex = i
+				if t.OwnerID == "" || t.OwnerID != account.ID {
+					http.Error(w, "Somente o criador pode editar este catálogo", 403)
+					return
+				}
+				draft.CreatedAt = t.CreatedAt
+				break
+			}
+		}
+		if updateIndex < 0 {
+			http.NotFound(w, req)
+			return
+		}
+	} else {
+		draft.ID = uuid.NewString()
+		draft.CreatedAt = time.Now()
+	}
+	draft.OwnerID = account.ID
 	positions := map[string][]string{"GOL": {"GOL"}, "DEF": {"DEF"}, "MC": {"MC"}, "ATA": {"ATA"}, "DEF/MC": {"DEF", "MC"}, "MC/ATA": {"MC", "ATA"}}
 	for i := range draft.Cards {
 		c := &draft.Cards[i]
@@ -171,7 +212,11 @@ func handleEscalaTemplates(w http.ResponseWriter, req *http.Request) {
 		http.Error(w, "Inclua posições suficientes para dois times: 2 goleiros, 2 defensores, 2 meias e 4 atacantes (híbridos podem preencher vagas compatíveis)", 400)
 		return
 	}
-	rows = append(rows, draft)
+	if updateIndex >= 0 {
+		rows[updateIndex] = draft
+	} else {
+		rows = append(rows, draft)
+	}
 	if err = writeTemplates(rows); err != nil {
 		http.Error(w, "Não foi possível salvar o catálogo em disco", 500)
 		return

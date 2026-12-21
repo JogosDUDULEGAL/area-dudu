@@ -48,7 +48,7 @@ func (r *Room) PenaltyChoice(id, fixtureID, penaltyID string, corner int) bool {
 		if p.Choices[0] >= 0 && p.Choices[1] >= 0 {
 			p.Resolved = true
 			p.Goal = p.Choices[0] != p.Choices[1]
-			p.RevealUntil = time.Now().Add(2 * time.Second)
+			p.RevealUntil = time.Now().Add(2500 * time.Millisecond)
 		}
 		r.touch()
 		return true

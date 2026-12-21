@@ -1,242 +1,1774 @@
 [
   {
-    "categoria": "Pessoa", "resposta": "Ada Lovelace", "respostas_alternativas": ["Augusta Ada King", "Condessa de Lovelace"],
-    "dicas": ["1. Nasci no século XIX.", "2. Fui filha de um poeta famoso.", "3. Minha mãe incentivou meus estudos de matemática.", "4. Recebi educação particular em ciências.", "5. Tive três filhos.", "6. Nasci em Londres.", "7. Colaborei com um inventor britânico.", "8. Estudei uma máquina que nunca foi concluída em minha época.", "9. AVANCE 2 CASAS", "10. Traduzi um artigo do italiano para o inglês.", "11. Acrescentei notas muito maiores que o texto original.", "12. Imaginei que máquinas poderiam trabalhar com símbolos além de números.", "13. Descrevi um método envolvendo números de Bernoulli.", "14. Trabalhei conceitualmente com a Máquina Analítica.", "15. Charles Babbage foi meu colaborador.", "16. Um importante prêmio de computação leva meu nome.", "17. Uma linguagem de programação foi batizada em minha homenagem.", "18. Sou associada ao início da história da computação.", "19. Meu trabalho continha o que é considerado um algoritmo para uma máquina.", "20. Sou frequentemente chamada de primeira programadora da história."]
+    "categoria": "Pessoa",
+    "resposta": "Ada Lovelace",
+    "respostas_alternativas": [
+      "Augusta Ada King",
+      "Condessa de Lovelace"
+    ],
+    "dicas": [
+      "1. Nasci no século XIX.",
+      "2. Fui filha de um poeta famoso.",
+      "3. Minha mãe incentivou meus estudos de matemática.",
+      "4. Recebi educação particular em ciências.",
+      "5. Tive três filhos.",
+      "6. Nasci em Londres.",
+      "7. Colaborei com um inventor britânico.",
+      "8. Estudei uma máquina que nunca foi concluída em minha época.",
+      "9. AVANCE 2 CASAS",
+      "10. Traduzi um artigo do italiano para o inglês.",
+      "11. Acrescentei notas muito maiores que o texto original.",
+      "12. Imaginei que máquinas poderiam trabalhar com símbolos além de números.",
+      "13. Descrevi um método envolvendo números de Bernoulli.",
+      "14. Trabalhei conceitualmente com a Máquina Analítica.",
+      "15. Charles Babbage foi meu colaborador.",
+      "16. Um importante prêmio de computação leva meu nome.",
+      "17. Uma linguagem de programação foi batizada em minha homenagem.",
+      "18. Sou associada ao início da história da computação.",
+      "19. Meu trabalho continha o que é considerado um algoritmo para uma máquina.",
+      "20. Sou frequentemente chamada de primeira programadora da história."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Steve Jobs", "respostas_alternativas": ["Steven Paul Jobs"],
-    "dicas": ["1. Nasci na década de 1950.", "2. Fui adotado ainda bebê.", "3. Passei a juventude na Califórnia.", "4. Abandonei a faculdade antes de me formar.", "5. Tive interesse por caligrafia.", "6. Fiz uma viagem à Índia quando jovem.", "7. Trabalhei na Atari.", "8. Fundei uma empresa em uma garagem.", "9. PERCA A VEZ", "10. Fui afastado da empresa que ajudei a criar.", "11. Comprei uma divisão de computação gráfica que se tornou um grande estúdio.", "12. Fundei a NeXT.", "13. Retornei à minha primeira empresa na década de 1990.", "14. Ajudei a popularizar computadores pessoais com interface gráfica.", "15. Participei do lançamento do Macintosh.", "16. Estive ligado ao estúdio Pixar.", "17. Apresentei produtos usando jeans e blusa preta.", "18. Apresentei o iPod.", "19. Liderei a apresentação do primeiro iPhone.", "20. Fui um dos fundadores da Apple."]
+    "categoria": "Pessoa",
+    "resposta": "Steve Jobs",
+    "respostas_alternativas": [
+      "Steven Paul Jobs"
+    ],
+    "dicas": [
+      "1. Nasci na década de 1950.",
+      "2. Fui adotado ainda bebê.",
+      "3. Passei a juventude na Califórnia.",
+      "4. Abandonei a faculdade antes de me formar.",
+      "5. Tive interesse por caligrafia.",
+      "6. Fiz uma viagem à Índia quando jovem.",
+      "7. Trabalhei na Atari.",
+      "8. Fundei uma empresa em uma garagem.",
+      "9. PERCA A VEZ",
+      "10. Fui afastado da empresa que ajudei a criar.",
+      "11. Comprei uma divisão de computação gráfica que se tornou um grande estúdio.",
+      "12. Fundei a NeXT.",
+      "13. Retornei à minha primeira empresa na década de 1990.",
+      "14. Ajudei a popularizar computadores pessoais com interface gráfica.",
+      "15. Participei do lançamento do Macintosh.",
+      "16. Estive ligado ao estúdio Pixar.",
+      "17. Apresentei produtos usando jeans e blusa preta.",
+      "18. Apresentei o iPod.",
+      "19. Liderei a apresentação do primeiro iPhone.",
+      "20. Fui um dos fundadores da Apple."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Taylor Swift", "respostas_alternativas": ["Taylor Alison Swift"],
-    "dicas": ["1. Nasci na década de 1980.", "2. Cresci no estado norte-americano da Pensilvânia.", "3. Mudei-me jovem para a região de Nashville.", "4. Comecei minha carreira ligada à música country.", "5. Escrevo grande parte do meu repertório.", "6. Um número de dois algarismos é considerado especial por mim.", "7. Atuei no filme Cats.", "8. Lancei um álbum chamado Fearless.", "9. AVANCE 2 CASAS", "10. Minha turnê de estádios foi transformada em filme.", "11. Lancei os álbuns Folklore e Evermore no mesmo ano.", "12. A cor vermelha dá nome a um dos meus discos.", "13. Gravei novamente parte dos meus primeiros álbuns.", "14. Minhas regravações trazem a expressão Taylor's Version.", "15. Lancei músicas como Love Story e Blank Space.", "16. Meus fãs são conhecidos como Swifties.", "17. O álbum 1989 marcou uma fase pop.", "18. A The Eras Tour percorreu diferentes fases da minha carreira.", "19. Sou uma cantora e compositora norte-americana.", "20. Meu primeiro nome é Taylor e meu sobrenome também significa veloz em inglês."]
+    "categoria": "Pessoa",
+    "resposta": "Taylor Swift",
+    "respostas_alternativas": [
+      "Taylor Alison Swift"
+    ],
+    "dicas": [
+      "1. Nasci na década de 1980.",
+      "2. Cresci no estado norte-americano da Pensilvânia.",
+      "3. Mudei-me jovem para a região de Nashville.",
+      "4. Comecei minha carreira ligada à música country.",
+      "5. Escrevo grande parte do meu repertório.",
+      "6. Um número de dois algarismos é considerado especial por mim.",
+      "7. Atuei no filme Cats.",
+      "8. Lancei um álbum chamado Fearless.",
+      "9. AVANCE 2 CASAS",
+      "10. Minha turnê de estádios foi transformada em filme.",
+      "11. Lancei os álbuns Folklore e Evermore no mesmo ano.",
+      "12. A cor vermelha dá nome a um dos meus discos.",
+      "13. Gravei novamente parte dos meus primeiros álbuns.",
+      "14. Minhas regravações trazem a expressão Taylor's Version.",
+      "15. Lancei músicas como Love Story e Blank Space.",
+      "16. Meus fãs são conhecidos como Swifties.",
+      "17. O álbum 1989 marcou uma fase pop.",
+      "18. A The Eras Tour percorreu diferentes fases da minha carreira.",
+      "19. Sou uma cantora e compositora norte-americana.",
+      "20. Minha turnê de estádios homenageia diferentes fases da minha carreira."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Usain Bolt", "respostas_alternativas": ["Usain St. Leo Bolt", "Lightning Bolt"],
-    "dicas": ["1. Nasci na década de 1980.", "2. Cresci em uma pequena cidade caribenha.", "3. Pratiquei críquete na infância.", "4. Tenho mais de 1,90 metro de altura.", "5. Meu país usa as cores verde, amarelo e preto.", "6. Conquistei títulos ainda na categoria juvenil.", "7. Fiquei conhecido por uma pose que imita um raio.", "8. Minha carreira foi marcada por provas muito rápidas.", "9. PERCA A VEZ", "10. Ganhei medalhas em três edições dos Jogos Olímpicos.", "11. Competia também em revezamentos.", "12. Conquistei ouros olímpicos nos 100 e 200 metros.", "13. Estabeleci recordes mundiais em Berlim.", "14. Completei os 100 metros em 9,58 segundos.", "15. Completei os 200 metros em 19,19 segundos.", "16. Sou jamaicano.", "17. Meu sobrenome significa relâmpago em inglês.", "18. Fui chamado de homem mais rápido do mundo.", "19. Sou um velocista do atletismo.", "20. Minha pose de comemoração aponta os dois braços para o céu."]
+    "categoria": "Pessoa",
+    "resposta": "Usain Bolt",
+    "respostas_alternativas": [
+      "Usain St. Leo Bolt",
+      "Lightning Bolt"
+    ],
+    "dicas": [
+      "1. Nasci na década de 1980.",
+      "2. Cresci em uma pequena cidade caribenha.",
+      "3. Pratiquei críquete na infância.",
+      "4. Tenho mais de 1,90 metro de altura.",
+      "5. Meu país usa as cores verde, amarelo e preto.",
+      "6. Conquistei títulos ainda na categoria juvenil.",
+      "7. Fiquei conhecido por uma pose que imita um raio.",
+      "8. Minha carreira foi marcada por provas muito rápidas.",
+      "9. PERCA A VEZ",
+      "10. Ganhei medalhas em três edições dos Jogos Olímpicos.",
+      "11. Competia também em revezamentos.",
+      "12. Conquistei ouros olímpicos nos 100 e 200 metros.",
+      "13. Estabeleci recordes mundiais em Berlim.",
+      "14. Completei os 100 metros em 9,58 segundos.",
+      "15. Completei os 200 metros em 19,19 segundos.",
+      "16. Sou jamaicano.",
+      "17. Meu sobrenome significa relâmpago em inglês.",
+      "18. Fui chamado de homem mais rápido do mundo.",
+      "19. Sou um velocista do atletismo.",
+      "20. Minha pose de comemoração aponta os dois braços para o céu."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Malala Yousafzai", "respostas_alternativas": ["Malala"],
-    "dicas": ["1. Nasci na década de 1990.", "2. Cresci em uma região montanhosa do sul da Ásia.", "3. Meu pai era educador.", "4. Comecei a defender publicamente a educação ainda criança.", "5. Escrevi anonimamente para a BBC.", "6. Minha região natal é o vale do Swat.", "7. Sobrevivi a um atentado em 2012.", "8. Fui tratada no Reino Unido.", "9. AVANCE 2 CASAS", "10. Falei na sede das Nações Unidas.", "11. Criei um fundo dedicado à educação de meninas.", "12. Estudei na Universidade de Oxford.", "13. Publiquei o livro Eu Sou Malala.", "14. Sou paquistanesa.", "15. Recebi um importante prêmio internacional aos 17 anos.", "16. Dividi esse prêmio com Kailash Satyarthi.", "17. Tornei-me a pessoa mais jovem a receber esse reconhecimento.", "18. Defendo o direito de meninas frequentarem a escola.", "19. Recebi o Prêmio Nobel da Paz.", "20. Meu primeiro nome é Malala."]
+    "categoria": "Pessoa",
+    "resposta": "Malala Yousafzai",
+    "respostas_alternativas": [
+      "Malala"
+    ],
+    "dicas": [
+      "1. Nasci na década de 1990.",
+      "2. Cresci em uma região montanhosa do sul da Ásia.",
+      "3. Meu pai era educador.",
+      "4. Comecei a defender publicamente a educação ainda criança.",
+      "5. Escrevi anonimamente para a BBC.",
+      "6. Minha região natal é o vale do Swat.",
+      "7. Sobrevivi a um atentado em 2012.",
+      "8. Fui tratada no Reino Unido.",
+      "9. AVANCE 2 CASAS",
+      "10. Falei na sede das Nações Unidas.",
+      "11. Criei um fundo dedicado à educação de meninas.",
+      "12. Estudei na Universidade de Oxford.",
+      "13. Publiquei um livro autobiográfico sobre minha luta pelo direito à educação.",
+      "14. Sou paquistanesa.",
+      "15. Recebi um importante prêmio internacional aos 17 anos.",
+      "16. Dividi o Nobel da Paz com Kailash Satyarthi.",
+      "17. Fui a pessoa mais jovem a receber um Prêmio Nobel.",
+      "18. Defendo o direito de meninas frequentarem a escola.",
+      "19. Recebi o Prêmio Nobel da Paz.",
+      "20. Defendo o acesso de meninas à educação e sobrevivi a um atentado no Paquistão."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Nikola Tesla", "respostas_alternativas": ["Tesla"],
-    "dicas": ["1. Nasci no século XIX.", "2. Nasci durante uma tempestade com relâmpagos, segundo relatos familiares.", "3. Minha origem está ligada à região dos Bálcãs.", "4. Estudei engenharia sem concluir o curso.", "5. Trabalhei em diferentes cidades europeias.", "6. Emigrei para os Estados Unidos.", "7. Trabalhei por pouco tempo com Thomas Edison.", "8. Tive uma disputa histórica sobre sistemas elétricos.", "9. PERCA A VEZ", "10. Realizei experiências em Colorado Springs.", "11. Sonhei transmitir energia sem fios.", "12. Construí uma torre experimental em Long Island.", "13. Meu nome batiza uma unidade do Sistema Internacional.", "14. Essa unidade mede densidade de fluxo magnético.", "15. Desenvolvi motores de indução.", "16. Minhas invenções ajudaram a difundir sistemas polifásicos.", "17. Fiquei associado à corrente alternada.", "18. Uma empresa de carros elétricos usa meu sobrenome.", "19. Sou lembrado como inventor e engenheiro eletricista.", "20. Bobinas capazes de produzir altas tensões levam meu nome."]
+    "categoria": "Pessoa",
+    "resposta": "Nikola Tesla",
+    "respostas_alternativas": [
+      "Tesla"
+    ],
+    "dicas": [
+      "1. Nasci no século XIX.",
+      "2. Nasci durante uma tempestade com relâmpagos, segundo relatos familiares.",
+      "3. Minha origem está ligada à região dos Bálcãs.",
+      "4. Estudei engenharia sem concluir o curso.",
+      "5. Trabalhei em diferentes cidades europeias.",
+      "6. Emigrei para os Estados Unidos.",
+      "7. Trabalhei por pouco tempo com Thomas Edison.",
+      "8. Tive uma disputa histórica sobre sistemas elétricos.",
+      "9. PERCA A VEZ",
+      "10. Realizei experiências em Colorado Springs.",
+      "11. Sonhei transmitir energia sem fios.",
+      "12. Construí uma torre experimental em Long Island.",
+      "13. Meu nome batiza uma unidade do Sistema Internacional.",
+      "14. A unidade física que homenageia meu trabalho mede densidade de fluxo magnético.",
+      "15. Desenvolvi motores de indução.",
+      "16. Minhas invenções ajudaram a difundir sistemas polifásicos.",
+      "17. Fiquei associado à corrente alternada.",
+      "18. Uma empresa de carros elétricos usa meu sobrenome.",
+      "19. Sou lembrado como inventor e engenheiro eletricista.",
+      "20. Bobinas capazes de produzir altas tensões levam meu nome."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Carmen Miranda", "respostas_alternativas": ["Maria do Carmo Miranda da Cunha", "Pequena Notável"],
-    "dicas": ["1. Nasci no início do século XX.", "2. Vim ao mundo em Portugal.", "3. Cresci no Rio de Janeiro.", "4. Trabalhei em uma loja de chapéus.", "5. Comecei a gravar no fim da década de 1920.", "6. Fiquei conhecida por minha energia no palco.", "7. Cantei marchinhas e sambas.", "8. Minha carreira chegou aos Estados Unidos.", "9. AVANCE 2 CASAS", "10. Atuei em produções da Broadway.", "11. Participei de filmes produzidos em Hollywood.", "12. Fui chamada de Pequena Notável.", "13. Usei figurinos inspirados nas baianas.", "14. Plataformas altas faziam parte do meu visual.", "15. Gravei O Que É que a Baiana Tem?.", "16. Minha imagem se tornou símbolo da política da boa vizinhança.", "17. Frutas tropicais apareciam em meus adereços de cabeça.", "18. Fui cantora, atriz e dançarina luso-brasileira.", "19. Um museu no Rio de Janeiro guarda parte do meu acervo.", "20. Meu nome artístico é Carmen Miranda."]
+    "categoria": "Pessoa",
+    "resposta": "Carmen Miranda",
+    "respostas_alternativas": [
+      "Maria do Carmo Miranda da Cunha",
+      "Pequena Notável"
+    ],
+    "dicas": [
+      "1. Nasci no início do século XX.",
+      "2. Vim ao mundo em Portugal.",
+      "3. Cresci no Rio de Janeiro.",
+      "4. Trabalhei em uma loja de chapéus.",
+      "5. Comecei a gravar no fim da década de 1920.",
+      "6. Fiquei conhecida por minha energia no palco.",
+      "7. Cantei marchinhas e sambas.",
+      "8. Minha carreira chegou aos Estados Unidos.",
+      "9. AVANCE 2 CASAS",
+      "10. Atuei em produções da Broadway.",
+      "11. Participei de filmes produzidos em Hollywood.",
+      "12. Meus figurinos coloridos incluíam turbantes com frutas.",
+      "13. Usei figurinos inspirados nas baianas.",
+      "14. Plataformas altas faziam parte do meu visual.",
+      "15. Gravei O Que É que a Baiana Tem?.",
+      "16. Minha imagem se tornou símbolo da política da boa vizinhança.",
+      "17. Frutas tropicais apareciam em meus adereços de cabeça.",
+      "18. Fui cantora, atriz e dançarina luso-brasileira.",
+      "19. Um museu no Rio de Janeiro guarda parte do meu acervo.",
+      "20. Meus figurinos coloridos incluíam turbantes com frutas."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Oscar Niemeyer", "respostas_alternativas": ["Oscar Ribeiro de Almeida Niemeyer Soares Filho", "Niemeyer"],
-    "dicas": ["1. Nasci no início do século XX.", "2. Vivi mais de cem anos.", "3. Nasci no Rio de Janeiro.", "4. Formei-me em arquitetura.", "5. Trabalhei com Lúcio Costa.", "6. Participei de um projeto orientado por Le Corbusier.", "7. Passei parte da vida exilado na Europa.", "8. Preferia curvas às linhas retas.", "9. PERCA A VEZ", "10. Projetei um museu em forma de disco em Niterói.", "11. Fiz projetos para a Pampulha.", "12. Desenhei a sede do Partido Comunista Francês.", "13. Participei do projeto da sede das Nações Unidas.", "14. Recebi o Prêmio Pritzker.", "15. Projetei o Congresso Nacional brasileiro.", "16. A Catedral de Brasília é uma de minhas obras.", "17. Colaborei intensamente na construção da nova capital federal.", "18. O concreto armado marcou muitas de minhas criações.", "19. Sou um dos arquitetos brasileiros mais conhecidos do mundo.", "20. Meu sobrenome é Niemeyer."]
+    "categoria": "Pessoa",
+    "resposta": "Oscar Niemeyer",
+    "respostas_alternativas": [
+      "Oscar Ribeiro de Almeida Niemeyer Soares Filho",
+      "Niemeyer"
+    ],
+    "dicas": [
+      "1. Nasci no início do século XX.",
+      "2. Vivi mais de cem anos.",
+      "3. Nasci no Rio de Janeiro.",
+      "4. Formei-me em arquitetura.",
+      "5. Trabalhei com Lúcio Costa.",
+      "6. Participei de um projeto orientado por Le Corbusier.",
+      "7. Passei parte da vida exilado na Europa.",
+      "8. Preferia curvas às linhas retas.",
+      "9. PERCA A VEZ",
+      "10. Projetei um museu em forma de disco em Niterói.",
+      "11. Fiz projetos para a Pampulha.",
+      "12. Desenhei a sede do Partido Comunista Francês.",
+      "13. Participei do projeto da sede das Nações Unidas.",
+      "14. Recebi o Prêmio Pritzker.",
+      "15. Projetei o Congresso Nacional brasileiro.",
+      "16. A Catedral de Brasília é uma de minhas obras.",
+      "17. Colaborei intensamente na construção da nova capital federal.",
+      "18. O concreto armado marcou muitas de minhas criações.",
+      "19. Sou um dos arquitetos brasileiros mais conhecidos do mundo.",
+      "20. Preferia curvas às linhas retas em muitos de meus projetos."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Tarsila do Amaral", "respostas_alternativas": ["Tarsila", "Tarsila de Aguiar do Amaral"],
-    "dicas": ["1. Nasci no século XIX.", "2. Cresci em fazendas do interior paulista.", "3. Estudei arte em São Paulo e na Europa.", "4. Passei temporadas em Paris.", "5. Fui casada com Oswald de Andrade.", "6. Fiz parte do chamado Grupo dos Cinco.", "7. Não participei presencialmente da Semana de Arte Moderna de 1922.", "8. Minhas cores foram influenciadas por paisagens brasileiras.", "9. AVANCE 2 CASAS", "10. Pintei Operários.", "11. Pintei A Negra.", "12. Minha fase Pau-Brasil valorizou temas nacionais.", "13. Uma de minhas obras inspirou um manifesto cultural.", "14. Esse manifesto foi escrito por Oswald de Andrade.", "15. O movimento antropofágico está ligado à minha produção.", "16. Uma figura de pés enormes aparece em meu quadro mais famoso.", "17. Presenteei Oswald com essa pintura em seu aniversário.", "18. Sou uma pintora central do modernismo brasileiro.", "19. Pintei o Abaporu.", "20. Meu primeiro nome é Tarsila."]
+    "categoria": "Pessoa",
+    "resposta": "Tarsila do Amaral",
+    "respostas_alternativas": [
+      "Tarsila",
+      "Tarsila de Aguiar do Amaral"
+    ],
+    "dicas": [
+      "1. Nasci no século XIX.",
+      "2. Cresci em fazendas do interior paulista.",
+      "3. Estudei arte em São Paulo e na Europa.",
+      "4. Passei temporadas em Paris.",
+      "5. Fui casada com Oswald de Andrade.",
+      "6. Fiz parte do chamado Grupo dos Cinco.",
+      "7. Não participei presencialmente da Semana de Arte Moderna de 1922.",
+      "8. Minhas cores foram influenciadas por paisagens brasileiras.",
+      "9. AVANCE 2 CASAS",
+      "10. Pintei Operários.",
+      "11. Pintei A Negra.",
+      "12. Minha fase Pau-Brasil valorizou temas nacionais.",
+      "13. Uma de minhas obras inspirou um manifesto cultural.",
+      "14. O Manifesto Antropófago foi escrito por meu então marido, Oswald de Andrade.",
+      "15. O movimento antropofágico está ligado à minha produção.",
+      "16. Uma figura de pés enormes aparece em meu quadro mais famoso.",
+      "17. Presenteei Oswald de Andrade com a pintura Abaporu em seu aniversário.",
+      "18. Sou uma pintora central do modernismo brasileiro.",
+      "19. Pintei o Abaporu.",
+      "20. Minha pintura Abaporu é um marco do modernismo brasileiro."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Stephen Hawking", "respostas_alternativas": ["Stephen William Hawking", "Hawking"],
-    "dicas": ["1. Nasci durante a Segunda Guerra Mundial.", "2. Nasci exatamente 300 anos depois da morte de Galileu, segundo o calendário.", "3. Estudei em Oxford.", "4. Fiz doutorado em Cambridge.", "5. Recebi um diagnóstico grave ainda jovem.", "6. Passei a usar cadeira de rodas.", "7. Comunicava-me por meio de um sintetizador de voz.", "8. O universo foi o centro de meus estudos.", "9. PERCA A VEZ", "10. O tempo aparece no título de meu livro mais popular.", "11. O livro tornou conceitos de cosmologia acessíveis ao grande público.", "12. Trabalhei com Roger Penrose.", "13. Estudei singularidades do espaço-tempo.", "14. Uma forma de radiação leva meu nome.", "15. Essa radiação está ligada a buracos negros.", "16. O filme A Teoria de Tudo retratou parte da minha vida.", "17. Eddie Redmayne me interpretou no cinema.", "18. Fui físico teórico e cosmólogo britânico.", "19. Escrevi Uma Breve História do Tempo.", "20. Meu sobrenome é Hawking."]
+    "categoria": "Pessoa",
+    "resposta": "Stephen Hawking",
+    "respostas_alternativas": [
+      "Stephen William Hawking",
+      "Hawking"
+    ],
+    "dicas": [
+      "1. Nasci durante a Segunda Guerra Mundial.",
+      "2. Nasci exatamente 300 anos depois da morte de Galileu, segundo o calendário.",
+      "3. Estudei em Oxford.",
+      "4. Fiz doutorado em Cambridge.",
+      "5. Recebi um diagnóstico grave ainda jovem.",
+      "6. Passei a usar cadeira de rodas.",
+      "7. Comunicava-me por meio de um sintetizador de voz.",
+      "8. O universo foi o centro de meus estudos.",
+      "9. PERCA A VEZ",
+      "10. O tempo aparece no título de meu livro mais popular.",
+      "11. O livro tornou conceitos de cosmologia acessíveis ao grande público.",
+      "12. Trabalhei com Roger Penrose.",
+      "13. Estudei singularidades do espaço-tempo.",
+      "14. Uma forma de radiação leva meu nome.",
+      "15. Estudei a emissão de radiação associada a buracos negros.",
+      "16. O filme A Teoria de Tudo retratou parte da minha vida.",
+      "17. Eddie Redmayne me interpretou no cinema.",
+      "18. Fui físico teórico e cosmólogo britânico.",
+      "19. Escrevi Uma Breve História do Tempo.",
+      "20. Uma doença motora reduziu meus movimentos sem interromper meu trabalho científico."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Serena Williams", "respostas_alternativas": ["Serena Jameka Williams"],
-    "dicas": ["1. Nasci na década de 1980.", "2. Cresci em uma família numerosa.", "3. Fui treinada desde criança por meu pai.", "4. Passei parte da infância em Compton.", "5. Minha irmã também se tornou uma grande atleta.", "6. Estreei profissionalmente ainda adolescente.", "7. Conquistei títulos em simples e duplas.", "8. Ganhei quatro medalhas de ouro olímpicas.", "9. AVANCE 2 CASAS", "10. Minha principal modalidade usa raquete.", "11. Venci torneios em quadras de grama, saibro e piso duro.", "12. Conquistei o chamado Serena Slam.", "13. Venci o Australian Open durante uma gravidez.", "14. Minha irmã Venus foi minha parceira e adversária.", "15. Somo 23 títulos de Grand Slam em simples na Era Aberta.", "16. Usei roupas marcantes nas quadras.", "17. Sou empresária e investidora além de atleta.", "18. Sou uma tenista norte-americana.", "19. Fui número 1 do ranking mundial.", "20. Meu primeiro nome é Serena."]
+    "categoria": "Pessoa",
+    "resposta": "Serena Williams",
+    "respostas_alternativas": [
+      "Serena Jameka Williams"
+    ],
+    "dicas": [
+      "1. Nasci na década de 1980.",
+      "2. Cresci em uma família numerosa.",
+      "3. Fui treinada desde criança por meu pai.",
+      "4. Passei parte da infância em Compton.",
+      "5. Minha irmã também se tornou uma grande atleta.",
+      "6. Estreei profissionalmente ainda adolescente.",
+      "7. Conquistei títulos em simples e duplas.",
+      "8. Ganhei quatro medalhas de ouro olímpicas.",
+      "9. AVANCE 2 CASAS",
+      "10. Minha principal modalidade usa raquete.",
+      "11. Venci torneios em quadras de grama, saibro e piso duro.",
+      "12. Conquistei o chamado Serena Slam.",
+      "13. Venci o Australian Open durante uma gravidez.",
+      "14. Minha irmã Venus foi minha parceira e adversária.",
+      "15. Somo 23 títulos de Grand Slam em simples na Era Aberta.",
+      "16. Usei roupas marcantes nas quadras.",
+      "17. Sou empresária e investidora além de atleta.",
+      "18. Sou uma tenista norte-americana.",
+      "19. Fui número 1 do ranking mundial.",
+      "20. Meu primeiro nome é Serena."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Dom Pedro II", "respostas_alternativas": ["Pedro II do Brasil", "Pedro de Alcântara"],
-    "dicas": ["1. Nasci no século XIX.", "2. Perdi minha mãe ainda bebê.", "3. Meu pai deixou o país quando eu era criança.", "4. Fui preparado desde cedo para governar.", "5. Tive grande interesse por ciências e fotografia.", "6. Falava diversos idiomas.", "7. Casei-me com Teresa Cristina.", "8. Minhas filhas incluíam Isabel e Leopoldina.", "9. PERCA A VEZ", "10. Viajei pelos Estados Unidos, Europa e Oriente Médio.", "11. Conheci inventores e cientistas de minha época.", "12. Meu reinado atravessou a Guerra do Paraguai.", "13. A maioridade foi antecipada para que eu assumisse o poder.", "14. Governei por quase meio século.", "15. Fui deposto por um movimento militar em 1889.", "16. Morri no exílio em Paris.", "17. Fui o segundo e último imperador do Brasil.", "18. Meu pai foi Dom Pedro I.", "19. Minha barba branca é uma marca de meus retratos.", "20. Meu nome de reinado foi Dom Pedro II."]
+    "categoria": "Pessoa",
+    "resposta": "Dom Pedro II",
+    "respostas_alternativas": [
+      "Pedro II do Brasil",
+      "Pedro de Alcântara"
+    ],
+    "dicas": [
+      "1. Nasci no século XIX.",
+      "2. Perdi minha mãe ainda bebê.",
+      "3. Meu pai deixou o país quando eu era criança.",
+      "4. Fui preparado desde cedo para governar.",
+      "5. Tive grande interesse por ciências e fotografia.",
+      "6. Falava diversos idiomas.",
+      "7. Casei-me com Teresa Cristina.",
+      "8. Minhas filhas incluíam Isabel e Leopoldina.",
+      "9. PERCA A VEZ",
+      "10. Viajei pelos Estados Unidos, Europa e Oriente Médio.",
+      "11. Conheci inventores e cientistas de minha época.",
+      "12. Meu reinado atravessou a Guerra do Paraguai.",
+      "13. A maioridade foi antecipada para que eu assumisse o poder.",
+      "14. Governei por quase meio século.",
+      "15. Fui deposto por um movimento militar em 1889.",
+      "16. Morri no exílio em Paris.",
+      "17. Fui o segundo e último imperador do Brasil.",
+      "18. Meu pai foi Dom Pedro I.",
+      "19. Minha barba branca é uma marca de meus retratos.",
+      "20. Fui deposto no movimento que encerrou a monarquia no Brasil."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Beyoncé", "respostas_alternativas": ["Beyoncé Knowles", "Beyoncé Giselle Knowles-Carter", "Queen B"],
-    "dicas": ["1. Nasci na década de 1980.", "2. Sou natural do Texas.", "3. Participei de concursos de talentos na infância.", "4. Minha irmã também é cantora.", "5. Meu pai administrou o grupo que lançou minha carreira.", "6. Comecei a fama em um grupo feminino.", "7. Kelly Rowland foi uma de minhas companheiras de grupo.", "8. Atuei no filme Dreamgirls.", "9. AVANCE 2 CASAS", "10. Lancei meu primeiro álbum solo em 2003.", "11. Gravei Crazy in Love.", "12. Sou casada com Jay-Z.", "13. Lancei um álbum visual chamado Lemonade.", "14. Minha apresentação no festival Coachella ganhou um apelido próprio.", "15. Fui integrante do Destiny's Child.", "16. Single Ladies é um de meus grandes sucessos.", "17. Meus fãs se chamam BeyHive.", "18. Sou cantora, compositora e performer norte-americana.", "19. Sou frequentemente chamada de Queen B.", "20. Meu nome artístico tem apenas meu primeiro nome: Beyoncé."]
+    "categoria": "Pessoa",
+    "resposta": "Beyoncé",
+    "respostas_alternativas": [
+      "Beyoncé Knowles",
+      "Beyoncé Giselle Knowles-Carter",
+      "Queen B"
+    ],
+    "dicas": [
+      "1. Nasci na década de 1980.",
+      "2. Sou natural do Texas.",
+      "3. Participei de concursos de talentos na infância.",
+      "4. Minha irmã também é cantora.",
+      "5. Meu pai administrou o grupo que lançou minha carreira.",
+      "6. Comecei a fama em um grupo feminino.",
+      "7. Kelly Rowland foi uma de minhas companheiras de grupo.",
+      "8. Atuei no filme Dreamgirls.",
+      "9. AVANCE 2 CASAS",
+      "10. Lancei meu primeiro álbum solo em 2003.",
+      "11. Gravei Crazy in Love.",
+      "12. Sou casada com Jay-Z.",
+      "13. Lancei um álbum visual chamado Lemonade.",
+      "14. Minha apresentação no festival Coachella ganhou um apelido próprio.",
+      "15. Fui integrante do Destiny's Child.",
+      "16. Single Ladies é um de meus grandes sucessos.",
+      "17. Meus fãs se chamam BeyHive.",
+      "18. Sou cantora, compositora e performer norte-americana.",
+      "19. Minha carreira solo começou depois de integrar um grupo feminino.",
+      "20. Minha carreira solo começou depois de integrar um grupo feminino."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Lionel Messi", "respostas_alternativas": ["Lionel Andrés Messi", "Messi", "La Pulga"],
-    "dicas": ["1. Nasci na década de 1980.", "2. Cresci em Rosário.", "3. Comecei a jogar em um clube chamado Newell's Old Boys.", "4. Tive um problema de crescimento na infância.", "5. Mudei-me para a Europa ainda adolescente.", "6. Minha baixa estatura inspirou um apelido.", "7. Passei pela academia La Masia.", "8. Estreei profissionalmente antes dos 18 anos.", "9. PERCA A VEZ", "10. Usei por muitos anos uma camisa azul e grená.", "11. Formei um trio de ataque com Neymar e Luis Suárez.", "12. Também defendi o Paris Saint-Germain.", "13. Passei a jogar nos Estados Unidos.", "14. Ganhei múltiplas vezes a Bola de Ouro.", "15. Marquei mais de 90 gols em um único ano civil.", "16. Conquistei a Copa América em 2021.", "17. Fui campeão mundial em 2022.", "18. Sou argentino.", "19. Sou mundialmente associado à camisa número 10.", "20. Meu sobrenome é Messi."]
+    "categoria": "Pessoa",
+    "resposta": "Lionel Messi",
+    "respostas_alternativas": [
+      "Lionel Andrés Messi",
+      "Messi",
+      "La Pulga"
+    ],
+    "dicas": [
+      "1. Nasci na década de 1980.",
+      "2. Cresci em Rosário.",
+      "3. Comecei a jogar em um clube chamado Newell's Old Boys.",
+      "4. Tive um problema de crescimento na infância.",
+      "5. Mudei-me para a Europa ainda adolescente.",
+      "6. Minha baixa estatura inspirou um apelido.",
+      "7. Passei pela academia La Masia.",
+      "8. Estreei profissionalmente antes dos 18 anos.",
+      "9. PERCA A VEZ",
+      "10. Usei por muitos anos uma camisa azul e grená.",
+      "11. Formei um trio de ataque com Neymar e Luis Suárez.",
+      "12. Também defendi o Paris Saint-Germain.",
+      "13. Passei a jogar nos Estados Unidos.",
+      "14. Ganhei múltiplas vezes a Bola de Ouro.",
+      "15. Marquei mais de 90 gols em um único ano civil.",
+      "16. Conquistei a Copa América em 2021.",
+      "17. Fui campeão mundial em 2022.",
+      "18. Sou argentino.",
+      "19. Sou mundialmente associado à camisa número 10.",
+      "20. Fui capitão da seleção argentina na conquista mundial no Catar."
+    ]
   },
   {
-    "categoria": "Pessoa", "resposta": "Gisele Bündchen", "respostas_alternativas": ["Gisele Caroline Bündchen", "Gisele"],
-    "dicas": ["1. Nasci na década de 1980.", "2. Cresci no interior do Rio Grande do Sul.", "3. Tenho uma irmã gêmea.", "4. Minha família tem ascendência alemã.", "5. Fui descoberta ainda adolescente.", "6. Mudei-me jovem para São Paulo.", "7. Minha carreira me levou a Nova York.", "8. Fiquei conhecida por um modo marcante de caminhar.", "9. AVANCE 2 CASAS", "10. Desfilei para grandes grifes internacionais.", "11. Fui uma das chamadas Angels de uma marca de lingerie.", "12. Atuei no filme O Diabo Veste Prada.", "13. Também participei do filme Táxi.", "14. Trabalhei em campanhas ambientais.", "15. Fui casada com um famoso jogador de futebol americano.", "16. Tom Brady é meu ex-marido.", "17. Apareci em numerosas capas da revista Vogue.", "18. Sou uma modelo brasileira.", "19. Fui durante anos uma das modelos mais bem pagas do mundo.", "20. Meu primeiro nome é Gisele."]
+    "categoria": "Pessoa",
+    "resposta": "Gisele Bündchen",
+    "respostas_alternativas": [
+      "Gisele Caroline Bündchen",
+      "Gisele"
+    ],
+    "dicas": [
+      "1. Nasci na década de 1980.",
+      "2. Cresci no interior do Rio Grande do Sul.",
+      "3. Tenho uma irmã gêmea.",
+      "4. Minha família tem ascendência alemã.",
+      "5. Fui descoberta ainda adolescente.",
+      "6. Mudei-me jovem para São Paulo.",
+      "7. Minha carreira me levou a Nova York.",
+      "8. Fiquei conhecida por um modo marcante de caminhar.",
+      "9. AVANCE 2 CASAS",
+      "10. Desfilei para grandes grifes internacionais.",
+      "11. Fui uma das chamadas Angels de uma marca de lingerie.",
+      "12. Atuei no filme O Diabo Veste Prada.",
+      "13. Também participei do filme Táxi.",
+      "14. Trabalhei em campanhas ambientais.",
+      "15. Fui casada com um famoso jogador de futebol americano.",
+      "16. Tom Brady é meu ex-marido.",
+      "17. Apareci em numerosas capas da revista Vogue.",
+      "18. Sou uma modelo brasileira.",
+      "19. Fui durante anos uma das modelos mais bem pagas do mundo.",
+      "20. Fui um dos rostos mais conhecidos das passarelas internacionais."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Salvador", "respostas_alternativas": ["Salvador da Bahia", "São Salvador da Bahia de Todos os Santos"],
-    "dicas": ["1. Fui fundada no século XVI.", "2. Estou no litoral do Atlântico.", "3. Tenho uma cidade alta e uma cidade baixa.", "4. Já fui sede do governo colonial português na América.", "5. Minha culinária usa dendê com frequência.", "6. Tenho forte herança africana.", "7. Um elevador conecta duas partes de meu centro.", "8. Meu carnaval atrai multidões.", "9. AVANCE 2 CASAS", "10. O bairro do Rio Vermelho é conhecido por festas e gastronomia.", "11. A Igreja do Bonfim é um de meus símbolos.", "12. Fitinhas coloridas estão ligadas a uma tradição local.", "13. O Farol da Barra fica em meu território.", "14. O Mercado Modelo recebe muitos visitantes.", "15. Meu centro histórico é Patrimônio Mundial.", "16. O Pelourinho é uma de minhas áreas mais famosas.", "17. Sou capital de um estado do Nordeste brasileiro.", "18. Esse estado é a Bahia.", "19. Fui a primeira capital do Brasil.", "20. Meu nome é Salvador."]
+    "categoria": "Lugar",
+    "resposta": "Salvador",
+    "respostas_alternativas": [
+      "Salvador da Bahia",
+      "São Salvador da Bahia de Todos os Santos"
+    ],
+    "dicas": [
+      "1. Fui fundada no século XVI.",
+      "2. Estou no litoral do Atlântico.",
+      "3. Tenho uma cidade alta e uma cidade baixa.",
+      "4. Já fui sede do governo colonial português na América.",
+      "5. Minha culinária usa dendê com frequência.",
+      "6. Tenho forte herança africana.",
+      "7. Um elevador conecta duas partes de meu centro.",
+      "8. Meu carnaval atrai multidões.",
+      "9. AVANCE 2 CASAS",
+      "10. O bairro do Rio Vermelho é conhecido por festas e gastronomia.",
+      "11. A Igreja do Bonfim é um de meus símbolos.",
+      "12. Fitinhas coloridas estão ligadas a uma tradição local.",
+      "13. O Farol da Barra fica em meu território.",
+      "14. O Mercado Modelo recebe muitos visitantes.",
+      "15. Meu centro histórico é Patrimônio Mundial.",
+      "16. O Pelourinho é uma de minhas áreas mais famosas.",
+      "17. Sou capital de um estado do Nordeste brasileiro.",
+      "18. Sou uma capital estadual da Bahia.",
+      "19. Fui a primeira capital do Brasil.",
+      "20. O elevador Lacerda conecta duas partes do meu centro histórico."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Grand Canyon", "respostas_alternativas": ["Grande Cânion", "Grand Canyon National Park"],
-    "dicas": ["1. Minha formação levou milhões de anos.", "2. Estou em uma região de clima seco.", "3. Exibo muitas camadas de rocha.", "4. Minha paisagem muda de cor com a luz.", "5. Povos indígenas vivem em minha região há milênios.", "6. Recebo milhões de visitantes.", "7. Há trilhas que descem até meu interior.", "8. Posso ser sobrevoado por helicópteros turísticos.", "9. PERCA A VEZ", "10. Uma passarela de vidro foi construída perto de uma de minhas bordas.", "11. Estou no estado do Arizona.", "12. Faço parte de um parque nacional norte-americano.", "13. Minha extensão passa de 400 quilômetros.", "14. Em alguns pontos tenho mais de um quilômetro de profundidade.", "15. Um importante rio corre em meu fundo.", "16. Esse rio é o Colorado.", "17. Sou uma imensa garganta natural.", "18. Meu nome em inglês começa com Grand.", "19. Sou um dos cânions mais famosos do mundo.", "20. Sou o Grand Canyon."]
+    "categoria": "Lugar",
+    "resposta": "Grand Canyon",
+    "respostas_alternativas": [
+      "Grande Cânion",
+      "Grand Canyon National Park"
+    ],
+    "dicas": [
+      "1. Minha formação levou milhões de anos.",
+      "2. Estou em uma região de clima seco.",
+      "3. Exibo muitas camadas de rocha.",
+      "4. Minha paisagem muda de cor com a luz.",
+      "5. Povos indígenas vivem em minha região há milênios.",
+      "6. Recebo milhões de visitantes.",
+      "7. Há trilhas que descem até meu interior.",
+      "8. Posso ser sobrevoado por helicópteros turísticos.",
+      "9. PERCA A VEZ",
+      "10. Uma passarela de vidro foi construída perto de uma de minhas bordas.",
+      "11. Estou no estado do Arizona.",
+      "12. Faço parte de um parque nacional norte-americano.",
+      "13. Minha extensão passa de 400 quilômetros.",
+      "14. Em alguns pontos tenho mais de um quilômetro de profundidade.",
+      "15. Um importante rio corre em meu fundo.",
+      "16. O rio Colorado participa da formação da minha paisagem.",
+      "17. Sou uma imensa garganta natural.",
+      "18. Meu nome em inglês começa com Grand.",
+      "19. Sou um dos cânions mais famosos do mundo.",
+      "20. Minhas camadas rochosas ficam expostas nas paredes de um enorme vale."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Dubai", "respostas_alternativas": ["Emirado de Dubai", "Cidade de Dubai"],
-    "dicas": ["1. Cresci rapidamente no fim do século XX.", "2. Estou em uma região desértica.", "3. Meu clima é quente durante boa parte do ano.", "4. Faço parte de uma federação de sete territórios.", "5. O comércio e o turismo são importantes para mim.", "6. Abrigo ilhas artificiais vistas do alto.", "7. Uma delas lembra o formato de uma palmeira.", "8. Tenho um hotel em forma de vela.", "9. AVANCE 2 CASAS", "10. Possuo grandes centros comerciais.", "11. Um de meus shoppings abriga uma pista de esqui coberta.", "12. Sediamos uma exposição mundial adiada para 2021.", "13. Meu aeroporto é um importante ponto de conexão internacional.", "14. O Burj Al Arab fica aqui.", "15. O edifício mais alto do mundo está em meu território.", "16. Esse edifício é o Burj Khalifa.", "17. Estou nos Emirados Árabes Unidos.", "18. Sou tanto uma cidade quanto o nome de um emirado.", "19. Minha paisagem combina arranha-céus e deserto.", "20. Meu nome é Dubai."]
+    "categoria": "Lugar",
+    "resposta": "Dubai",
+    "respostas_alternativas": [
+      "Emirado de Dubai",
+      "Cidade de Dubai"
+    ],
+    "dicas": [
+      "1. Cresci rapidamente no fim do século XX.",
+      "2. Estou em uma região desértica.",
+      "3. Meu clima é quente durante boa parte do ano.",
+      "4. Faço parte de uma federação de sete territórios.",
+      "5. O comércio e o turismo são importantes para mim.",
+      "6. Abrigo ilhas artificiais vistas do alto.",
+      "7. Uma delas lembra o formato de uma palmeira.",
+      "8. Tenho um hotel em forma de vela.",
+      "9. AVANCE 2 CASAS",
+      "10. Possuo grandes centros comerciais.",
+      "11. Um de meus shoppings abriga uma pista de esqui coberta.",
+      "12. Sediamos uma exposição mundial adiada para 2021.",
+      "13. Meu aeroporto é um importante ponto de conexão internacional.",
+      "14. O Burj Al Arab fica aqui.",
+      "15. O edifício mais alto do mundo está em meu território.",
+      "16. O Burj Khalifa é um dos meus edifícios mais conhecidos.",
+      "17. Estou nos Emirados Árabes Unidos.",
+      "18. Sou tanto uma cidade quanto o nome de um emirado.",
+      "19. Minha paisagem combina arranha-céus e deserto.",
+      "20. Tenho um arranha-céu que ultrapassa oitocentos metros de altura."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Veneza", "respostas_alternativas": ["Venice", "Venezia"],
-    "dicas": ["1. Minha história está ligada ao comércio marítimo.", "2. Fui uma poderosa república por séculos.", "3. Estou no nordeste da Itália.", "4. Fui construída sobre dezenas de ilhas.", "5. Sofro com inundações periódicas.", "6. Tenho poucas ruas para automóveis em minha área histórica.", "7. Barcos funcionam como transporte público.", "8. Meu carnaval é famoso por máscaras elaboradas.", "9. PERCA A VEZ", "10. A Ponte dos Suspiros fica aqui.", "11. A Ponte de Rialto cruza meu canal mais importante.", "12. A Praça de São Marcos recebe pombos e turistas.", "13. Uma basílica com o nome de São Marcos é meu símbolo.", "14. Um antigo palácio abrigava meus governantes.", "15. Esses governantes eram chamados de doges.", "16. Sou cortada pelo Grande Canal.", "17. Gôndolas negras navegam por minhas águas.", "18. Sou conhecida como cidade dos canais.", "19. Minha lagoa é Patrimônio Mundial.", "20. Meu nome é Veneza."]
+    "categoria": "Lugar",
+    "resposta": "Veneza",
+    "respostas_alternativas": [
+      "Venice",
+      "Venezia"
+    ],
+    "dicas": [
+      "1. Minha história está ligada ao comércio marítimo.",
+      "2. Fui uma poderosa república por séculos.",
+      "3. Estou no nordeste da Itália.",
+      "4. Fui construída sobre dezenas de ilhas.",
+      "5. Sofro com inundações periódicas.",
+      "6. Tenho poucas ruas para automóveis em minha área histórica.",
+      "7. Barcos funcionam como transporte público.",
+      "8. Meu carnaval é famoso por máscaras elaboradas.",
+      "9. PERCA A VEZ",
+      "10. A Ponte dos Suspiros fica aqui.",
+      "11. A Ponte de Rialto cruza meu canal mais importante.",
+      "12. A Praça de São Marcos recebe pombos e turistas.",
+      "13. Uma basílica com o nome de São Marcos é meu símbolo.",
+      "14. Um antigo palácio abrigava meus governantes.",
+      "15. Esses governantes eram chamados de doges.",
+      "16. Sou cortada pelo Grande Canal.",
+      "17. Gôndolas negras navegam por minhas águas.",
+      "18. Sou conhecida como cidade dos canais.",
+      "19. Minha lagoa é Patrimônio Mundial.",
+      "20. Gôndolas circulam por canais entre meus edifícios históricos."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Marrocos", "respostas_alternativas": ["Reino de Marrocos"],
-    "dicas": ["1. Sou um país africano.", "2. Tenho costas no Atlântico e no Mediterrâneo.", "3. Minha paisagem inclui montanhas e deserto.", "4. Árabes e berberes fazem parte de minha cultura.", "5. Minha moeda é o dirham.", "6. Sou uma monarquia.", "7. O chá de hortelã é tradicional por aqui.", "8. Cuscuz e tajine aparecem em minha culinária.", "9. AVANCE 2 CASAS", "10. A cidade azul de Chefchaouen fica em meu território.", "11. Fez possui uma antiga medina.", "12. Casablanca é minha maior cidade.", "13. Marrakech é um de meus destinos mais conhecidos.", "14. A praça Jemaa el-Fna fica aqui.", "15. Minha cordilheira é chamada Atlas.", "16. Parte do Saara alcança meu território.", "17. Minha capital é Rabat.", "18. Estou separado da Europa pelo estreito de Gibraltar.", "19. Minha bandeira é vermelha com uma estrela verde.", "20. Meu nome é Marrocos."]
+    "categoria": "Lugar",
+    "resposta": "Marrocos",
+    "respostas_alternativas": [
+      "Reino de Marrocos"
+    ],
+    "dicas": [
+      "1. Sou um país africano.",
+      "2. Tenho costas no Atlântico e no Mediterrâneo.",
+      "3. Minha paisagem inclui montanhas e deserto.",
+      "4. Árabes e berberes fazem parte de minha cultura.",
+      "5. Minha moeda é o dirham.",
+      "6. Sou uma monarquia.",
+      "7. O chá de hortelã é tradicional por aqui.",
+      "8. Cuscuz e tajine aparecem em minha culinária.",
+      "9. AVANCE 2 CASAS",
+      "10. A cidade azul de Chefchaouen fica em meu território.",
+      "11. Fez possui uma antiga medina.",
+      "12. Casablanca é minha maior cidade.",
+      "13. Marrakech é um de meus destinos mais conhecidos.",
+      "14. A praça Jemaa el-Fna fica aqui.",
+      "15. Minha cordilheira é chamada Atlas.",
+      "16. Parte do Saara alcança meu território.",
+      "17. Minha capital é Rabat.",
+      "18. Estou separado da Europa pelo estreito de Gibraltar.",
+      "19. Minha bandeira é vermelha com uma estrela verde.",
+      "20. Minhas cidades incluem Fez, Marrakech e Casablanca."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Índia", "respostas_alternativas": ["República da Índia", "Bharat"],
-    "dicas": ["1. Sou um dos países mais populosos do mundo.", "2. Minha civilização é muito antiga.", "3. Centenas de idiomas são falados em meu território.", "4. Minha moeda é a rupia.", "5. Tornei-me independente do domínio britânico no século XX.", "6. Mahatma Gandhi marcou minha história.", "7. O hinduísmo nasceu em minha região.", "8. Bollywood produz muitos de meus filmes.", "9. PERCA A VEZ", "10. O rio Ganges é sagrado para milhões de pessoas.", "11. A cordilheira do Himalaia fica ao norte.", "12. O deserto de Thar está em meu território.", "13. Goa é conhecida por suas praias.", "14. Mumbai é uma de minhas maiores cidades.", "15. Minha capital é Nova Délhi.", "16. O Taj Mahal fica em Agra.", "17. O pavão é minha ave nacional.", "18. Minha bandeira tem açafrão, branco, verde e uma roda azul.", "19. Ocupo grande parte de um subcontinente asiático.", "20. Meu nome é Índia."]
+    "categoria": "Lugar",
+    "resposta": "Índia",
+    "respostas_alternativas": [
+      "República da Índia",
+      "Bharat"
+    ],
+    "dicas": [
+      "1. Sou um dos países mais populosos do mundo.",
+      "2. Minha civilização é muito antiga.",
+      "3. Centenas de idiomas são falados em meu território.",
+      "4. Minha moeda é a rupia.",
+      "5. Tornei-me independente do domínio britânico no século XX.",
+      "6. Mahatma Gandhi marcou minha história.",
+      "7. O hinduísmo nasceu em minha região.",
+      "8. Bollywood produz muitos de meus filmes.",
+      "9. PERCA A VEZ",
+      "10. O rio Ganges é sagrado para milhões de pessoas.",
+      "11. A cordilheira do Himalaia fica ao norte.",
+      "12. O deserto de Thar está em meu território.",
+      "13. Goa é conhecida por suas praias.",
+      "14. Mumbai é uma de minhas maiores cidades.",
+      "15. Minha capital é Nova Délhi.",
+      "16. O Taj Mahal fica em Agra.",
+      "17. O pavão é minha ave nacional.",
+      "18. Minha bandeira tem açafrão, branco, verde e uma roda azul.",
+      "19. Ocupo grande parte de um subcontinente asiático.",
+      "20. O Taj Mahal está entre meus monumentos mais conhecidos."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Ilha de Páscoa", "respostas_alternativas": ["Rapa Nui", "Easter Island"],
-    "dicas": ["1. Estou isolada no oceano Pacífico.", "2. Tenho origem vulcânica.", "3. Fui povoada por navegadores polinésios.", "4. Minha vegetação mudou muito ao longo dos séculos.", "5. Meu nome local também identifica meu povo e sua língua.", "6. Faço parte do território de um país sul-americano.", "7. Esse país é o Chile.", "8. Minha principal vila é Hanga Roa.", "9. AVANCE 2 CASAS", "10. Um festival chamado Tapati celebra minha cultura.", "11. Possuo plataformas cerimoniais chamadas ahu.", "12. Grandes esculturas foram transportadas por meus habitantes.", "13. Muitas dessas esculturas olham para o interior.", "14. Algumas usam um adorno de pedra avermelhada.", "15. Minha escrita rongorongo ainda guarda mistérios.", "16. Fico a milhares de quilômetros do continente.", "17. Meu nome europeu está ligado a uma data religiosa.", "18. Sou famosa por centenas de estátuas monumentais.", "19. Essas estátuas são chamadas moais.", "20. Sou a Ilha de Páscoa, ou Rapa Nui."]
+    "categoria": "Lugar",
+    "resposta": "Ilha de Páscoa",
+    "respostas_alternativas": [
+      "Rapa Nui",
+      "Easter Island"
+    ],
+    "dicas": [
+      "1. Estou isolada no oceano Pacífico.",
+      "2. Tenho origem vulcânica.",
+      "3. Fui povoada por navegadores polinésios.",
+      "4. Minha vegetação mudou muito ao longo dos séculos.",
+      "5. Meu nome local também identifica meu povo e sua língua.",
+      "6. Faço parte do território de um país sul-americano.",
+      "7. Politicamente, faço parte do território chileno.",
+      "8. Minha principal vila é Hanga Roa.",
+      "9. AVANCE 2 CASAS",
+      "10. Um festival chamado Tapati celebra minha cultura.",
+      "11. Possuo plataformas cerimoniais chamadas ahu.",
+      "12. Grandes esculturas foram transportadas por meus habitantes.",
+      "13. Muitas dessas esculturas olham para o interior.",
+      "14. Algumas usam um adorno de pedra avermelhada.",
+      "15. Minha escrita rongorongo ainda guarda mistérios.",
+      "16. Fico a milhares de quilômetros do continente.",
+      "17. Meu nome europeu está ligado a uma data religiosa.",
+      "18. Sou famosa por centenas de estátuas monumentais.",
+      "19. Essas estátuas são chamadas moais.",
+      "20. Minhas grandes estátuas de pedra são chamadas de moais."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Portugal", "respostas_alternativas": ["República Portuguesa"],
-    "dicas": ["1. Sou um país europeu.", "2. Ocupo a faixa ocidental de uma península.", "3. Tenho território continental e arquipélagos.", "4. Açores e Madeira fazem parte de mim.", "5. Minha moeda é o euro.", "6. Minha culinária usa muito bacalhau.", "7. O fado é um gênero musical tradicional.", "8. Tive papel central nas grandes navegações.", "9. PERCA A VEZ", "10. Vasco da Gama e Luís de Camões nasceram aqui.", "11. Azulejos decoram muitos de meus edifícios.", "12. O rio Douro atravessa uma região de vinhos.", "13. Porto é minha segunda maior cidade.", "14. Minha capital fica às margens do Tejo.", "15. Essa capital é Lisboa.", "16. Faço fronteira terrestre apenas com a Espanha.", "17. Minha língua é oficial em vários continentes.", "18. Colonizei o território que se tornou o Brasil.", "19. Minha bandeira é verde e vermelha.", "20. Meu nome é Portugal."]
+    "categoria": "Lugar",
+    "resposta": "Portugal",
+    "respostas_alternativas": [
+      "República Portuguesa"
+    ],
+    "dicas": [
+      "1. Sou um país europeu.",
+      "2. Ocupo a faixa ocidental de uma península.",
+      "3. Tenho território continental e arquipélagos.",
+      "4. Açores e Madeira fazem parte de mim.",
+      "5. Minha moeda é o euro.",
+      "6. Minha culinária usa muito bacalhau.",
+      "7. O fado é um gênero musical tradicional.",
+      "8. Tive papel central nas grandes navegações.",
+      "9. PERCA A VEZ",
+      "10. Vasco da Gama e Luís de Camões nasceram aqui.",
+      "11. Azulejos decoram muitos de meus edifícios.",
+      "12. O rio Douro atravessa uma região de vinhos.",
+      "13. Porto é minha segunda maior cidade.",
+      "14. Minha capital fica às margens do Tejo.",
+      "15. Lisboa é minha capital.",
+      "16. Faço fronteira terrestre apenas com a Espanha.",
+      "17. Minha língua é oficial em vários continentes.",
+      "18. Colonizei o território que se tornou o Brasil.",
+      "19. Minha bandeira é verde e vermelha.",
+      "20. Meu território continental fica na porção ocidental da Península Ibérica."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Catar", "respostas_alternativas": ["Qatar", "Estado do Catar"],
-    "dicas": ["1. Sou um pequeno país asiático.", "2. Ocupo uma península.", "3. Meu clima é desértico.", "4. Minha riqueza está ligada ao gás natural e ao petróleo.", "5. Sou uma monarquia.", "6. Minha moeda é o rial.", "7. Minha companhia aérea conecta destinos em vários continentes.", "8. A rede Al Jazeera nasceu em meu território.", "9. AVANCE 2 CASAS", "10. Minha população inclui muitos trabalhadores estrangeiros.", "11. O Museu de Arte Islâmica fica em minha capital.", "12. O passeio marítimo Corniche é um cartão-postal.", "13. Minha capital é Doha.", "14. Tenho fronteira terrestre somente com a Arábia Saudita.", "15. Minha bandeira tem branco e um tom de vinho.", "16. Minha seleção estreou em uma Copa do Mundo como anfitriã.", "17. Estádios climatizados foram construídos para esse evento.", "18. Sediei a Copa do Mundo de futebol de 2022.", "19. Meu nome também pode ser escrito com a letra Q.", "20. Sou o Catar."]
+    "categoria": "Lugar",
+    "resposta": "Catar",
+    "respostas_alternativas": [
+      "Qatar",
+      "Estado do Catar"
+    ],
+    "dicas": [
+      "1. Sou um pequeno país asiático.",
+      "2. Ocupo uma península.",
+      "3. Meu clima é desértico.",
+      "4. Minha riqueza está ligada ao gás natural e ao petróleo.",
+      "5. Sou uma monarquia.",
+      "6. Minha moeda é o rial.",
+      "7. Minha companhia aérea conecta destinos em vários continentes.",
+      "8. A rede Al Jazeera nasceu em meu território.",
+      "9. AVANCE 2 CASAS",
+      "10. Minha população inclui muitos trabalhadores estrangeiros.",
+      "11. O Museu de Arte Islâmica fica em minha capital.",
+      "12. O passeio marítimo Corniche é um cartão-postal.",
+      "13. Minha capital é Doha.",
+      "14. Tenho fronteira terrestre somente com a Arábia Saudita.",
+      "15. Minha bandeira tem branco e um tom de vinho.",
+      "16. Minha seleção estreou em uma Copa do Mundo como anfitriã.",
+      "17. Construí estádios climatizados para sediar uma Copa do Mundo masculina.",
+      "18. Sediei a Copa do Mundo de futebol de 2022.",
+      "19. Meu nome também pode ser escrito com a letra Q.",
+      "20. Minha península avança pelo golfo Pérsico."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Londres", "respostas_alternativas": ["London"],
-    "dicas": ["1. Minha origem remonta ao período romano.", "2. Sou atravessada por um grande rio.", "3. Passei por um grande incêndio no século XVII.", "4. Minha rede de metrô é uma das mais antigas do mundo.", "5. Táxis pretos e ônibus vermelhos aparecem em minhas ruas.", "6. Tenho numerosos parques reais.", "7. Sediamos os Jogos Olímpicos três vezes.", "8. Um meridiano famoso passa por uma área minha.", "9. PERCA A VEZ", "10. A roda-gigante London Eye fica às margens do rio.", "11. A Tower Bridge é um de meus cartões-postais.", "12. O Museu Britânico fica aqui.", "13. O palácio de Buckingham é residência oficial do monarca.", "14. O sino Big Ben fica junto ao Parlamento.", "15. Meu rio se chama Tâmisa.", "16. Sou a capital da Inglaterra.", "17. Também sou a capital do Reino Unido.", "18. Shakespeare tem forte ligação com minha história teatral.", "19. Meu nome em inglês é London.", "20. Meu nome em português é Londres."]
+    "categoria": "Lugar",
+    "resposta": "Londres",
+    "respostas_alternativas": [
+      "London"
+    ],
+    "dicas": [
+      "1. Minha origem remonta ao período romano.",
+      "2. Sou atravessada por um grande rio.",
+      "3. Passei por um grande incêndio no século XVII.",
+      "4. Minha rede de metrô é uma das mais antigas do mundo.",
+      "5. Táxis pretos e ônibus vermelhos aparecem em minhas ruas.",
+      "6. Tenho numerosos parques reais.",
+      "7. Sediamos os Jogos Olímpicos três vezes.",
+      "8. Um meridiano famoso passa por uma área minha.",
+      "9. PERCA A VEZ",
+      "10. Uma grande roda-gigante fica próxima à margem do rio Tâmisa.",
+      "11. A Tower Bridge é um de meus cartões-postais.",
+      "12. O Museu Britânico fica aqui.",
+      "13. O palácio de Buckingham é residência oficial do monarca.",
+      "14. O sino Big Ben fica junto ao Parlamento.",
+      "15. Meu rio se chama Tâmisa.",
+      "16. Sou a capital da Inglaterra.",
+      "17. Também sou a capital do Reino Unido.",
+      "18. Shakespeare tem forte ligação com minha história teatral.",
+      "19. Uma grande roda-gigante fica próxima à margem do rio Tâmisa.",
+      "20. Sou atravessada pelo Tâmisa e abrigo o palácio de Buckingham."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Sydney", "respostas_alternativas": ["Sidney"],
-    "dicas": ["1. Fico no hemisfério sul.", "2. Cresci ao redor de um porto natural.", "3. Fui fundada como colônia britânica no século XVIII.", "4. Sou a cidade mais populosa de meu país.", "5. Bondi é uma de minhas praias conhecidas.", "6. Meu verão coincide com o fim do ano no hemisfério norte.", "7. Sediamos os Jogos Olímpicos em 2000.", "8. Uma grande festa de réveillon ilumina meu porto.", "9. AVANCE 2 CASAS", "10. Tenho uma ponte de aço apelidada de cabide.", "11. Visitantes podem subir nessa ponte.", "12. Um jardim botânico fica perto de meu centro.", "13. Minha baía recebe balsas e veleiros.", "14. Um edifício cultural possui telhados que lembram velas.", "15. Esse edifício é uma famosa casa de ópera.", "16. A Opera House é Patrimônio Mundial.", "17. Estou na costa leste da Austrália.", "18. Não sou a capital nacional australiana.", "19. Sou uma das cidades mais famosas da Oceania.", "20. Meu nome é Sydney."]
+    "categoria": "Lugar",
+    "resposta": "Sydney",
+    "respostas_alternativas": [
+      "Sidney"
+    ],
+    "dicas": [
+      "1. Fico no hemisfério sul.",
+      "2. Cresci ao redor de um porto natural.",
+      "3. Fui fundada como colônia britânica no século XVIII.",
+      "4. Sou a cidade mais populosa de meu país.",
+      "5. Bondi é uma de minhas praias conhecidas.",
+      "6. Meu verão coincide com o fim do ano no hemisfério norte.",
+      "7. Sediamos os Jogos Olímpicos em 2000.",
+      "8. Uma grande festa de réveillon ilumina meu porto.",
+      "9. AVANCE 2 CASAS",
+      "10. Tenho uma ponte de aço apelidada de cabide.",
+      "11. Visitantes podem subir nessa ponte.",
+      "12. Um jardim botânico fica perto de meu centro.",
+      "13. Minha baía recebe balsas e veleiros.",
+      "14. Um edifício cultural possui telhados que lembram velas.",
+      "15. Minha casa de ópera está entre meus edifícios mais conhecidos.",
+      "16. A Opera House é Patrimônio Mundial.",
+      "17. Estou na costa leste da Austrália.",
+      "18. Não sou a capital nacional australiana.",
+      "19. Sou uma das cidades mais famosas da Oceania.",
+      "20. Minha ópera possui coberturas que lembram grandes velas."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "México", "respostas_alternativas": ["Estados Unidos Mexicanos"],
-    "dicas": ["1. Sou um país da América do Norte.", "2. Minha história inclui civilizações maia e asteca.", "3. Fui colônia espanhola.", "4. Minha moeda é o peso.", "5. Tenho costas no Pacífico e no Atlântico.", "6. O Dia dos Mortos é uma tradição marcante.", "7. Milho e pimentas são fundamentais em minha culinária.", "8. Mariachis fazem parte de minha cultura musical.", "9. PERCA A VEZ", "10. Frida Kahlo e Diego Rivera nasceram aqui.", "11. Chichén Itzá fica em meu território.", "12. Cancún recebe muitos turistas.", "13. Minha capital foi construída sobre uma antiga cidade asteca.", "14. Essa cidade antiga era Tenochtitlán.", "15. Minha capital também se chama Cidade do México.", "16. Faço fronteira com os Estados Unidos.", "17. Minha bandeira mostra uma águia, uma serpente e um cacto.", "18. A língua espanhola é falada pela maioria da população.", "19. Sou conhecido por tacos e guacamole.", "20. Meu nome é México."]
+    "categoria": "Lugar",
+    "resposta": "México",
+    "respostas_alternativas": [
+      "Estados Unidos Mexicanos"
+    ],
+    "dicas": [
+      "1. Sou um país da América do Norte.",
+      "2. Minha história inclui civilizações maia e asteca.",
+      "3. Fui colônia espanhola.",
+      "4. Minha moeda é o peso.",
+      "5. Tenho costas no Pacífico e no Atlântico.",
+      "6. O Dia dos Mortos é uma tradição marcante.",
+      "7. Milho e pimentas são fundamentais em minha culinária.",
+      "8. Mariachis fazem parte de minha cultura musical.",
+      "9. PERCA A VEZ",
+      "10. Frida Kahlo e Diego Rivera nasceram aqui.",
+      "11. Chichén Itzá fica em meu território.",
+      "12. Cancún recebe muitos turistas.",
+      "13. Minha capital foi construída sobre uma antiga cidade asteca.",
+      "14. Tenochtitlán foi uma importante cidade asteca no território da minha atual capital.",
+      "15. Minha capital ocupa uma área que já abrigou uma grande cidade asteca.",
+      "16. Faço fronteira com os Estados Unidos.",
+      "17. Minha bandeira mostra uma águia, uma serpente e um cacto.",
+      "18. A língua espanhola é falada pela maioria da população.",
+      "19. Sou conhecido por tacos e guacamole.",
+      "20. Minha culinária tradicional inclui preparações de milho e pimenta."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Canadá", "respostas_alternativas": ["Canada"],
-    "dicas": ["1. Sou um país muito extenso.", "2. Ocupo grande parte do norte de um continente.", "3. Tenho costas em três oceanos.", "4. Possuo milhares de lagos.", "5. Inglês e francês são meus idiomas oficiais.", "6. Minha moeda é o dólar canadense.", "7. O hóquei no gelo é muito popular por aqui.", "8. O xarope de bordo é um produto associado a mim.", "9. AVANCE 2 CASAS", "10. Quebec preserva forte cultura francófona.", "11. Toronto é minha cidade mais populosa.", "12. Vancouver fica na costa do Pacífico.", "13. Minha capital é Ottawa.", "14. Compartilho uma longa fronteira com os Estados Unidos.", "15. As Cataratas do Niágara ficam parcialmente em meu território.", "16. Uma folha aparece no centro de minha bandeira.", "17. Essa folha é de bordo.", "18. O castor é um de meus símbolos nacionais.", "19. Sou o segundo maior país do mundo em área total.", "20. Meu nome é Canadá."]
+    "categoria": "Lugar",
+    "resposta": "Canadá",
+    "respostas_alternativas": [
+      "Canada"
+    ],
+    "dicas": [
+      "1. Sou um país muito extenso.",
+      "2. Ocupo grande parte do norte de um continente.",
+      "3. Tenho costas em três oceanos.",
+      "4. Possuo milhares de lagos.",
+      "5. Inglês e francês são meus idiomas oficiais.",
+      "6. Minha moeda é o dólar canadense.",
+      "7. O hóquei no gelo é muito popular por aqui.",
+      "8. O xarope de bordo é um produto associado a mim.",
+      "9. AVANCE 2 CASAS",
+      "10. Quebec preserva forte cultura francófona.",
+      "11. Toronto é minha cidade mais populosa.",
+      "12. Vancouver fica na costa do Pacífico.",
+      "13. Minha capital é Ottawa.",
+      "14. Compartilho uma longa fronteira com os Estados Unidos.",
+      "15. As Cataratas do Niágara ficam parcialmente em meu território.",
+      "16. Uma folha aparece no centro de minha bandeira.",
+      "17. Minha bandeira tem uma folha de bordo.",
+      "18. O castor é um de meus símbolos nacionais.",
+      "19. Sou o segundo maior país do mundo em área total.",
+      "20. O francês e o inglês são minhas duas línguas oficiais."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Petra", "respostas_alternativas": ["Cidade de Petra"],
-    "dicas": ["1. Fui desenvolvida na Antiguidade.", "2. Estou em uma região árida.", "3. Meu povo dominava rotas comerciais.", "4. Fui capital dos nabateus.", "5. Sistemas de canais levavam água às minhas construções.", "6. Terremotos contribuíram para meu declínio.", "7. Fui apresentada ao Ocidente moderno no século XIX.", "8. Sou Patrimônio Mundial.", "9. PERCA A VEZ", "10. Uma passagem estreita conduz à minha área mais famosa.", "11. Essa passagem é chamada Siq.", "12. Muitas fachadas foram esculpidas diretamente na rocha.", "13. Uma de minhas construções é chamada Monastério.", "14. Minha fachada mais conhecida é o Tesouro.", "15. Apareci em um filme de Indiana Jones.", "16. Minha pedra possui tons rosados.", "17. Estou no atual território da Jordânia.", "18. Sou conhecida como cidade rosa.", "19. Sou uma antiga cidade escavada em paredões.", "20. Meu nome é Petra."]
+    "categoria": "Lugar",
+    "resposta": "Petra",
+    "respostas_alternativas": [
+      "Cidade de Petra"
+    ],
+    "dicas": [
+      "1. Fui desenvolvida na Antiguidade.",
+      "2. Estou em uma região árida.",
+      "3. Meu povo dominava rotas comerciais.",
+      "4. Fui capital dos nabateus.",
+      "5. Sistemas de canais levavam água às minhas construções.",
+      "6. Terremotos contribuíram para meu declínio.",
+      "7. Fui apresentada ao Ocidente moderno no século XIX.",
+      "8. Sou Patrimônio Mundial.",
+      "9. PERCA A VEZ",
+      "10. Uma passagem estreita conduz à minha área mais famosa.",
+      "11. O Siq é uma passagem estreita que conduz à minha área monumental.",
+      "12. Muitas fachadas foram esculpidas diretamente na rocha.",
+      "13. Uma de minhas construções é chamada Monastério.",
+      "14. Minha fachada mais conhecida é o Tesouro.",
+      "15. Apareci em um filme de Indiana Jones.",
+      "16. Minha pedra possui tons rosados.",
+      "17. Estou no atual território da Jordânia.",
+      "18. Sou conhecida como cidade rosa.",
+      "19. Sou uma antiga cidade escavada em paredões.",
+      "20. Minha fachada mais conhecida foi esculpida diretamente numa parede de arenito."
+    ]
   },
   {
-    "categoria": "Lugar", "resposta": "Santorini", "respostas_alternativas": ["Tera", "Thira"],
-    "dicas": ["1. Estou no mar Egeu.", "2. Faço parte de um arquipélago europeu.", "3. Minha forma atual foi influenciada por uma grande erupção antiga.", "4. Possuo uma caldeira vulcânica inundada.", "5. Minhas praias podem ter areia escura.", "6. Produzo vinhos em solo vulcânico.", "7. Ventos fortes influenciam a forma de minhas videiras.", "8. Cruzeiros costumam parar em minhas águas.", "9. AVANCE 2 CASAS", "10. Akrotiri preserva ruínas cobertas por cinzas.", "11. Fira é uma de minhas principais localidades.", "12. Oia é famosa pelo pôr do sol.", "13. Casas brancas cobrem minhas encostas.", "14. Cúpulas azuis aparecem em muitas fotografias.", "15. Estou na Grécia.", "16. Fico ao sul do arquipélago das Cíclades.", "17. Sou procurada para viagens românticas.", "18. Meu nome moderno começa com Santo em italiano.", "19. Sou uma ilha vulcânica muito fotografada.", "20. Meu nome é Santorini."]
+    "categoria": "Lugar",
+    "resposta": "Santorini",
+    "respostas_alternativas": [
+      "Tera",
+      "Thira"
+    ],
+    "dicas": [
+      "1. Estou no mar Egeu.",
+      "2. Faço parte de um arquipélago europeu.",
+      "3. Minha forma atual foi influenciada por uma grande erupção antiga.",
+      "4. Possuo uma caldeira vulcânica inundada.",
+      "5. Minhas praias podem ter areia escura.",
+      "6. Produzo vinhos em solo vulcânico.",
+      "7. Ventos fortes influenciam a forma de minhas videiras.",
+      "8. Cruzeiros costumam parar em minhas águas.",
+      "9. AVANCE 2 CASAS",
+      "10. Akrotiri preserva ruínas cobertas por cinzas.",
+      "11. Fira é uma de minhas principais localidades.",
+      "12. Oia é famosa pelo pôr do sol.",
+      "13. Casas brancas cobrem minhas encostas.",
+      "14. Cúpulas azuis aparecem em muitas fotografias.",
+      "15. Estou na Grécia.",
+      "16. Fico ao sul do arquipélago das Cíclades.",
+      "17. Sou procurada para viagens românticas.",
+      "18. Meu nome moderno começa com Santo em italiano.",
+      "19. Sou uma ilha vulcânica muito fotografada.",
+      "20. Minhas construções brancas contrastam com o mar Egeu."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Smartphone", "respostas_alternativas": ["Telefone inteligente", "Celular", "Telefone celular"],
-    "dicas": ["1. Tornei-me comum no século XXI.", "2. Posso caber no bolso.", "3. Preciso de energia para funcionar.", "4. Recebo atualizações de software.", "5. Posso usar redes sem fio.", "6. Tenho memória para guardar arquivos.", "7. Costumo conter câmera e microfone.", "8. Posso substituir mapas, relógios e calculadoras.", "9. AVANCE 2 CASAS", "10. Aplicativos ampliam minhas funções.", "11. Alguns modelos reconhecem rostos ou digitais.", "12. Minha tela geralmente responde ao toque.", "13. Posso enviar mensagens instantâneas.", "14. Permito fazer chamadas de vídeo.", "15. Sistemas Android e iOS estão ligados a mim.", "16. Posso acessar a internet móvel.", "17. Evoluí a partir dos telefones celulares.", "18. Sou usado para fotografar, trabalhar e jogar.", "19. Meu nome combina inteligência e telefone em inglês.", "20. Sou um smartphone."]
+    "categoria": "Coisa",
+    "resposta": "Smartphone",
+    "respostas_alternativas": [
+      "Telefone inteligente",
+      "Celular",
+      "Telefone celular"
+    ],
+    "dicas": [
+      "1. Tornei-me comum no século XXI.",
+      "2. Posso caber no bolso.",
+      "3. Preciso de energia para funcionar.",
+      "4. Recebo atualizações de software.",
+      "5. Posso usar redes sem fio.",
+      "6. Tenho memória para guardar arquivos.",
+      "7. Costumo conter câmera e microfone.",
+      "8. Posso substituir mapas, relógios e calculadoras.",
+      "9. AVANCE 2 CASAS",
+      "10. Aplicativos ampliam minhas funções.",
+      "11. Alguns modelos reconhecem rostos ou digitais.",
+      "12. Minha tela geralmente responde ao toque.",
+      "13. Posso enviar mensagens instantâneas.",
+      "14. Permito fazer chamadas de vídeo.",
+      "15. Sistemas Android e iOS estão ligados a mim.",
+      "16. Posso acessar a internet móvel.",
+      "17. Evoluí a partir dos telefones celulares.",
+      "18. Sou usado para fotografar, trabalhar e jogar.",
+      "19. Meu nome combina inteligência e telefone em inglês.",
+      "20. Reúno comunicação, aplicativos e acesso à internet num aparelho portátil."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "LEGO", "respostas_alternativas": ["Blocos LEGO", "Lego"],
-    "dicas": ["1. Fui criado na Europa.", "2. Meu nome vem de uma expressão que significa brincar bem.", "3. Comecei com produtos de madeira.", "4. Tornei-me famoso por peças de plástico.", "5. Crianças e adultos gostam de mim.", "6. Minhas partes podem ser desmontadas e reutilizadas.", "7. Tenho conjuntos de diferentes tamanhos e temas.", "8. Posso representar cidades, naves e castelos.", "9. PERCA A VEZ", "10. Pequenos personagens acompanham muitos de meus conjuntos.", "11. Esses personagens são chamados minifiguras.", "12. Meus encaixes seguem medidas padronizadas.", "13. Parques temáticos usam meu nome.", "14. Filmes e jogos digitais foram inspirados em mim.", "15. Sou produzido por uma empresa dinamarquesa.", "16. Minhas peças mais conhecidas possuem pinos na parte superior.", "17. Posso estimular criatividade e noção espacial.", "18. Sou um brinquedo de construção.", "19. Meus blocos coloridos se encaixam uns nos outros.", "20. Meu nome é LEGO."]
+    "categoria": "Coisa",
+    "resposta": "LEGO",
+    "respostas_alternativas": [
+      "Blocos LEGO",
+      "Lego"
+    ],
+    "dicas": [
+      "1. Fui criado na Europa.",
+      "2. Meu nome vem de uma expressão que significa brincar bem.",
+      "3. Comecei com produtos de madeira.",
+      "4. Tornei-me famoso por peças de plástico.",
+      "5. Crianças e adultos gostam de mim.",
+      "6. Minhas partes podem ser desmontadas e reutilizadas.",
+      "7. Tenho conjuntos de diferentes tamanhos e temas.",
+      "8. Posso representar cidades, naves e castelos.",
+      "9. PERCA A VEZ",
+      "10. Pequenos personagens acompanham muitos de meus conjuntos.",
+      "11. Esses personagens são chamados minifiguras.",
+      "12. Meus encaixes seguem medidas padronizadas.",
+      "13. Parques temáticos usam meu nome.",
+      "14. Filmes e jogos digitais foram inspirados em mim.",
+      "15. Sou produzido por uma empresa dinamarquesa.",
+      "16. Minhas peças mais conhecidas possuem pinos na parte superior.",
+      "17. Posso estimular criatividade e noção espacial.",
+      "18. Sou um brinquedo de construção.",
+      "19. Meus blocos coloridos se encaixam uns nos outros.",
+      "20. Minhas pequenas peças permitem construir modelos e desmontá-los para criar outros."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Air fryer", "respostas_alternativas": ["Fritadeira elétrica", "Fritadeira sem óleo", "Fritadeira a ar"],
-    "dicas": ["1. Sou um eletrodoméstico.", "2. Fiquei muito popular no século XXI.", "3. Costumo ocupar espaço sobre uma bancada.", "4. Preciso ser conectada à tomada.", "5. Tenho controles de tempo e temperatura.", "6. Minha cesta pode ser removida.", "7. Facilito o preparo de porções pequenas.", "8. Também posso aquecer alimentos prontos.", "9. AVANCE 2 CASAS", "10. Meu funcionamento lembra um forno de convecção compacto.", "11. Um ventilador circula ar quente em meu interior.", "12. Posso deixar superfícies crocantes.", "13. Batatas são frequentemente preparadas em mim.", "14. Uso pouco ou nenhum óleo em muitas receitas.", "15. Meu nome em inglês contém a palavra ar.", "16. Não sou uma panela de pressão.", "17. Algumas versões têm duas cestas.", "18. Sou associada a uma forma prática de fritar.", "19. Em português também sou chamada de fritadeira elétrica sem óleo.", "20. Sou uma air fryer."]
+    "categoria": "Coisa",
+    "resposta": "Air fryer",
+    "respostas_alternativas": [
+      "Fritadeira elétrica",
+      "Fritadeira sem óleo",
+      "Fritadeira a ar"
+    ],
+    "dicas": [
+      "1. Sou um eletrodoméstico.",
+      "2. Fiquei muito popular no século XXI.",
+      "3. Costumo ocupar espaço sobre uma bancada.",
+      "4. Preciso ser conectada à tomada.",
+      "5. Tenho controles de tempo e temperatura.",
+      "6. Minha cesta pode ser removida.",
+      "7. Facilito o preparo de porções pequenas.",
+      "8. Também posso aquecer alimentos prontos.",
+      "9. AVANCE 2 CASAS",
+      "10. Meu funcionamento lembra um forno de convecção compacto.",
+      "11. Um ventilador circula ar quente em meu interior.",
+      "12. Posso deixar superfícies crocantes.",
+      "13. Batatas são frequentemente preparadas em mim.",
+      "14. Uso pouco ou nenhum óleo em muitas receitas.",
+      "15. Meu nome em inglês contém a palavra ar.",
+      "16. Não sou uma panela de pressão.",
+      "17. Algumas versões têm duas cestas.",
+      "18. Sou associada a uma forma prática de fritar.",
+      "19. Meu cesto removível facilita retirar os alimentos depois do preparo.",
+      "20. Faço ar quente circular rapidamente ao redor dos alimentos."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Óculos", "respostas_alternativas": ["Óculos de grau", "Óculos de sol"],
-    "dicas": ["1. Posso ser feito de diferentes materiais.", "2. Tenho versões para finalidades médicas e estéticas.", "3. Fico próximo ao rosto.", "4. Preciso ter medidas adequadas ao usuário.", "5. Posso quebrar se cair.", "6. Às vezes sou guardado em um estojo.", "7. Minhas partes incluem hastes e armação.", "8. Apoio-me nas orelhas e no nariz.", "9. PERCA A VEZ", "10. Posso ter tratamento antirreflexo.", "11. Alguns modelos escurecem sob luz solar.", "12. Minhas lentes podem ser de vidro ou plástico.", "13. Posso corrigir miopia, hipermetropia e astigmatismo.", "14. Também posso proteger contra raios solares.", "15. Costumo existir aos pares, mas sou chamado no plural.", "16. Ajudo muitas pessoas a enxergar melhor.", "17. Há modelos redondos, quadrados e de muitos formatos.", "18. Posso ser substituído por lentes de contato em alguns casos.", "19. Fico diante dos olhos.", "20. Sou um par de óculos."]
+    "categoria": "Coisa",
+    "resposta": "Óculos",
+    "respostas_alternativas": [
+      "Óculos de grau",
+      "Óculos de sol"
+    ],
+    "dicas": [
+      "1. Posso ser feito de diferentes materiais.",
+      "2. Tenho versões para finalidades médicas e estéticas.",
+      "3. Fico próximo ao rosto.",
+      "4. Preciso ter medidas adequadas ao usuário.",
+      "5. Posso quebrar se cair.",
+      "6. Às vezes sou guardado em um estojo.",
+      "7. Minhas partes incluem hastes e armação.",
+      "8. Apoio-me nas orelhas e no nariz.",
+      "9. PERCA A VEZ",
+      "10. Posso ter tratamento antirreflexo.",
+      "11. Alguns modelos escurecem sob luz solar.",
+      "12. Minhas lentes podem ser de vidro ou plástico.",
+      "13. Posso corrigir miopia, hipermetropia e astigmatismo.",
+      "14. Também posso proteger contra raios solares.",
+      "15. Costumo existir aos pares, mas sou chamado no plural.",
+      "16. Ajudo muitas pessoas a enxergar melhor.",
+      "17. Há modelos redondos, quadrados e de muitos formatos.",
+      "18. Posso ser substituído por lentes de contato em alguns casos.",
+      "19. Fico diante dos olhos.",
+      "20. Tenho lentes apoiadas numa armação que costuma se prender atrás das orelhas."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Bitcoin", "respostas_alternativas": ["BTC"],
-    "dicas": ["1. Surgi no século XXI.", "2. Minha criação foi anunciada por um pseudônimo.", "3. Não existo como cédula física oficial.", "4. Posso ser enviado pela internet.", "5. Minha oferta total possui um limite programado.", "6. Minha cotação pode variar muito.", "7. Uso criptografia.", "8. Uma rede distribuída registra minhas transações.", "9. AVANCE 2 CASAS", "10. Meu primeiro bloco é chamado de bloco gênese.", "11. Novas unidades são associadas a um processo de mineração.", "12. Esse processo usa poder computacional.", "13. Meu criador usou o nome Satoshi Nakamoto.", "14. Posso ser guardado em carteiras digitais.", "15. Minhas menores unidades são chamadas satoshis.", "16. Sou negociado pela sigla BTC.", "17. Fui a primeira criptomoeda amplamente adotada.", "18. Minha rede utiliza uma blockchain.", "19. Meu símbolo lembra uma letra B com traços.", "20. Meu nome é Bitcoin."]
+    "categoria": "Coisa",
+    "resposta": "Bitcoin",
+    "respostas_alternativas": [
+      "BTC"
+    ],
+    "dicas": [
+      "1. Surgi no século XXI.",
+      "2. Minha criação foi anunciada por um pseudônimo.",
+      "3. Não existo como cédula física oficial.",
+      "4. Posso ser enviado pela internet.",
+      "5. Minha oferta total possui um limite programado.",
+      "6. Minha cotação pode variar muito.",
+      "7. Uso criptografia.",
+      "8. Uma rede distribuída registra minhas transações.",
+      "9. AVANCE 2 CASAS",
+      "10. Meu primeiro bloco é chamado de bloco gênese.",
+      "11. Novas unidades são associadas a um processo de mineração.",
+      "12. Meu processo de mineração depende de trabalho computacional.",
+      "13. Meu criador usou o nome Satoshi Nakamoto.",
+      "14. Posso ser guardado em carteiras digitais.",
+      "15. Minhas menores unidades são chamadas satoshis.",
+      "16. Minhas unidades podem ser transferidas entre usuários sem um banco central.",
+      "17. Fui a primeira criptomoeda amplamente adotada.",
+      "18. Minha rede utiliza uma blockchain.",
+      "19. Meu símbolo lembra uma letra B com traços.",
+      "20. Minhas unidades podem ser transferidas entre usuários sem um banco central."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Impressora 3D", "respostas_alternativas": ["Impressora tridimensional"],
-    "dicas": ["1. Sou uma máquina de fabricação.", "2. Trabalho a partir de um arquivo digital.", "3. Posso produzir protótipos.", "4. Sou usada em escolas, indústrias e laboratórios.", "5. Existem modelos pequenos e modelos industriais.", "6. Diferentes materiais podem me alimentar.", "7. Plástico é comum em versões domésticas.", "8. Também posso trabalhar com resinas e metais.", "9. PERCA A VEZ", "10. Meu processo costuma ser chamado de manufatura aditiva.", "11. Construo objetos gradualmente.", "12. Cada nova camada se apoia na anterior.", "13. Posso criar formas difíceis para métodos tradicionais.", "14. Peças precisam ser modeladas em três dimensões.", "15. Um bico aquecido aparece em muitos modelos.", "16. Às vezes necessito estruturas de suporte.", "17. Não imprimo apenas tinta sobre papel.", "18. Transformo projetos digitais em objetos físicos.", "19. Meu nome contém um número e uma letra.", "20. Sou uma impressora 3D."]
+    "categoria": "Coisa",
+    "resposta": "Impressora 3D",
+    "respostas_alternativas": [
+      "Impressora tridimensional"
+    ],
+    "dicas": [
+      "1. Sou uma máquina de fabricação.",
+      "2. Trabalho a partir de um arquivo digital.",
+      "3. Posso produzir protótipos.",
+      "4. Sou usada em escolas, indústrias e laboratórios.",
+      "5. Existem modelos pequenos e modelos industriais.",
+      "6. Diferentes materiais podem me alimentar.",
+      "7. Plástico é comum em versões domésticas.",
+      "8. Também posso trabalhar com resinas e metais.",
+      "9. PERCA A VEZ",
+      "10. Meu processo costuma ser chamado de manufatura aditiva.",
+      "11. Construo objetos gradualmente.",
+      "12. Cada nova camada se apoia na anterior.",
+      "13. Posso criar formas difíceis para métodos tradicionais.",
+      "14. Peças precisam ser modeladas em três dimensões.",
+      "15. Um bico aquecido aparece em muitos modelos.",
+      "16. Às vezes necessito estruturas de suporte.",
+      "17. Não imprimo apenas tinta sobre papel.",
+      "18. Transformo projetos digitais em objetos físicos.",
+      "19. Meu nome contém um número e uma letra.",
+      "20. Transformo um modelo digital em objeto físico acrescentando camadas de material."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Semáforo", "respostas_alternativas": ["Sinal de trânsito", "Farol de trânsito"],
-    "dicas": ["1. Fico em espaços públicos.", "2. Ajudo a organizar movimentos.", "3. Preciso ser facilmente visto.", "4. Posso funcionar com temporizadores ou sensores.", "5. Algumas versões emitem sons.", "6. Posso ter formato específico para pedestres.", "7. Sou instalado em cruzamentos.", "8. Minha falha pode causar confusão no trânsito.", "9. AVANCE 2 CASAS", "10. Posso mostrar setas.", "11. Uma de minhas cores pede atenção.", "12. Outra cor indica que é preciso parar.", "13. Uma terceira autoriza seguir.", "14. Vermelho, amarelo e verde são minhas cores clássicas.", "15. Motoristas e pedestres obedecem aos meus sinais.", "16. Posso ficar pendurado ou preso a um poste.", "17. Também sou chamado de sinal luminoso.", "18. Coordeno a passagem de veículos.", "19. Tenho luzes que acendem em sequência.", "20. Sou um semáforo."]
+    "categoria": "Coisa",
+    "resposta": "Semáforo",
+    "respostas_alternativas": [
+      "Sinal de trânsito",
+      "Farol de trânsito"
+    ],
+    "dicas": [
+      "1. Fico em espaços públicos.",
+      "2. Ajudo a organizar movimentos.",
+      "3. Preciso ser facilmente visto.",
+      "4. Posso funcionar com temporizadores ou sensores.",
+      "5. Algumas versões emitem sons.",
+      "6. Posso ter formato específico para pedestres.",
+      "7. Sou instalado em cruzamentos.",
+      "8. Minha falha pode causar confusão no trânsito.",
+      "9. AVANCE 2 CASAS",
+      "10. Posso mostrar setas.",
+      "11. Uma de minhas cores pede atenção.",
+      "12. Outra cor indica que é preciso parar.",
+      "13. Uma terceira autoriza seguir.",
+      "14. Vermelho, amarelo e verde são minhas cores clássicas.",
+      "15. Motoristas e pedestres obedecem aos meus sinais.",
+      "16. Posso ficar pendurado ou preso a um poste.",
+      "17. Também sou chamado de sinal luminoso.",
+      "18. Coordeno a passagem de veículos.",
+      "19. Tenho luzes que acendem em sequência.",
+      "20. Minhas luzes coordenam a passagem de veículos e pedestres."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Satélite artificial", "respostas_alternativas": ["Satélite", "Satélite espacial"],
-    "dicas": ["1. Sou construído por seres humanos.", "2. Trabalho longe da superfície terrestre.", "3. Preciso ser lançado por um foguete.", "4. Posso ter painéis solares.", "5. Minha trajetória é calculada com precisão.", "6. Alguns de meus modelos estudam o clima.", "7. Outros observam oceanos, florestas e cidades.", "8. Posso retransmitir sinais.", "9. PERCA A VEZ", "10. A comunicação e a televisão dependem de muitos de meus exemplares.", "11. Sistemas de navegação usam constelações de objetos como eu.", "12. O Sputnik 1 foi o primeiro de minha espécie colocado em órbita.", "13. Comecei a era espacial em 1957.", "14. Posso orbitar a Terra ou outros astros.", "15. Não sou uma lua natural.", "16. Minha vida útil pode terminar como lixo espacial.", "17. Antenas permitem minha comunicação com estações no solo.", "18. Giro ao redor de um corpo celeste.", "19. Fui feito para cumprir missões no espaço.", "20. Sou um satélite artificial."]
+    "categoria": "Coisa",
+    "resposta": "Satélite artificial",
+    "respostas_alternativas": [
+      "Satélite",
+      "Satélite espacial"
+    ],
+    "dicas": [
+      "1. Sou construído por seres humanos.",
+      "2. Trabalho longe da superfície terrestre.",
+      "3. Preciso ser lançado por um foguete.",
+      "4. Posso ter painéis solares.",
+      "5. Minha trajetória é calculada com precisão.",
+      "6. Alguns de meus modelos estudam o clima.",
+      "7. Outros observam oceanos, florestas e cidades.",
+      "8. Posso retransmitir sinais.",
+      "9. PERCA A VEZ",
+      "10. A comunicação e a televisão dependem de muitos de meus exemplares.",
+      "11. Sistemas de navegação usam constelações de objetos como eu.",
+      "12. O Sputnik 1 foi o primeiro de minha espécie colocado em órbita.",
+      "13. Comecei a era espacial em 1957.",
+      "14. Posso orbitar a Terra ou outros astros.",
+      "15. Não sou uma lua natural.",
+      "16. Minha vida útil pode terminar como lixo espacial.",
+      "17. Antenas permitem minha comunicação com estações no solo.",
+      "18. Giro ao redor de um corpo celeste.",
+      "19. Fui feito para cumprir missões no espaço.",
+      "20. Posso retransmitir sinais enquanto permaneço em órbita de um corpo celeste."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Cafeteira", "respostas_alternativas": ["Máquina de café"],
-    "dicas": ["1. Sou encontrada em casas e escritórios.", "2. Tenho modelos simples e automáticos.", "3. Costumo ser usada pela manhã.", "4. Água é essencial para meu funcionamento.", "5. Algumas versões usam filtros de papel.", "6. Outras trabalham com cápsulas.", "7. Posso possuir uma jarra.", "8. O calor participa de meu processo.", "9. AVANCE 2 CASAS", "10. Modelos italianos podem ir diretamente ao fogão.", "11. Algumas máquinas produzem alta pressão.", "12. Posso preparar espresso.", "13. Há versões que moem grãos.", "14. Um aroma forte costuma anunciar meu uso.", "15. Minha bebida pode receber leite ou açúcar.", "16. Preciso ser limpa para evitar resíduos.", "17. Transformo água e pó em uma bebida.", "18. Trabalho com grãos torrados e moídos.", "19. Meu nome deriva da bebida que preparo.", "20. Sou uma cafeteira."]
+    "categoria": "Coisa",
+    "resposta": "Cafeteira",
+    "respostas_alternativas": [
+      "Máquina de café"
+    ],
+    "dicas": [
+      "1. Sou encontrada em casas e escritórios.",
+      "2. Tenho modelos simples e automáticos.",
+      "3. Costumo ser usada pela manhã.",
+      "4. Água é essencial para meu funcionamento.",
+      "5. Algumas versões usam filtros de papel.",
+      "6. Outras trabalham com cápsulas.",
+      "7. Posso possuir uma jarra.",
+      "8. O calor participa de meu processo.",
+      "9. AVANCE 2 CASAS",
+      "10. Modelos italianos podem ir diretamente ao fogão.",
+      "11. Algumas máquinas produzem alta pressão.",
+      "12. Posso preparar espresso.",
+      "13. Há versões que moem grãos.",
+      "14. Um aroma forte costuma anunciar meu uso.",
+      "15. Minha bebida pode receber leite ou açúcar.",
+      "16. Preciso ser limpa para evitar resíduos.",
+      "17. Transformo água e pó em uma bebida.",
+      "18. Trabalho com grãos torrados e moídos.",
+      "19. Meu nome deriva da bebida que preparo.",
+      "20. Posso usar água aquecida para extrair uma bebida de grãos moídos."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Código QR", "respostas_alternativas": ["QR Code", "Quick Response Code"],
-    "dicas": ["1. Fui criado no Japão.", "2. Surgi na década de 1990.", "3. Fui usado inicialmente na indústria automotiva.", "4. Posso ser impresso ou mostrado em uma tela.", "5. Armazeno dados em duas dimensões.", "6. Continuo legível mesmo com pequenas partes danificadas.", "7. Tenho áreas quadradas de referência nos cantos.", "8. Costumo ser preto e branco.", "9. PERCA A VEZ", "10. Câmeras de celulares conseguem me interpretar.", "11. Posso abrir um endereço na internet.", "12. Também posso carregar contatos ou dados de pagamento.", "13. Fiquei comum em cardápios digitais.", "14. PIX frequentemente usa minha imagem.", "15. Sou parente mais complexo do código de barras.", "16. Meu nome abrevia uma expressão em inglês.", "17. Essa expressão significa resposta rápida.", "18. Minha aparência lembra um mosaico de pequenos quadrados.", "19. Sou escaneado, não digitado.", "20. Sou um código QR."]
+    "categoria": "Coisa",
+    "resposta": "Código QR",
+    "respostas_alternativas": [
+      "QR Code",
+      "Quick Response Code"
+    ],
+    "dicas": [
+      "1. Fui criado no Japão.",
+      "2. Surgi na década de 1990.",
+      "3. Fui usado inicialmente na indústria automotiva.",
+      "4. Posso ser impresso ou mostrado em uma tela.",
+      "5. Armazeno dados em duas dimensões.",
+      "6. Continuo legível mesmo com pequenas partes danificadas.",
+      "7. Tenho áreas quadradas de referência nos cantos.",
+      "8. Costumo ser preto e branco.",
+      "9. PERCA A VEZ",
+      "10. Câmeras de celulares conseguem me interpretar.",
+      "11. Posso abrir um endereço na internet.",
+      "12. Também posso carregar contatos ou dados de pagamento.",
+      "13. Fiquei comum em cardápios digitais.",
+      "14. PIX frequentemente usa minha imagem.",
+      "15. Sou parente mais complexo do código de barras.",
+      "16. Meu nome abrevia uma expressão em inglês.",
+      "17. A expressão inglesa que me deu origem significa resposta rápida.",
+      "18. Minha aparência lembra um mosaico de pequenos quadrados.",
+      "19. Sou escaneado, não digitado.",
+      "20. Meus pequenos quadrados podem ser lidos pela câmera de um celular."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Drone", "respostas_alternativas": ["Veículo aéreo não tripulado", "VANT"],
-    "dicas": ["1. Posso ter uso recreativo ou profissional.", "2. Existem versões pequenas e grandes.", "3. Baterias alimentam muitos de meus modelos.", "4. Posso ser controlado à distância.", "5. Alguns de mim seguem rotas programadas.", "6. Preciso respeitar regras de espaço aéreo.", "7. Posso carregar sensores.", "8. Sou usado para inspeção de áreas difíceis.", "9. AVANCE 2 CASAS", "10. Agricultores podem me usar para observar plantações.", "11. Equipes de resgate podem me empregar em buscas.", "12. Muitos modelos possuem câmera.", "13. Produzo imagens aéreas.", "14. Quatro hélices são comuns em versões populares.", "15. O nome quadricóptero descreve parte de minha família.", "16. Voo sem piloto a bordo.", "17. Posso pairar no ar.", "18. Meu nome também designa um zumbido contínuo em inglês.", "19. Sou uma aeronave não tripulada.", "20. Sou um drone."]
+    "categoria": "Coisa",
+    "resposta": "Drone",
+    "respostas_alternativas": [
+      "Veículo aéreo não tripulado",
+      "VANT"
+    ],
+    "dicas": [
+      "1. Posso ter uso recreativo ou profissional.",
+      "2. Existem versões pequenas e grandes.",
+      "3. Baterias alimentam muitos de meus modelos.",
+      "4. Posso ser controlado à distância.",
+      "5. Alguns de mim seguem rotas programadas.",
+      "6. Preciso respeitar regras de espaço aéreo.",
+      "7. Posso carregar sensores.",
+      "8. Sou usado para inspeção de áreas difíceis.",
+      "9. AVANCE 2 CASAS",
+      "10. Agricultores podem me usar para observar plantações.",
+      "11. Equipes de resgate podem me empregar em buscas.",
+      "12. Muitos modelos possuem câmera.",
+      "13. Produzo imagens aéreas.",
+      "14. Quatro hélices são comuns em versões populares.",
+      "15. O nome quadricóptero descreve parte de minha família.",
+      "16. Voo sem piloto a bordo.",
+      "17. Posso pairar no ar.",
+      "18. Meu nome também designa um zumbido contínuo em inglês.",
+      "19. Sou uma aeronave não tripulada.",
+      "20. Posso ser pilotado à distância para produzir imagens aéreas."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Piano", "respostas_alternativas": ["Pianoforte"],
-    "dicas": ["1. Fui desenvolvido na Europa.", "2. Tenho modelos verticais e de cauda.", "3. Sou grande demais para caber no bolso.", "4. Preciso ser afinado.", "5. Madeira e metal fazem parte de minha construção.", "6. Posso ser acústico ou digital.", "7. Três pedais aparecem em muitos modelos.", "8. Participo de música clássica, jazz e pop.", "9. PERCA A VEZ", "10. Chopin compôs muitas obras para mim.", "11. Beethoven também escreveu peças famosas para mim.", "12. Um mecanismo interno usa pequenos martelos.", "13. Esses martelos atingem cordas.", "14. Meu som pode ser forte ou suave conforme o toque.", "15. Meu nome antigo combina palavras italianas para suave e forte.", "16. Tenho teclas pretas e brancas.", "17. Um modelo moderno costuma ter 88 teclas.", "18. Sou tocado com as duas mãos.", "19. Sou um instrumento musical de teclado.", "20. Sou um piano."]
+    "categoria": "Coisa",
+    "resposta": "Piano",
+    "respostas_alternativas": [
+      "Pianoforte"
+    ],
+    "dicas": [
+      "1. Fui desenvolvido na Europa.",
+      "2. Tenho modelos verticais e de cauda.",
+      "3. Sou grande demais para caber no bolso.",
+      "4. Preciso ser afinado.",
+      "5. Madeira e metal fazem parte de minha construção.",
+      "6. Posso ser acústico ou digital.",
+      "7. Três pedais aparecem em muitos modelos.",
+      "8. Participo de música clássica, jazz e pop.",
+      "9. PERCA A VEZ",
+      "10. Chopin compôs muitas obras para mim.",
+      "11. Beethoven também escreveu peças famosas para mim.",
+      "12. Um mecanismo interno usa pequenos martelos.",
+      "13. Esses martelos atingem cordas.",
+      "14. Meu som pode ser forte ou suave conforme o toque.",
+      "15. Meu nome antigo combina palavras italianas para suave e forte.",
+      "16. Tenho teclas pretas e brancas.",
+      "17. Um modelo moderno costuma ter 88 teclas.",
+      "18. Sou tocado com as duas mãos.",
+      "19. Sou um instrumento musical de teclado.",
+      "20. Meus martelos internos atingem cordas quando minhas teclas são pressionadas."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Telescópio", "respostas_alternativas": ["Luneta astronômica"],
-    "dicas": ["1. Posso ser pequeno ou ocupar um grande observatório.", "2. Uso princípios da óptica.", "3. Minhas lentes ou espelhos precisam de precisão.", "4. Alguns modelos funcionam fora da atmosfera.", "5. A poluição luminosa dificulta meu trabalho.", "6. Ajudo cientistas e observadores amadores.", "7. Galileu aperfeiçoou um instrumento de minha família.", "8. Com ele, observou luas de Júpiter.", "9. AVANCE 2 CASAS", "10. Modelos refletores usam espelhos.", "11. Modelos refratores usam lentes.", "12. Posso detectar luz invisível ao olho humano.", "13. Hubble e James Webb são exemplares espaciais.", "14. Permito estudar objetos muito distantes.", "15. Estrelas, planetas e galáxias são meus alvos.", "16. Minha abertura influencia quanta luz coleto.", "17. Não serve apenas para aumentar imagens.", "18. Sou essencial para a astronomia.", "19. Aponto geralmente para o céu.", "20. Sou um telescópio."]
+    "categoria": "Coisa",
+    "resposta": "Telescópio",
+    "respostas_alternativas": [
+      "Luneta astronômica"
+    ],
+    "dicas": [
+      "1. Posso ser pequeno ou ocupar um grande observatório.",
+      "2. Uso princípios da óptica.",
+      "3. Minhas lentes ou espelhos precisam de precisão.",
+      "4. Alguns modelos funcionam fora da atmosfera.",
+      "5. A poluição luminosa dificulta meu trabalho.",
+      "6. Ajudo cientistas e observadores amadores.",
+      "7. Galileu aperfeiçoou um instrumento de minha família.",
+      "8. Com ele, observou luas de Júpiter.",
+      "9. AVANCE 2 CASAS",
+      "10. Modelos refletores usam espelhos.",
+      "11. Modelos refratores usam lentes.",
+      "12. Posso detectar luz invisível ao olho humano.",
+      "13. Hubble e James Webb são exemplares espaciais.",
+      "14. Permito estudar objetos muito distantes.",
+      "15. Estrelas, planetas e galáxias são meus alvos.",
+      "16. Minha abertura influencia quanta luz coleto.",
+      "17. Não serve apenas para aumentar imagens.",
+      "18. Sou essencial para a astronomia.",
+      "19. Aponto geralmente para o céu.",
+      "20. Ajudo a observar objetos celestes que parecem pequenos ou pouco luminosos."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Máquina de lavar", "respostas_alternativas": ["Lavadora de roupas", "Máquina de lavar roupa"],
-    "dicas": ["1. Sou um eletrodoméstico.", "2. Preciso de água e energia.", "3. Fico com frequência em uma área de serviço.", "4. Tenho ciclos de diferentes durações.", "5. Posso ter abertura frontal ou superior.", "6. Um tambor gira em meu interior.", "7. Uso sabão e às vezes amaciante.", "8. Preciso de entrada de água e saída para o esgoto.", "9. PERCA A VEZ", "10. Minha capacidade costuma ser medida em quilos.", "11. Posso centrifugar.", "12. Modelos combinados também secam.", "13. Roupas delicadas exigem programas especiais.", "14. Economizo trabalho manual doméstico.", "15. Removo sujeira com água e movimento.", "16. Não devo receber objetos esquecidos nos bolsos.", "17. Meias podem parecer desaparecer em meu uso cotidiano.", "18. Cuido de tecidos usados no corpo e na casa.", "19. Meu nome descreve a tarefa que realizo.", "20. Sou uma máquina de lavar roupas."]
+    "categoria": "Coisa",
+    "resposta": "Máquina de lavar",
+    "respostas_alternativas": [
+      "Lavadora de roupas",
+      "Máquina de lavar roupa"
+    ],
+    "dicas": [
+      "1. Sou um eletrodoméstico.",
+      "2. Preciso de água e energia.",
+      "3. Fico com frequência em uma área de serviço.",
+      "4. Tenho ciclos de diferentes durações.",
+      "5. Posso ter abertura frontal ou superior.",
+      "6. Um tambor gira em meu interior.",
+      "7. Uso sabão e às vezes amaciante.",
+      "8. Preciso de entrada de água e saída para o esgoto.",
+      "9. PERCA A VEZ",
+      "10. Minha capacidade costuma ser medida em quilos.",
+      "11. Posso centrifugar.",
+      "12. Modelos combinados também secam.",
+      "13. Roupas delicadas exigem programas especiais.",
+      "14. Economizo trabalho manual doméstico.",
+      "15. Removo sujeira com água e movimento.",
+      "16. Não devo receber objetos esquecidos nos bolsos.",
+      "17. Meias podem parecer desaparecer em meu uso cotidiano.",
+      "18. Cuido de tecidos usados no corpo e na casa.",
+      "19. Meu nome descreve a tarefa que realizo.",
+      "20. Um tambor gira para movimentar roupas durante a limpeza."
+    ]
   },
   {
-    "categoria": "Coisa", "resposta": "Câmera fotográfica", "respostas_alternativas": ["Câmera", "Máquina fotográfica"],
-    "dicas": ["1. Tenho versões analógicas e digitais.", "2. Posso ser muito pequena ou profissional.", "3. Uso luz para registrar informações.", "4. Uma abertura controla parte da luz que recebo.", "5. Um obturador controla o tempo de exposição.", "6. Minha lente pode ser trocada em alguns modelos.", "7. Filmes eram comuns antes dos sensores digitais.", "8. A palavra foco é importante para mim.", "9. AVANCE 2 CASAS", "10. Posso usar flash em ambientes escuros.", "11. Memórias eletrônicas guardam meus arquivos modernos.", "12. Celulares incorporaram minhas funções.", "13. Retratos e paisagens podem ser feitos comigo.", "14. Tenho modos automáticos e manuais.", "15. Minha resolução pode ser medida em megapixels.", "16. Algumas de mim também gravam vídeo.", "17. Um tripé pode me manter estável.", "18. Congelo visualmente um instante.", "19. Produzo fotografias.", "20. Sou uma câmera fotográfica."]
+    "categoria": "Coisa",
+    "resposta": "Câmera fotográfica",
+    "respostas_alternativas": [
+      "Câmera",
+      "Máquina fotográfica"
+    ],
+    "dicas": [
+      "1. Tenho versões analógicas e digitais.",
+      "2. Posso ser muito pequena ou profissional.",
+      "3. Uso luz para registrar informações.",
+      "4. Uma abertura controla parte da luz que recebo.",
+      "5. Um obturador controla o tempo de exposição.",
+      "6. Minha lente pode ser trocada em alguns modelos.",
+      "7. Filmes eram comuns antes dos sensores digitais.",
+      "8. A palavra foco é importante para mim.",
+      "9. AVANCE 2 CASAS",
+      "10. Posso usar flash em ambientes escuros.",
+      "11. Memórias eletrônicas guardam meus arquivos modernos.",
+      "12. Celulares incorporaram minhas funções.",
+      "13. Retratos e paisagens podem ser feitos comigo.",
+      "14. Tenho modos automáticos e manuais.",
+      "15. Minha resolução pode ser medida em megapixels.",
+      "16. Algumas de mim também gravam vídeo.",
+      "17. Um tripé pode me manter estável.",
+      "18. Congelo visualmente um instante.",
+      "19. Produzo fotografias.",
+      "20. Registro imagens por meio da luz que atravessa uma lente."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1789", "respostas_alternativas": ["Mil setecentos e oitenta e nove"],
-    "dicas": ["1. George Washington iniciou seu primeiro mandato presidencial.", "2. A Constituição dos Estados Unidos já estava em vigor.", "3. A Inconfidência Mineira foi reprimida no Brasil colonial.", "4. Tiradentes foi preso.", "5. A Austrália começava a receber assentamentos britânicos.", "6. A máquina a vapor impulsionava mudanças econômicas.", "7. A sociedade francesa ainda era dividida em estados.", "8. Luís XVI governava a França.", "9. AVANCE 2 CASAS", "10. Os Estados Gerais foram convocados.", "11. Representantes do Terceiro Estado fizeram o Juramento do Jogo da Péla.", "12. A Declaração dos Direitos do Homem e do Cidadão foi aprovada.", "13. Privilégios feudais foram abolidos na França.", "14. A Marcha sobre Versalhes levou a família real a Paris.", "15. Uma fortaleza-prisão parisiense foi atacada.", "16. Esse ataque ocorreu em 14 de julho.", "17. A Queda da Bastilha tornou-se símbolo de uma revolução.", "18. Começou a Revolução Francesa.", "19. O século XVIII estava perto do fim.", "20. A Queda da Bastilha marcou o início de uma nova era política."]
+    "categoria": "Ano",
+    "resposta": "1789",
+    "respostas_alternativas": [
+      "Mil setecentos e oitenta e nove"
+    ],
+    "dicas": [
+      "1. George Washington iniciou seu primeiro mandato presidencial.",
+      "2. A Constituição dos Estados Unidos já estava em vigor.",
+      "3. A Inconfidência Mineira foi reprimida no Brasil colonial.",
+      "4. Tiradentes foi preso.",
+      "5. A Austrália começava a receber assentamentos britânicos.",
+      "6. A máquina a vapor impulsionava mudanças econômicas.",
+      "7. A sociedade francesa ainda era dividida em estados.",
+      "8. Luís XVI governava a França.",
+      "9. AVANCE 2 CASAS",
+      "10. Os Estados Gerais foram convocados.",
+      "11. Representantes do Terceiro Estado fizeram o Juramento do Jogo da Péla.",
+      "12. A Declaração dos Direitos do Homem e do Cidadão foi aprovada.",
+      "13. Privilégios feudais foram abolidos na França.",
+      "14. A Marcha sobre Versalhes levou a família real a Paris.",
+      "15. Uma fortaleza-prisão parisiense foi atacada.",
+      "16. A tomada da Bastilha ocorreu em 14 de julho deste ano.",
+      "17. A Queda da Bastilha tornou-se símbolo de uma revolução.",
+      "18. Começou a Revolução Francesa.",
+      "19. O século XVIII estava perto do fim.",
+      "20. A Queda da Bastilha marcou o início de uma nova era política."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1822", "respostas_alternativas": ["Mil oitocentos e vinte e dois"],
-    "dicas": ["1. O século XIX estava em suas primeiras décadas.", "2. A Revolução Industrial avançava na Europa.", "3. A Guerra de Independência da Grécia estava em andamento.", "4. Franz Schubert compôs sua Sinfonia Inacabada.", "5. Charles Babbage apresentou uma proposta de máquina diferencial.", "6. Jean-François Champollion anunciou a decifração dos hieróglifos egípcios.", "7. Portugal possuía uma monarquia constitucional em transformação.", "8. As Cortes portuguesas exigiam o retorno de um príncipe à Europa.", "9. PERCA A VEZ", "10. O Dia do Fico ocorreu em janeiro.", "11. O príncipe Pedro decidiu permanecer no Brasil.", "12. José Bonifácio teve papel político central.", "13. A princesa Leopoldina participou do processo de separação.", "14. Um grito simbólico ocorreu às margens do riacho Ipiranga.", "15. Esse acontecimento é lembrado em 7 de setembro.", "16. Dom Pedro foi aclamado imperador.", "17. O Brasil rompeu politicamente com Portugal.", "18. Foi declarada a Independência do Brasil.", "19. Dom Pedro I começou seu reinado.", "20. Foi o ano do grito às margens do Ipiranga."]
+    "categoria": "Ano",
+    "resposta": "1822",
+    "respostas_alternativas": [
+      "Mil oitocentos e vinte e dois"
+    ],
+    "dicas": [
+      "1. O século XIX estava em suas primeiras décadas.",
+      "2. A Revolução Industrial avançava na Europa.",
+      "3. A Guerra de Independência da Grécia estava em andamento.",
+      "4. Franz Schubert compôs sua Sinfonia Inacabada.",
+      "5. Charles Babbage apresentou uma proposta de máquina diferencial.",
+      "6. Jean-François Champollion anunciou a decifração dos hieróglifos egípcios.",
+      "7. Portugal possuía uma monarquia constitucional em transformação.",
+      "8. As Cortes portuguesas exigiam o retorno de um príncipe à Europa.",
+      "9. PERCA A VEZ",
+      "10. O Dia do Fico ocorreu em janeiro.",
+      "11. O príncipe Pedro decidiu permanecer no Brasil.",
+      "12. José Bonifácio teve papel político central.",
+      "13. A princesa Leopoldina participou do processo de separação.",
+      "14. Um grito simbólico ocorreu às margens do riacho Ipiranga.",
+      "15. A independência do Brasil é comemorada em 7 de setembro deste ano.",
+      "16. Dom Pedro foi aclamado imperador.",
+      "17. O Brasil rompeu politicamente com Portugal.",
+      "18. Foi declarada a Independência do Brasil.",
+      "19. Dom Pedro I começou seu reinado.",
+      "20. Foi o ano do grito às margens do Ipiranga."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1929", "respostas_alternativas": ["Mil novecentos e vinte e nove"],
-    "dicas": ["1. O período entre guerras estava em andamento.", "2. Josef Stalin consolidava seu poder na União Soviética.", "3. O Tratado de Latrão criou o Estado da Cidade do Vaticano.", "4. A primeira cerimônia do Oscar foi realizada.", "5. O dirigível Graf Zeppelin completou uma viagem ao redor do mundo.", "6. Anne Frank nasceu.", "7. Tintim apareceu pela primeira vez nos quadrinhos.", "8. O filme O Cantor de Jazz já havia popularizado o cinema falado.", "9. AVANCE 2 CASAS", "10. Herbert Hoover assumiu a presidência dos Estados Unidos.", "11. A produção industrial norte-americana começou a cair.", "12. A especulação dominava o mercado de ações.", "13. Outubro foi marcado por fortes quedas em Wall Street.", "14. A Quinta-Feira Negra tornou-se uma expressão histórica.", "15. A Terça-Feira Negra agravou o pânico financeiro.", "16. Milhares de investidores perderam grandes quantias.", "17. A Bolsa de Valores de Nova York sofreu um colapso.", "18. Começou a Grande Depressão.", "19. A crise econômica espalhou-se pelo mundo.", "20. Foi o ano do colapso de Wall Street que desencadeou uma crise mundial."]
+    "categoria": "Ano",
+    "resposta": "1929",
+    "respostas_alternativas": [
+      "Mil novecentos e vinte e nove"
+    ],
+    "dicas": [
+      "1. O período entre guerras estava em andamento.",
+      "2. Josef Stalin consolidava seu poder na União Soviética.",
+      "3. O Tratado de Latrão criou o Estado da Cidade do Vaticano.",
+      "4. A primeira cerimônia do Oscar foi realizada.",
+      "5. O dirigível Graf Zeppelin completou uma viagem ao redor do mundo.",
+      "6. Anne Frank nasceu.",
+      "7. Tintim apareceu pela primeira vez nos quadrinhos.",
+      "8. O filme O Cantor de Jazz já havia popularizado o cinema falado.",
+      "9. AVANCE 2 CASAS",
+      "10. Herbert Hoover assumiu a presidência dos Estados Unidos.",
+      "11. A produção industrial norte-americana começou a cair.",
+      "12. A especulação dominava o mercado de ações.",
+      "13. Outubro foi marcado por fortes quedas em Wall Street.",
+      "14. A Quinta-Feira Negra tornou-se uma expressão histórica.",
+      "15. A Terça-Feira Negra agravou o pânico financeiro.",
+      "16. Milhares de investidores perderam grandes quantias.",
+      "17. A Bolsa de Valores de Nova York sofreu um colapso.",
+      "18. Começou a Grande Depressão.",
+      "19. A crise econômica espalhou-se pelo mundo.",
+      "20. Foi o ano do colapso de Wall Street que desencadeou uma crise mundial."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1964", "respostas_alternativas": ["Mil novecentos e sessenta e quatro"],
-    "dicas": ["1. Os Jogos Olímpicos foram realizados em Tóquio.", "2. Martin Luther King recebeu o Nobel da Paz.", "3. A Lei dos Direitos Civis foi aprovada nos Estados Unidos.", "4. Nelson Mandela foi condenado à prisão perpétua.", "5. O filme Mary Poppins chegou aos cinemas.", "6. Cassius Clay conquistou o título mundial dos pesos-pesados.", "7. Os Beatles apareceram no programa de Ed Sullivan.", "8. A banda britânica viveu o auge da Beatlemania.", "9. PERCA A VEZ", "10. A primeira versão da linguagem BASIC foi executada.", "11. O Brasil era governado por João Goulart no início do ano.", "12. Grandes manifestações políticas ocorreram no país.", "13. Tropas militares se movimentaram no fim de março.", "14. João Goulart deixou o poder.", "15. Humberto Castelo Branco assumiu a Presidência.", "16. Foi editado o primeiro Ato Institucional.", "17. Começou um regime autoritário que duraria duas décadas.", "18. O golpe militar ocorreu no Brasil.", "19. O país entrou no período da ditadura militar.", "20. Foi o ano em que começou a ditadura militar brasileira."]
+    "categoria": "Ano",
+    "resposta": "1964",
+    "respostas_alternativas": [
+      "Mil novecentos e sessenta e quatro"
+    ],
+    "dicas": [
+      "1. Os Jogos Olímpicos foram realizados em Tóquio.",
+      "2. Martin Luther King recebeu o Nobel da Paz.",
+      "3. A Lei dos Direitos Civis foi aprovada nos Estados Unidos.",
+      "4. Nelson Mandela foi condenado à prisão perpétua.",
+      "5. O filme Mary Poppins chegou aos cinemas.",
+      "6. Cassius Clay conquistou o título mundial dos pesos-pesados.",
+      "7. Os Beatles apareceram no programa de Ed Sullivan.",
+      "8. A banda britânica viveu o auge da Beatlemania.",
+      "9. PERCA A VEZ",
+      "10. A primeira versão da linguagem BASIC foi executada.",
+      "11. O Brasil era governado por João Goulart no início do ano.",
+      "12. Grandes manifestações políticas ocorreram no país.",
+      "13. Tropas militares se movimentaram no fim de março.",
+      "14. João Goulart deixou o poder.",
+      "15. Humberto Castelo Branco assumiu a Presidência.",
+      "16. Foi editado o primeiro Ato Institucional.",
+      "17. Começou um regime autoritário que duraria duas décadas.",
+      "18. O golpe militar ocorreu no Brasil.",
+      "19. O país entrou no período da ditadura militar.",
+      "20. Foi o ano em que começou a ditadura militar brasileira."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1970", "respostas_alternativas": ["Mil novecentos e setenta"],
-    "dicas": ["1. A primeira comemoração do Dia da Terra foi realizada.", "2. A missão Apollo 13 enfrentou uma grave emergência no espaço.", "3. Salvador Allende foi eleito no Chile.", "4. A banda Beatles anunciou sua separação.", "5. Jimi Hendrix e Janis Joplin morreram.", "6. A Boeing colocou o 747 em serviço comercial.", "7. O filme Love Story chegou aos cinemas.", "8. O Brasil vivia sob regime militar.", "9. AVANCE 2 CASAS", "10. A Copa do Mundo foi disputada no México.", "11. Pela primeira vez o torneio foi transmitido em cores para muitos países.", "12. Jairzinho marcou gols em todas as partidas de sua seleção.", "13. A Itália chegou à final.", "14. Pelé marcou de cabeça no jogo decisivo.", "15. Carlos Alberto Torres fez um gol após grande jogada coletiva.", "16. O Brasil venceu a final por 4 a 1.", "17. A seleção brasileira conquistou definitivamente a Taça Jules Rimet.", "18. O Brasil tornou-se tricampeão mundial de futebol.", "19. A equipe de Pelé é lembrada como uma das melhores da história.", "20. Foi o ano do tricampeonato mundial da seleção de Pelé."]
+    "categoria": "Ano",
+    "resposta": "1970",
+    "respostas_alternativas": [
+      "Mil novecentos e setenta"
+    ],
+    "dicas": [
+      "1. A primeira comemoração do Dia da Terra foi realizada.",
+      "2. A missão Apollo 13 enfrentou uma grave emergência no espaço.",
+      "3. Salvador Allende foi eleito no Chile.",
+      "4. A banda Beatles anunciou sua separação.",
+      "5. Jimi Hendrix e Janis Joplin morreram.",
+      "6. A Boeing colocou o 747 em serviço comercial.",
+      "7. O filme Love Story chegou aos cinemas.",
+      "8. O Brasil vivia sob regime militar.",
+      "9. AVANCE 2 CASAS",
+      "10. A Copa do Mundo foi disputada no México.",
+      "11. Pela primeira vez o torneio foi transmitido em cores para muitos países.",
+      "12. Jairzinho marcou gols em todas as partidas de sua seleção.",
+      "13. A Itália chegou à final.",
+      "14. Pelé marcou de cabeça no jogo decisivo.",
+      "15. Carlos Alberto Torres fez um gol após grande jogada coletiva.",
+      "16. O Brasil venceu a final por 4 a 1.",
+      "17. A seleção brasileira conquistou definitivamente a Taça Jules Rimet.",
+      "18. O Brasil tornou-se tricampeão mundial de futebol.",
+      "19. A equipe de Pelé é lembrada como uma das melhores da história.",
+      "20. Foi o ano do tricampeonato mundial da seleção de Pelé."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1977", "respostas_alternativas": ["Mil novecentos e setenta e sete"],
-    "dicas": ["1. Jimmy Carter assumiu a presidência dos Estados Unidos.", "2. As sondas Voyager 1 e 2 foram lançadas.", "3. A primeira Apple II chegou ao mercado.", "4. A Lei do Divórcio foi aprovada no Brasil.", "5. O jogador Pelé realizou sua partida de despedida.", "6. Elvis Presley morreu em Memphis.", "7. A banda Fleetwood Mac lançou Rumours.", "8. O punk rock ganhava força.", "9. PERCA A VEZ", "10. Um blecaute atingiu Nova York em julho.", "11. A rainha Elizabeth II celebrou seu jubileu de prata.", "12. Um filme de Steven Spielberg apresentou encontros com extraterrestres.", "13. Esse filme foi Contatos Imediatos do Terceiro Grau.", "14. Um jovem cineasta chamado George Lucas lançou uma aventura espacial.", "15. Luke Skywalker e Darth Vader chegaram aos cinemas.", "16. O primeiro filme de Star Wars estreou.", "17. O longa foi inicialmente chamado apenas Guerra nas Estrelas.", "18. O cinema de ficção científica viveu um marco cultural.", "19. A frase Que a Força esteja com você tornou-se famosa.", "20. Foi o ano em que o público conheceu Luke Skywalker no cinema."]
+    "categoria": "Ano",
+    "resposta": "1977",
+    "respostas_alternativas": [
+      "Mil novecentos e setenta e sete"
+    ],
+    "dicas": [
+      "1. Jimmy Carter assumiu a presidência dos Estados Unidos.",
+      "2. As sondas Voyager 1 e 2 foram lançadas.",
+      "3. A primeira Apple II chegou ao mercado.",
+      "4. A Lei do Divórcio foi aprovada no Brasil.",
+      "5. O jogador Pelé realizou sua partida de despedida.",
+      "6. Elvis Presley morreu em Memphis.",
+      "7. A banda Fleetwood Mac lançou Rumours.",
+      "8. O punk rock ganhava força.",
+      "9. PERCA A VEZ",
+      "10. Um blecaute atingiu Nova York em julho.",
+      "11. A rainha Elizabeth II celebrou seu jubileu de prata.",
+      "12. Um filme de Steven Spielberg apresentou encontros com extraterrestres.",
+      "13. O filme Contatos Imediatos do Terceiro Grau estreou nos cinemas neste ano.",
+      "14. Um jovem cineasta chamado George Lucas lançou uma aventura espacial.",
+      "15. Luke Skywalker e Darth Vader chegaram aos cinemas.",
+      "16. O primeiro filme de Star Wars estreou.",
+      "17. O longa foi inicialmente chamado apenas Guerra nas Estrelas.",
+      "18. O cinema de ficção científica viveu um marco cultural.",
+      "19. A frase Que a Força esteja com você tornou-se famosa.",
+      "20. Foi o ano em que o público conheceu Luke Skywalker no cinema."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1981", "respostas_alternativas": ["Mil novecentos e oitenta e um"],
-    "dicas": ["1. Ronald Reagan assumiu a presidência dos Estados Unidos.", "2. O papa João Paulo II sobreviveu a um atentado.", "3. O príncipe Charles casou-se com Diana Spencer.", "4. O ônibus espacial Columbia realizou seu primeiro voo.", "5. Médicos publicaram os primeiros relatos do que seria identificado como AIDS.", "6. Bob Marley morreu.", "7. O filme Carruagens de Fogo foi lançado.", "8. Os Caçadores da Arca Perdida chegou aos cinemas.", "9. AVANCE 2 CASAS", "10. A MTV iniciou suas transmissões.", "11. O primeiro videoclipe exibido na emissora foi Video Killed the Radio Star.", "12. A IBM apresentou seu computador pessoal.", "13. O termo PC começou a ganhar enorme projeção comercial.", "14. O jogo Donkey Kong chegou aos fliperamas.", "15. O personagem Mario apareceu ainda chamado Jumpman.", "16. A banda Queen gravou Under Pressure com David Bowie.", "17. A Fórmula 1 teve Nelson Piquet como campeão.", "18. Piquet conquistou seu primeiro título mundial.", "19. O início da década de 1980 marcou tecnologia e cultura pop.", "20. Foi o ano do primeiro título mundial de Nelson Piquet."]
+    "categoria": "Ano",
+    "resposta": "1981",
+    "respostas_alternativas": [
+      "Mil novecentos e oitenta e um"
+    ],
+    "dicas": [
+      "1. Ronald Reagan assumiu a presidência dos Estados Unidos.",
+      "2. O papa João Paulo II sobreviveu a um atentado.",
+      "3. O príncipe Charles casou-se com Diana Spencer.",
+      "4. O ônibus espacial Columbia realizou seu primeiro voo.",
+      "5. Médicos publicaram os primeiros relatos do que seria identificado como AIDS.",
+      "6. Bob Marley morreu.",
+      "7. O filme Carruagens de Fogo foi lançado.",
+      "8. Os Caçadores da Arca Perdida chegou aos cinemas.",
+      "9. AVANCE 2 CASAS",
+      "10. A MTV iniciou suas transmissões.",
+      "11. O primeiro videoclipe exibido na emissora foi Video Killed the Radio Star.",
+      "12. A IBM apresentou seu computador pessoal.",
+      "13. O termo PC começou a ganhar enorme projeção comercial.",
+      "14. O jogo Donkey Kong chegou aos fliperamas.",
+      "15. O personagem Mario apareceu ainda chamado Jumpman.",
+      "16. A banda Queen gravou Under Pressure com David Bowie.",
+      "17. A Fórmula 1 teve Nelson Piquet como campeão.",
+      "18. Piquet conquistou seu primeiro título mundial.",
+      "19. O início da década de 1980 marcou tecnologia e cultura pop.",
+      "20. Foi o ano do primeiro título mundial de Nelson Piquet."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1991", "respostas_alternativas": ["Mil novecentos e noventa e um"],
-    "dicas": ["1. A Guerra do Golfo terminou após a libertação do Kuwait.", "2. A Eslovênia e a Croácia declararam independência.", "3. Freddie Mercury morreu.", "4. A banda Nirvana lançou Nevermind.", "5. O filme O Silêncio dos Inocentes chegou aos cinemas.", "6. A Disney lançou A Bela e a Fera.", "7. Sonic apareceu pela primeira vez nos videogames.", "8. A World Wide Web começou a ser aberta ao público.", "9. PERCA A VEZ", "10. Ayrton Senna venceu pela primeira vez o Grande Prêmio do Brasil.", "11. Senna conquistou o tricampeonato mundial de Fórmula 1.", "12. O Mercosul foi criado pelo Tratado de Assunção.", "13. Boris Yeltsin tornou-se presidente da Rússia.", "14. Diversas repúblicas soviéticas proclamaram independência.", "15. Mikhail Gorbachev deixou a liderança no fim do ano.", "16. A bandeira soviética foi retirada do Kremlin.", "17. A União Soviética deixou de existir.", "18. A Guerra Fria chegou ao seu encerramento simbólico.", "19. Quinze novas repúblicas independentes substituíram uma federação.", "20. Foi o ano da dissolução da União Soviética."]
+    "categoria": "Ano",
+    "resposta": "1991",
+    "respostas_alternativas": [
+      "Mil novecentos e noventa e um"
+    ],
+    "dicas": [
+      "1. A Guerra do Golfo terminou após a libertação do Kuwait.",
+      "2. A Eslovênia e a Croácia declararam independência.",
+      "3. Freddie Mercury morreu.",
+      "4. A banda Nirvana lançou Nevermind.",
+      "5. O filme O Silêncio dos Inocentes chegou aos cinemas.",
+      "6. A Disney lançou A Bela e a Fera.",
+      "7. Sonic apareceu pela primeira vez nos videogames.",
+      "8. A World Wide Web começou a ser aberta ao público.",
+      "9. PERCA A VEZ",
+      "10. Ayrton Senna venceu pela primeira vez o Grande Prêmio do Brasil.",
+      "11. Senna conquistou o tricampeonato mundial de Fórmula 1.",
+      "12. O Mercosul foi criado pelo Tratado de Assunção.",
+      "13. Boris Yeltsin tornou-se presidente da Rússia.",
+      "14. Diversas repúblicas soviéticas proclamaram independência.",
+      "15. Mikhail Gorbachev deixou a liderança no fim do ano.",
+      "16. A bandeira soviética foi retirada do Kremlin.",
+      "17. A União Soviética deixou de existir.",
+      "18. A Guerra Fria chegou ao seu encerramento simbólico.",
+      "19. Quinze novas repúblicas independentes substituíram uma federação.",
+      "20. Foi o ano da dissolução da União Soviética."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1997", "respostas_alternativas": ["Mil novecentos e noventa e sete"],
-    "dicas": ["1. Hong Kong voltou à administração chinesa.", "2. A sonda Mars Pathfinder pousou em Marte.", "3. A ovelha Dolly foi apresentada ao mundo como clone de um mamífero adulto.", "4. O domínio google.com foi registrado.", "5. O primeiro livro de Harry Potter foi publicado no Reino Unido.", "6. O filme Homens de Preto chegou aos cinemas.", "7. A animação Hércules foi lançada pela Disney.", "8. A banda Hanson fez sucesso com MMMBop.", "9. AVANCE 2 CASAS", "10. A seleção brasileira venceu a Copa das Confederações.", "11. Gustavo Kuerten conquistou Roland Garros pela primeira vez.", "12. O jogador Ronaldo recebeu sua segunda Bola de Ouro.", "13. A princesa Diana morreu em um acidente em Paris.", "14. Milhões de pessoas acompanharam seu funeral.", "15. Um filme sobre um famoso naufrágio estreou em dezembro.", "16. Leonardo DiCaprio e Kate Winslet protagonizaram esse longa.", "17. Titanic tornou-se um fenômeno mundial.", "18. A música My Heart Will Go On marcou sua trilha sonora.", "19. O fim dos anos 1990 aproximava-se.", "20. Foi o ano da morte da princesa Diana e da estreia de Titanic."]
+    "categoria": "Ano",
+    "resposta": "1997",
+    "respostas_alternativas": [
+      "Mil novecentos e noventa e sete"
+    ],
+    "dicas": [
+      "1. Hong Kong voltou à administração chinesa.",
+      "2. A sonda Mars Pathfinder pousou em Marte.",
+      "3. A ovelha Dolly foi apresentada ao mundo como clone de um mamífero adulto.",
+      "4. O domínio google.com foi registrado.",
+      "5. O primeiro livro de Harry Potter foi publicado no Reino Unido.",
+      "6. O filme Homens de Preto chegou aos cinemas.",
+      "7. A animação Hércules foi lançada pela Disney.",
+      "8. A banda Hanson fez sucesso com MMMBop.",
+      "9. AVANCE 2 CASAS",
+      "10. A seleção brasileira venceu a Copa das Confederações.",
+      "11. Gustavo Kuerten conquistou Roland Garros pela primeira vez.",
+      "12. O jogador Ronaldo recebeu sua segunda Bola de Ouro.",
+      "13. A princesa Diana morreu em um acidente em Paris.",
+      "14. Milhões de pessoas acompanharam seu funeral.",
+      "15. Um filme sobre um famoso naufrágio estreou em dezembro.",
+      "16. Leonardo DiCaprio e Kate Winslet protagonizaram Titanic, lançado neste ano.",
+      "17. Titanic tornou-se um fenômeno mundial.",
+      "18. A música My Heart Will Go On marcou sua trilha sonora.",
+      "19. O fim dos anos 1990 aproximava-se.",
+      "20. Foi o ano da morte da princesa Diana e da estreia de Titanic."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "2001", "respostas_alternativas": ["Dois mil e um"],
-    "dicas": ["1. O século XXI começou para quem segue a contagem sem ano zero.", "2. A Wikipedia foi lançada.", "3. A Apple apresentou o primeiro iPod.", "4. A Microsoft lançou o primeiro Xbox.", "5. O filme Shrek chegou aos cinemas.", "6. O primeiro filme de O Senhor dos Anéis foi lançado.", "7. Harry Potter e a Pedra Filosofal estreou no cinema.", "8. O Brasil enfrentou uma crise de energia e racionamento.", "9. PERCA A VEZ", "10. O piloto Michael Schumacher conquistou mais um título de Fórmula 1.", "11. Dennis Tito tornou-se o primeiro turista espacial.", "12. A estação espacial Mir foi retirada de órbita.", "13. Ataques terroristas atingiram os Estados Unidos em setembro.", "14. Aviões foram lançados contra as torres do World Trade Center.", "15. O Pentágono também foi atingido.", "16. As Torres Gêmeas desabaram em Nova York.", "17. Os ataques de 11 de setembro mudaram a política mundial.", "18. Os Estados Unidos iniciaram a guerra no Afeganistão.", "19. A segurança aérea sofreu grandes transformações.", "20. Foi o ano marcado mundialmente pelos ataques de 11 de setembro."]
+    "categoria": "Ano",
+    "resposta": "2001",
+    "respostas_alternativas": [
+      "Dois mil e um"
+    ],
+    "dicas": [
+      "1. O século XXI começou para quem segue a contagem sem ano zero.",
+      "2. A Wikipedia foi lançada.",
+      "3. A Apple apresentou o primeiro iPod.",
+      "4. A Microsoft lançou o primeiro Xbox.",
+      "5. O filme Shrek chegou aos cinemas.",
+      "6. O primeiro filme de O Senhor dos Anéis foi lançado.",
+      "7. Harry Potter e a Pedra Filosofal estreou no cinema.",
+      "8. O Brasil enfrentou uma crise de energia e racionamento.",
+      "9. PERCA A VEZ",
+      "10. O piloto Michael Schumacher conquistou mais um título de Fórmula 1.",
+      "11. Dennis Tito tornou-se o primeiro turista espacial.",
+      "12. A estação espacial Mir foi retirada de órbita.",
+      "13. Ataques terroristas atingiram os Estados Unidos em setembro.",
+      "14. Aviões foram lançados contra as torres do World Trade Center.",
+      "15. O Pentágono também foi atingido.",
+      "16. As Torres Gêmeas desabaram em Nova York.",
+      "17. Os ataques de 11 de setembro mudaram a política mundial.",
+      "18. Os Estados Unidos iniciaram a guerra no Afeganistão.",
+      "19. A segurança aérea sofreu grandes transformações.",
+      "20. Foi o ano marcado mundialmente pelos ataques de 11 de setembro."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "2008", "respostas_alternativas": ["Dois mil e oito"],
-    "dicas": ["1. Os Jogos Olímpicos foram realizados em Pequim.", "2. Usain Bolt quebrou recordes nos 100 e 200 metros.", "3. Michael Phelps conquistou oito ouros olímpicos.", "4. O filme Homem de Ferro iniciou uma grande franquia de super-heróis.", "5. Batman: O Cavaleiro das Trevas chegou aos cinemas.", "6. O sistema Android apareceu em seu primeiro telefone comercial.", "7. O Spotify foi lançado ao público em alguns países.", "8. Um documento descrevendo o Bitcoin foi publicado.", "9. AVANCE 2 CASAS", "10. O Corinthians conquistou a Série B do Campeonato Brasileiro.", "11. Barack Obama venceu a eleição presidencial norte-americana.", "12. Tornou-se o primeiro afro-americano eleito para o cargo.", "13. A bolha imobiliária dos Estados Unidos estourou.", "14. O banco Lehman Brothers declarou falência.", "15. Mercados financeiros caíram em diversos países.", "16. Governos anunciaram grandes pacotes de resgate.", "17. O mundo enfrentou uma grave crise financeira.", "18. A recessão espalhou-se internacionalmente.", "19. A crise financeira ficou conhecida pelo ano em que atingiu seu auge.", "20. Foi o ano da eleição de Barack Obama e dos recordes de Usain Bolt em Pequim."]
+    "categoria": "Ano",
+    "resposta": "2008",
+    "respostas_alternativas": [
+      "Dois mil e oito"
+    ],
+    "dicas": [
+      "1. Os Jogos Olímpicos foram realizados em Pequim.",
+      "2. Usain Bolt quebrou recordes nos 100 e 200 metros.",
+      "3. Michael Phelps conquistou oito ouros olímpicos.",
+      "4. O filme Homem de Ferro iniciou uma grande franquia de super-heróis.",
+      "5. Batman: O Cavaleiro das Trevas chegou aos cinemas.",
+      "6. O sistema Android apareceu em seu primeiro telefone comercial.",
+      "7. O Spotify foi lançado ao público em alguns países.",
+      "8. Um documento descrevendo o Bitcoin foi publicado.",
+      "9. AVANCE 2 CASAS",
+      "10. O Corinthians conquistou a Série B do Campeonato Brasileiro.",
+      "11. Barack Obama venceu a eleição presidencial norte-americana.",
+      "12. Tornou-se o primeiro afro-americano eleito para o cargo.",
+      "13. A bolha imobiliária dos Estados Unidos estourou.",
+      "14. O banco Lehman Brothers declarou falência.",
+      "15. Mercados financeiros caíram em diversos países.",
+      "16. Governos anunciaram grandes pacotes de resgate.",
+      "17. O mundo enfrentou uma grave crise financeira.",
+      "18. A recessão espalhou-se internacionalmente.",
+      "19. A crise financeira ficou conhecida pelo ano em que atingiu seu auge.",
+      "20. Foi o ano da eleição de Barack Obama e dos recordes de Usain Bolt em Pequim."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "2012", "respostas_alternativas": ["Dois mil e doze"],
-    "dicas": ["1. Os Jogos Olímpicos foram realizados em Londres.", "2. Michael Phelps tornou-se o atleta olímpico mais medalhado.", "3. A sonda Curiosity pousou em Marte.", "4. Cientistas anunciaram a descoberta de uma partícula compatível com o bóson de Higgs.", "5. O Facebook realizou sua oferta pública inicial de ações.", "6. O filme Os Vingadores reuniu super-heróis nos cinemas.", "7. A música Gangnam Style virou fenômeno mundial.", "8. Felix Baumgartner saltou da estratosfera.", "9. PERCA A VEZ", "10. O furacão Sandy atingiu o Caribe e os Estados Unidos.", "11. O Corinthians conquistou a Copa Libertadores pela primeira vez.", "12. Depois venceu o Mundial de Clubes contra o Chelsea.", "13. A seleção brasileira feminina conquistou ouro olímpico no vôlei.", "14. A rainha Elizabeth II celebrou seu jubileu de diamante.", "15. O calendário maia gerou boatos sobre o fim do mundo.", "16. O filme final da saga Crepúsculo foi lançado.", "17. Minecraft ganhou versões para novos consoles e plataformas.", "18. A década de 2010 estava em seus primeiros anos.", "19. O último dia foi 31 de dezembro sem qualquer apocalipse.", "20. Foi o ano das Olimpíadas de Londres e do fenômeno Gangnam Style."]
+    "categoria": "Ano",
+    "resposta": "2012",
+    "respostas_alternativas": [
+      "Dois mil e doze"
+    ],
+    "dicas": [
+      "1. Os Jogos Olímpicos foram realizados em Londres.",
+      "2. Michael Phelps tornou-se o atleta olímpico mais medalhado.",
+      "3. A sonda Curiosity pousou em Marte.",
+      "4. Cientistas anunciaram a descoberta de uma partícula compatível com o bóson de Higgs.",
+      "5. O Facebook realizou sua oferta pública inicial de ações.",
+      "6. O filme Os Vingadores reuniu super-heróis nos cinemas.",
+      "7. A música Gangnam Style virou fenômeno mundial.",
+      "8. Felix Baumgartner saltou da estratosfera.",
+      "9. PERCA A VEZ",
+      "10. O furacão Sandy atingiu o Caribe e os Estados Unidos.",
+      "11. O Corinthians conquistou a Copa Libertadores pela primeira vez.",
+      "12. Depois venceu o Mundial de Clubes contra o Chelsea.",
+      "13. A seleção brasileira feminina conquistou ouro olímpico no vôlei.",
+      "14. A rainha Elizabeth II celebrou seu jubileu de diamante.",
+      "15. O calendário maia gerou boatos sobre o fim do mundo.",
+      "16. O filme final da saga Crepúsculo foi lançado.",
+      "17. Minecraft ganhou versões para novos consoles e plataformas.",
+      "18. A década de 2010 estava em seus primeiros anos.",
+      "19. O último dia foi 31 de dezembro sem qualquer apocalipse.",
+      "20. Foi o ano das Olimpíadas de Londres e do fenômeno Gangnam Style."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "2022", "respostas_alternativas": ["Dois mil e vinte e dois"],
-    "dicas": ["1. Os Jogos Olímpicos de Inverno foram realizados em Pequim.", "2. O telescópio James Webb divulgou suas primeiras imagens científicas.", "3. A Rússia iniciou uma invasão em grande escala da Ucrânia.", "4. A rainha Elizabeth II morreu após sete décadas de reinado.", "5. Charles III tornou-se rei.", "6. O filme Tudo em Todo Lugar ao Mesmo Tempo chegou aos cinemas.", "7. A palavra Wordle ganhou enorme popularidade.", "8. Elon Musk concluiu a compra do Twitter.", "9. AVANCE 2 CASAS", "10. Luiz Inácio Lula da Silva venceu a eleição presidencial brasileira.", "11. A Argentina conquistou a Finalíssima contra a Itália.", "12. Uma Copa do Mundo foi realizada entre novembro e dezembro.", "13. O torneio aconteceu pela primeira vez no Oriente Médio.", "14. O país-sede foi o Catar.", "15. A final foi disputada entre Argentina e França.", "16. Kylian Mbappé marcou três gols na decisão.", "17. Lionel Messi ergueu o troféu mundial.", "18. A Argentina tornou-se tricampeã do mundo.", "19. A Copa teve uma das finais mais emocionantes da história.", "20. Foi o ano em que Lionel Messi ergueu a taça mundial no Catar."]
+    "categoria": "Ano",
+    "resposta": "2022",
+    "respostas_alternativas": [
+      "Dois mil e vinte e dois"
+    ],
+    "dicas": [
+      "1. Os Jogos Olímpicos de Inverno foram realizados em Pequim.",
+      "2. O telescópio James Webb divulgou suas primeiras imagens científicas.",
+      "3. A Rússia iniciou uma invasão em grande escala da Ucrânia.",
+      "4. A rainha Elizabeth II morreu após sete décadas de reinado.",
+      "5. Charles III tornou-se rei.",
+      "6. O filme Tudo em Todo Lugar ao Mesmo Tempo chegou aos cinemas.",
+      "7. A palavra Wordle ganhou enorme popularidade.",
+      "8. Elon Musk concluiu a compra do Twitter.",
+      "9. AVANCE 2 CASAS",
+      "10. Luiz Inácio Lula da Silva venceu a eleição presidencial brasileira.",
+      "11. A Argentina conquistou a Finalíssima contra a Itália.",
+      "12. Uma Copa do Mundo foi realizada entre novembro e dezembro.",
+      "13. O torneio aconteceu pela primeira vez no Oriente Médio.",
+      "14. O país-sede foi o Catar.",
+      "15. A final foi disputada entre Argentina e França.",
+      "16. Kylian Mbappé marcou três gols na decisão.",
+      "17. Lionel Messi ergueu o troféu mundial.",
+      "18. A Argentina tornou-se tricampeã do mundo.",
+      "19. A Copa teve uma das finais mais emocionantes da história.",
+      "20. Foi o ano em que Lionel Messi ergueu a taça mundial no Catar."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1930", "respostas_alternativas": ["Mil novecentos e trinta"],
-    "dicas": ["1. A Grande Depressão afetava economias ao redor do mundo.", "2. Mahatma Gandhi liderou a Marcha do Sal.", "3. O planeta Plutão foi descoberto por Clyde Tombaugh.", "4. O dirigível britânico R101 sofreu um acidente.", "5. O personagem Betty Boop apareceu pela primeira vez.", "6. Getúlio Vargas disputou a Presidência do Brasil.", "7. Júlio Prestes venceu a eleição, mas não tomou posse.", "8. Uma revolução derrubou a República Velha.", "9. PERCA A VEZ", "10. Getúlio Vargas chegou ao poder.", "11. Uma competição internacional de futebol foi realizada no Uruguai.", "12. Apenas treze seleções participaram.", "13. O Brasil foi eliminado na primeira fase.", "14. Argentina e Uruguai chegaram à final.", "15. O Estádio Centenário recebeu a decisão.", "16. O Uruguai venceu por 4 a 2.", "17. Foi disputada a primeira Copa do Mundo de futebol.", "18. O país anfitrião também foi campeão.", "19. Uma nova década começou sob crise e mudanças políticas.", "20. Foi o ano da primeira Copa do Mundo de futebol."]
+    "categoria": "Ano",
+    "resposta": "1930",
+    "respostas_alternativas": [
+      "Mil novecentos e trinta"
+    ],
+    "dicas": [
+      "1. A Grande Depressão afetava economias ao redor do mundo.",
+      "2. Mahatma Gandhi liderou a Marcha do Sal.",
+      "3. O planeta Plutão foi descoberto por Clyde Tombaugh.",
+      "4. O dirigível britânico R101 sofreu um acidente.",
+      "5. O personagem Betty Boop apareceu pela primeira vez.",
+      "6. Getúlio Vargas disputou a Presidência do Brasil.",
+      "7. Júlio Prestes venceu a eleição, mas não tomou posse.",
+      "8. Uma revolução derrubou a República Velha.",
+      "9. PERCA A VEZ",
+      "10. Getúlio Vargas chegou ao poder.",
+      "11. Uma competição internacional de futebol foi realizada no Uruguai.",
+      "12. Apenas treze seleções participaram.",
+      "13. O Brasil foi eliminado na primeira fase.",
+      "14. Argentina e Uruguai chegaram à final.",
+      "15. O Estádio Centenário recebeu a decisão.",
+      "16. O Uruguai venceu por 4 a 2.",
+      "17. Foi disputada a primeira Copa do Mundo de futebol.",
+      "18. O país anfitrião também foi campeão.",
+      "19. Uma nova década começou sob crise e mudanças políticas.",
+      "20. Foi o ano da primeira Copa do Mundo de futebol."
+    ]
   },
   {
-    "categoria": "Ano", "resposta": "1950", "respostas_alternativas": ["Mil novecentos e cinquenta"],
-    "dicas": ["1. A Guerra da Coreia começou.", "2. A obra As Crônicas de Nárnia começou a ser publicada.", "3. A tira de quadrinhos Peanuts estreou.", "4. A Índia tornou-se oficialmente uma república.", "5. A televisão começava a chegar ao Brasil.", "6. A TV Tupi iniciou suas transmissões.", "7. O país construiu um enorme estádio no Rio de Janeiro.", "8. Esse estádio foi o Maracanã.", "9. AVANCE 2 CASAS", "10. A Copa do Mundo retornou após uma pausa causada pela guerra.", "11. O torneio foi realizado no Brasil.", "12. A seleção brasileira usava uniforme branco.", "13. A fase final foi disputada em formato de quadrangular.", "14. O Brasil precisava de um empate no último jogo.", "15. O Uruguai era o adversário no Maracanã.", "16. Friaça abriu o placar para o Brasil.", "17. Schiaffino empatou e Ghiggia marcou o gol decisivo.", "18. O Uruguai conquistou o título mundial.", "19. A derrota brasileira ficou conhecida como Maracanaço.", "20. Foi o ano do Maracanaço e da estreia da televisão brasileira."]
+    "categoria": "Ano",
+    "resposta": "1950",
+    "respostas_alternativas": [
+      "Mil novecentos e cinquenta"
+    ],
+    "dicas": [
+      "1. A Guerra da Coreia começou.",
+      "2. A obra As Crônicas de Nárnia começou a ser publicada.",
+      "3. A tira de quadrinhos Peanuts estreou.",
+      "4. A Índia tornou-se oficialmente uma república.",
+      "5. A televisão começava a chegar ao Brasil.",
+      "6. A TV Tupi iniciou suas transmissões.",
+      "7. O país construiu um enorme estádio no Rio de Janeiro.",
+      "8. O Maracanã recebeu a partida decisiva da Copa do Mundo masculina deste ano.",
+      "9. AVANCE 2 CASAS",
+      "10. A Copa do Mundo retornou após uma pausa causada pela guerra.",
+      "11. O torneio foi realizado no Brasil.",
+      "12. A seleção brasileira usava uniforme branco.",
+      "13. A fase final foi disputada em formato de quadrangular.",
+      "14. O Brasil precisava de um empate no último jogo.",
+      "15. O Uruguai era o adversário no Maracanã.",
+      "16. Friaça abriu o placar para o Brasil.",
+      "17. Schiaffino empatou e Ghiggia marcou o gol decisivo.",
+      "18. O Uruguai conquistou o título mundial.",
+      "19. A derrota brasileira ficou conhecida como Maracanaço.",
+      "20. Foi o ano do Maracanaço e da estreia da televisão brasileira."
+    ]
   }
 ]

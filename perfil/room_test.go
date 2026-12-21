@@ -136,7 +136,15 @@ func TestOrderRollAnimatesForTwoAndHalfSecondsThenShowsResult(t *testing.T) {
 	if !r.RollDie(second, start.Add(3500*time.Millisecond)) || !r.AdvanceExpired(start.Add(6*time.Second)) || !r.AdvanceExpired(start.Add(7*time.Second)) {
 		t.Fatal("segundo dado não concluiu")
 	}
-	if r.Phase != PhasePlay || r.Round != 1 {
+	for r.Phase == PhaseOrder {
+		now := time.Now().Add(time.Hour)
+		if !r.RollAnimating && !r.RollShowingResult {
+			r.RollDie(r.RollQueue[r.RollIndex], now)
+		}
+		r.AdvanceExpired(now.Add(3 * time.Second))
+		r.AdvanceExpired(now.Add(4 * time.Second))
+	}
+	if r.Phase != PhaseChooseCard || r.Round != 1 {
 		t.Fatalf("fase após os dados = %s, rodada %d", r.Phase, r.Round)
 	}
 }

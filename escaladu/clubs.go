@@ -2,7 +2,7 @@ package escaladu
 
 func init() {
 	Representatives = []Representative{
-		{"atletico", "Atlético Mineiro", "Clube", "🐓", "#161616", "#fff"},
+		{"atletico", "Atlético Mineiro", "Clube", "🐔", "#161616", "#fff"},
 		{"cruzeiro", "Cruzeiro", "Clube", "🦊", "#07347a", "#fff"},
 		{"corinthians", "Corinthians", "Clube", "🦅", "#fff", "#161616"},
 		{"palmeiras", "Palmeiras", "Clube", "🐷", "#087a3f", "#fff"},
@@ -26,7 +26,7 @@ func init() {
 		{"juventus", "Juventus", "Clube", "🦓", "#111", "#fff"},
 		{"inter", "Inter de Milão", "Clube", "🐍", "#07347a", "#111"},
 		{"milan", "Milan", "Clube", "👹", "#db2234", "#111"},
-		{"tottenham", "Tottenham", "Clube", "🐔", "#fff", "#07347a"},
+		{"tottenham", "Tottenham", "Clube", "🐓", "#fff", "#07347a"},
 		{"arsenal", "Arsenal", "Clube", "💣", "#db2234", "#fff"},
 		{"bahia", "Bahia", "Clube", "🇱🇷", "#1874cf", "#d32525"},
 		{"athletico", "Athletico Paranaense", "Clube", "🌪️", "#db2234", "#fff"},

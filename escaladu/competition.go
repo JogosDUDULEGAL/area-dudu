@@ -58,22 +58,7 @@ func (r *Room) validCompetition(limit, cup int) bool {
 	}
 	return limit == 0 || ((limit == 3 || limit == 5 || limit == 10) && limit <= n-1)
 }
-func (r *Room) competitionEditable() bool {
-	if r.Phase == PhaseLobby || r.Phase == PhaseTactics {
-		return true
-	}
-	if r.Phase != PhaseLeague || r.CurrentRound != 0 || len(r.CupRounds) > 0 {
-		return false
-	}
-	for _, round := range r.Rounds {
-		for _, f := range round {
-			if f.Started || f.Done {
-				return false
-			}
-		}
-	}
-	return true
-}
+func (r *Room) competitionEditable() bool { return r.Phase == PhaseLobby }
 func (r *Room) Competition(id string, limit, cup int) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()

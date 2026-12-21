@@ -177,12 +177,20 @@ func (r *Room) resolveAuction(now time.Time) {
 	if p := r.Players[r.HighBidder]; p != nil && r.canFit(p, r.CurrentAuction) {
 		p.Budget -= r.HighBid
 		p.Squad = append(p.Squad, SquadPlayer{Footballer: r.CurrentAuction, Price: r.HighBid})
-		p.PendingID = r.CurrentAuction.ID
+		p.PendingID = ""
 		r.HighBidder = ""
 		r.Sold[r.CurrentAuction.ID] = true
 		r.PhaseMessage = fmt.Sprintf("%s contratou %s por %d", p.Name, r.CurrentAuction.Name, r.HighBid)
-		r.PlacementDeadline = now.Add(30 * time.Second)
-		r.AuctionDeadline = time.Time{}
+		for i, pos := range formationByID(p.FormationID).Slots {
+			if p.Lineup[i] == "" && contains(r.CurrentAuction.Slots, pos) {
+				p.Lineup[i] = r.CurrentAuction.ID
+				if _, ok := r.completion(r.AuctionPool); ok {
+					break
+				}
+				p.Lineup[i] = ""
+			}
+		}
+		r.nextOffer(now)
 		return
 	}
 	r.nextOffer(now)

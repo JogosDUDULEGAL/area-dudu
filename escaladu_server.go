@@ -125,6 +125,7 @@ func handleEscalaWebSocket(w http.ResponseWriter, req *http.Request) {
 						}
 					}
 					room = createEscalaRoom()
+					room.HideOveralls = join.HideOveralls
 					room.Catalog = customCards
 					room.TemplateID = join.TemplateID
 				} else {

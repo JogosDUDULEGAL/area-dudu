@@ -44,10 +44,11 @@ type WSMessage struct {
 }
 
 type JoinMsg struct {
-	TemplateID string `json:"templateId"`
-	Name       string `json:"name"`
-	Code       string `json:"code"`
-	Token      string `json:"token"`
+	HideOveralls bool   `json:"hideOveralls"`
+	TemplateID   string `json:"templateId"`
+	Name         string `json:"name"`
+	Code         string `json:"code"`
+	Token        string `json:"token"`
 }
 
 type AnswerMsg struct {
@@ -405,6 +406,9 @@ func main() {
 	http.HandleFunc("/dusenhe/ws", handleDusenheWebSocket)
 	http.HandleFunc("/cor-du-que/ws", handleCorWS)
 	http.HandleFunc("/escaladu/templates", handleEscalaTemplates)
+	http.HandleFunc("/escaladu/account", handleEscalaAccount)
+	http.HandleFunc("/escaladu/auth/google", handleEscalaGoogleStart)
+	http.HandleFunc("/escaladu/auth/callback", handleEscalaGoogleCallback)
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
 		w.Header().Set("Content-Type", "text/plain; charset=utf-8")
 		w.WriteHeader(http.StatusOK)

@@ -265,6 +265,9 @@ func (r *Room) SetTactics(id string, t Tactics, confirm bool) bool {
 	if p == nil || !t.valid() || (r.Phase != PhaseTactics && r.Phase != PhaseLeague) {
 		return false
 	}
+	if r.Phase == PhaseLeague && (t.Conduct != p.Tactics.Conduct || t.Pressure != p.Tactics.Pressure || t.Tempo != p.Tactics.Tempo || t.Marking != p.Tactics.Marking || t.Offside != p.Tactics.Offside) {
+		return false
+	}
 	for _, f := range r.activeFixtures() {
 		if f.Started && !f.Done && (f.HomeID == id || f.AwayID == id) {
 			return false

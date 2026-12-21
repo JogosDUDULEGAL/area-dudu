@@ -26,6 +26,7 @@ const (
 	PhaseWriting       Phase = "writing"
 	PhaseVoting        Phase = "voting"
 	PhaseRevealAuthors Phase = "revealAuthors"
+	PhaseAuthorIntro   Phase = "authorIntro"
 	PhaseReveal        Phase = "reveal"
 	PhaseFinal         Phase = "final"
 )
@@ -266,6 +267,11 @@ func (r *Room) ExactVote(id, target string) bool {
 func (r *Room) AdvanceExpired(now time.Time) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
+	if r.Phase == PhaseAuthorIntro && !now.Before(r.Deadline) {
+		r.Phase = PhaseRevealAuthors
+		r.touch()
+		return true
+	}
 	if r.Phase != PhaseWriting || now.Before(r.Deadline) {
 		return false
 	}
@@ -311,6 +317,10 @@ func (r *Room) beginAuthorReveal() {
 	}
 	r.RevealIndex = 0
 	r.Phase = PhaseRevealAuthors
+	if r.Round == 1 {
+		r.Phase = PhaseAuthorIntro
+		r.Deadline = time.Now().Add(5 * time.Second)
+	}
 }
 func (r *Room) buildOptions() {
 	wrong := r.Deck[(r.DeckIndex+137)%len(r.Deck)]
@@ -459,6 +469,13 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 		opts := []map[string]any{}
 		for _, o := range r.Options {
 			x := map[string]any{"id": o.ID, "text": o.Text, "isOwn": o.OwnerID == id}
+			if r.Phase == PhaseRevealAuthors && o.OwnerID != "" {
+				n := indexOf(r.RevealOrder, o.OwnerID)
+				if n >= 0 && n < r.RevealIndex {
+					x["revealRank"] = n + 1
+					x["latestReveal"] = n == r.RevealIndex-1
+				}
+			}
 			ownerRevealed := r.Phase == PhaseReveal || (r.Phase == PhaseRevealAuthors && o.OwnerID != "" && indexOf(r.RevealOrder, o.OwnerID) < r.RevealIndex)
 			if ownerRevealed {
 				x["ownerName"] = o.OwnerName

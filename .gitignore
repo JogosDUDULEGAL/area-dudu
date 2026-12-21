@@ -4,3 +4,4 @@ bin/
 .env
 .ui-test/
 data/escaladu-custom.json
+data/escaladu-accounts.json

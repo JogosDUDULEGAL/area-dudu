@@ -135,7 +135,8 @@ type Standing struct {
 }
 
 type Room struct {
-	mu sync.RWMutex
+	HideOveralls bool
+	mu           sync.RWMutex
 
 	Code, PhaseMessage string
 	Phase              Phase
@@ -581,7 +582,33 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 		view["championId"] = r.ChampionID
 		view["championName"] = r.teamName(r.ChampionID)
 	}
+	view["serverNow"] = time.Now().UnixMilli()
+	view["hideOveralls"] = r.HideOveralls
+	if r.HideOveralls {
+		data, _ := json.Marshal(view)
+		var clean map[string]any
+		_ = json.Unmarshal(data, &clean)
+		hideOverallValues(clean)
+		return clean
+	}
 	return view
+}
+
+func hideOverallValues(v any) {
+	switch x := v.(type) {
+	case map[string]any:
+		for k, val := range x {
+			if k == "overall" {
+				x[k] = "?"
+			} else {
+				hideOverallValues(val)
+			}
+		}
+	case []any:
+		for _, val := range x {
+			hideOverallValues(val)
+		}
+	}
 }
 
 func (r *Room) fixtureViews(id string) []map[string]any {

@@ -51,6 +51,9 @@ func TestSevenUniqueRoundsAndHiddenScores(t *testing.T) {
 		if !r.Vote(a, "player-b") || !r.Vote(b, "official") {
 			t.Fatal("voto rejeitado")
 		}
+		if r.Phase == PhaseAuthorIntro {
+			r.AdvanceExpired(r.Deadline)
+		}
 		for r.Phase == PhaseRevealAuthors {
 			if !r.RevealAnswer(r.RevealOrder[r.RevealIndex]) {
 				t.Fatal("revelação rejeitada")
@@ -97,8 +100,14 @@ func TestRevealOrderRotatesEveryRound(t *testing.T) {
 		r.SubmitAnswer(b, "Resposta de Beto")
 		r.Vote(a, "player-b")
 		r.Vote(b, "official")
+		if r.Phase == PhaseAuthorIntro {
+			r.AdvanceExpired(r.Deadline)
+		}
 		if r.Phase != PhaseRevealAuthors || r.RevealOrder[0] != first {
 			t.Fatalf("rodada %d: ordem=%v", round+1, r.RevealOrder)
+		}
+		if r.Phase == PhaseAuthorIntro {
+			r.AdvanceExpired(r.Deadline)
 		}
 		for r.Phase == PhaseRevealAuthors {
 			r.RevealAnswer(r.RevealOrder[r.RevealIndex])
@@ -117,6 +126,9 @@ func TestAuthorsAndExactVotesAppearProgressively(t *testing.T) {
 	r.SubmitAnswer(b, "Resposta de Beto")
 	r.Vote(a, "player-b")
 	r.Vote(b, "official")
+	if r.Phase == PhaseAuthorIntro {
+		r.AdvanceExpired(r.Deadline)
+	}
 	before := r.ViewForPlayer(b)["options"].([]map[string]any)
 	for _, option := range before {
 		if option["ownerName"] != nil {

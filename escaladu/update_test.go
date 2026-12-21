@@ -32,11 +32,11 @@ func TestReservedAllInAndAutoPass(t *testing.T) {
 	if !r.Bid("0", -1) {
 		t.Fatal("all-in recusado")
 	}
-	if p.Budget != 4 || p.PendingID == "" {
+	if p.Budget != 4 || p.PendingID != "" || len(p.Squad) != 1 {
 		t.Fatalf("não resolveu automaticamente ou gastou reserva: %d", p.Budget)
 	}
-	if r.Bid("0", 1) {
-		t.Fatal("aumentou o próprio lance")
+	if r.AuctionIndex < 1 {
+		t.Fatal("a compra automática não avançou para a próxima oferta")
 	}
 }
 func TestNoBuyerWaitsOneAndHalfSeconds(t *testing.T) {

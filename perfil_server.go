@@ -211,7 +211,18 @@ func handlePerfilWebSocket(w http.ResponseWriter, r *http.Request) {
 			var guess struct {
 				Text string `json:"text"`
 			}
-			if room != nil && json.Unmarshal(msg.Data, &guess) == nil && room.SubmitGuess(playerID, guess.Text) {
+			if room != nil && json.Unmarshal(msg.Data, &guess) == nil {
+				if room.GuessWasUsed(guess.Text) {
+					perfilError(conn, "chute_repetido")
+				} else if room.SubmitGuess(playerID, guess.Text) {
+					broadcastPerfilView(room)
+				}
+			}
+		case "chooseCard":
+			var d struct {
+				Index int `json:"index"`
+			}
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.ChooseCard(playerID, d.Index) {
 				broadcastPerfilView(room)
 			}
 		case "pass":
