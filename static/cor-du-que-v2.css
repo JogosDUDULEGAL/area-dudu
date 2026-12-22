@@ -4,3 +4,5 @@
 @media(prefers-reduced-motion:reduce){.cue-sheet,.waiting-swatches i{animation:none!important}*{scroll-behavior:auto!important}}
 
 .cell.zone1:after,.cell.zone2:after{inset:auto 1px 1px auto;width:10px;height:11px;display:grid;place-items:center;padding:0;font-size:9px;border-radius:2px;background:#fff;color:#31243a}
+
+.guide-board{margin-top:28px}.guide-board .cell{cursor:default}@media(max-width:800px){.guide-board #minimap,.guide-board .board-panel>.hint,.guide-board [data-action=zoom]{display:none!important}}

@@ -991,6 +991,7 @@ func (r *Room) ViewForPlayer(playerID string) map[string]any {
 		view["choiceEndsAt"] = r.CardChoiceDeadline.UnixMilli()
 	}
 	if r.Phase == PhasePlay {
+		view["awaitingGuess"] = r.CanGuess
 		view["category"] = r.Current.Category
 		view["revealed"] = r.Revealed
 		view["usedHints"] = sortedHintNumbers(r.UsedHints)

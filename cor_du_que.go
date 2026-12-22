@@ -189,7 +189,7 @@ func (r *corRoom) view(id string) map[string]any {
 	v["confirmedCount"] = r.confirmedCount()
 	v["guessTotal"] = max(0, len(r.Players)-1)
 	v["hasGuessed"] = r.hasGuessed(id)
-	if r.Phase == "guess" {
+	if r.Phase == "guess" && id != r.giver() {
 		visible := []corGuess{}
 		for _, g := range r.Guesses {
 			if g.Pass != r.Pass || g.Player == id {
