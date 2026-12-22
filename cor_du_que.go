@@ -9,12 +9,15 @@ import (
 	"net/http"
 	"regexp"
 	"sort"
+	"strconv"
 	"strings"
 	"sync"
 	"time"
 )
 
 type corPlayer struct {
+	Color  string    `json:"color"`
+	Number int       `json:"number"`
 	ID     string    `json:"id"`
 	Name   string    `json:"name"`
 	Score  int       `json:"score"`
@@ -25,11 +28,13 @@ type corPlayer struct {
 	Last   int       `json:"-"`
 }
 type corGuess struct {
+	Pass   int    `json:"pass"`
 	Player string `json:"player"`
 	Cell   int    `json:"cell"`
 	Points int    `json:"points"`
 }
 type corRoom struct {
+	MatchID                          string
 	Code, Host, Phase                string
 	Players                          []*corPlayer
 	Conns                            map[string]*websocket.Conn
@@ -45,6 +50,53 @@ type corRoom struct {
 
 var corMu sync.Mutex
 var corRooms = map[string]*corRoom{}
+
+var corPastels = []string{"#f0aaa6", "#f5d978", "#a6cfba", "#a5cbe1", "#bbb0df", "#e5b8d3", "#c5dca4", "#e8b68b", "#a8d8d3", "#c9bdac", "#f1b9a5", "#b6c9ef", "#dcc6ef", "#d9df9f", "#e3acc0"}
+
+func (r *corRoom) assignProfile(p *corPlayer) {
+	available := []string{}
+	usedNumbers := map[int]bool{}
+	for _, c := range corPastels {
+		used := false
+		for _, q := range r.Players {
+			if q.Color == c {
+				used = true
+			}
+			usedNumbers[q.Number] = true
+		}
+		if !used {
+			available = append(available, c)
+		}
+	}
+	if len(available) == 0 {
+		available = corPastels
+	}
+	p.Color = available[rand.Intn(len(available))]
+	for n := 1; n <= 99; n++ {
+		if !usedNumbers[n] {
+			p.Number = n
+			return
+		}
+	}
+	p.Number = 0
+}
+func (r *corRoom) hasGuessed(id string) bool {
+	for _, g := range r.Guesses {
+		if g.Player == id && g.Pass == r.Pass {
+			return true
+		}
+	}
+	return false
+}
+func (r *corRoom) confirmedCount() int {
+	n := 0
+	for _, p := range r.Players {
+		if p.ID != r.giver() && r.hasGuessed(p.ID) {
+			n++
+		}
+	}
+	return n
+}
 
 func (r *corRoom) player(id string) *corPlayer {
 	for _, p := range r.Players {
@@ -133,6 +185,19 @@ func (r *corRoom) score() {
 }
 func (r *corRoom) view(id string) map[string]any {
 	v := map[string]any{"type": "state", "code": r.Code, "you": id, "host": r.Host, "phase": r.Phase, "players": r.Players, "round": r.Round, "total": r.Total, "clues": r.Clues, "guesses": r.Guesses, "pass": r.Pass, "giver": "", "turn": "", "target": -1, "delta": r.Delta}
+	v["matchId"] = r.MatchID
+	v["confirmedCount"] = r.confirmedCount()
+	v["guessTotal"] = max(0, len(r.Players)-1)
+	v["hasGuessed"] = r.hasGuessed(id)
+	if r.Phase == "guess" {
+		visible := []corGuess{}
+		for _, g := range r.Guesses {
+			if g.Pass != r.Pass || g.Player == id {
+				visible = append(visible, g)
+			}
+		}
+		v["guesses"] = visible
+	}
 	if r.Round > 0 {
 		v["giver"] = r.giver()
 	}
@@ -195,6 +260,7 @@ func (r *corRoom) action(id, action string, data json.RawMessage) error {
 		Cell   int
 		Text   string
 		Target string
+		Number string
 	}
 	_ = json.Unmarshal(data, &d)
 	p := r.player(id)
@@ -202,6 +268,20 @@ func (r *corRoom) action(id, action string, data json.RawMessage) error {
 		return fmt.Errorf("Entre novamente na sala")
 	}
 	switch action {
+	case "number":
+		if r.Phase != "lobby" {
+			return fmt.Errorf("Escolha seu número antes da partida começar")
+		}
+		if !regexp.MustCompile(`^\d{1,2}$`).MatchString(d.Number) {
+			return fmt.Errorf("Escolha um número de 0 a 99, sem letras ou vírgulas")
+		}
+		n, _ := strconv.Atoi(d.Number)
+		for _, other := range r.Players {
+			if other.ID != id && other.Number == n {
+				return fmt.Errorf("Esse número já foi escolhido. Que tal outro?")
+			}
+		}
+		p.Number = n
 	case "start":
 		if id != r.Host || r.Phase != "lobby" {
 			return fmt.Errorf("Aguarde o anfitrião")
@@ -209,7 +289,25 @@ func (r *corRoom) action(id, action string, data json.RawMessage) error {
 		if len(r.Players) < 3 {
 			return fmt.Errorf("São necessários pelo menos 3 jogadores")
 		}
+		if len(r.Players) > 15 {
+			return fmt.Errorf("Para começar, a sala pode ter até 15 jogadores")
+		}
 		r.Phase = "rules"
+		r.MatchID = uuid.NewString()
+		seenColors := map[string]bool{}
+		duplicate := false
+		for _, p := range r.Players {
+			if seenColors[p.Color] || p.Color == "" {
+				duplicate = true
+			}
+			seenColors[p.Color] = true
+		}
+		if duplicate {
+			order := rand.Perm(len(corPastels))
+			for i, p := range r.Players {
+				p.Color = corPastels[order[i]]
+			}
+		}
 		r.Used = map[string]bool{}
 		r.Round = 0
 		r.Total = len(r.Players)
@@ -275,20 +373,20 @@ func (r *corRoom) action(id, action string, data json.RawMessage) error {
 		}
 		r.score()
 	case "guess":
-		if r.Phase != "guess" || r.Order[r.Turn] != id {
-			return fmt.Errorf("Aguarde sua vez de marcar")
+		if r.Phase != "guess" || id == r.giver() || r.hasGuessed(id) {
+			return fmt.Errorf("Seu palpite desta etapa já foi confirmado ou você é o guia")
 		}
 		if d.Cell < 0 || d.Cell >= 480 {
 			return fmt.Errorf("Cor inválida")
 		}
 		for _, g := range r.Guesses {
-			if g.Cell == d.Cell {
-				return fmt.Errorf("Essa casa já tem um palpite")
+			if g.Player == id && g.Cell == d.Cell {
+				return fmt.Errorf("Tente uma nova cor no segundo palpite")
 			}
 		}
-		r.Guesses = append(r.Guesses, corGuess{Player: id, Cell: d.Cell})
+		r.Guesses = append(r.Guesses, corGuess{Player: id, Cell: d.Cell, Pass: r.Pass})
 		r.Turn++
-		if r.Turn >= len(r.Order) {
+		if r.confirmedCount() >= len(r.Players)-1 {
 			if r.Pass == 1 {
 				r.Pass = 2
 				r.Phase = "clue"
@@ -387,14 +485,14 @@ func handleCorWS(w http.ResponseWriter, req *http.Request) {
 				}
 			} else if r.Phase != "lobby" {
 				err = "A partida já começou"
-			} else if len(r.Players) >= 10 {
-				err = "Esta sala já tem 10 jogadores"
 			} else if strings.TrimSpace(d.Name) == "" || len([]rune(d.Name)) > 20 {
 				err = "Use um nome de 1 a 20 caracteres"
 			} else {
 				id = uuid.NewString()
 				d.Token = uuid.NewString()
-				r.Players = append(r.Players, &corPlayer{ID: id, Name: strings.TrimSpace(d.Name), Token: d.Token, Online: true})
+				p := &corPlayer{ID: id, Name: strings.TrimSpace(d.Name), Token: d.Token, Online: true}
+				r.assignProfile(p)
+				r.Players = append(r.Players, p)
 				if r.Host == "" {
 					r.Host = id
 				}

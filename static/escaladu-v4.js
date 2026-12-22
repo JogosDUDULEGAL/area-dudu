@@ -1,16 +1,17 @@
 // Navigation and presentation for the guided club → formation → auction → match flow.
 let nextSection='',lastScreenKey='',clubOrders=new Map(),showLeagueTable=false,overallsHidden=false,lastRoomPhase='',lastRoundComplete=false;
 const sendV4=send;
-send=function(type,data={}){if(type==='join')data={...data,hideOveralls:overallsHidden};sendV4(type,data)};
+send=function(type,data={}){sendV4(type,data)};
 const homeV4=home;
-home=function(){document.querySelector('#classicNav')?.remove();homeV4();const form=document.querySelector('.form');if(form){form.insertAdjacentHTML('beforeend',`<label class="overall-setting">Overall dos jogadores<select id="overallSetting"><option value="visible">Mostrar overalls</option><option value="hidden">Ocultar overalls (?)</option></select></label>`);document.querySelector('#overallSetting').value=overallsHidden?'hidden':'visible';document.querySelector('#overallSetting').onchange=e=>overallsHidden=e.target.value==='hidden'}};
+home=function(){document.querySelector('#classicNav')?.remove();homeV4()};
 const cardsV4=playerCards;
 playerCards=function(){return `<section id="teamCards"><h3 class="section-title">3 · Cartões dos técnicos</h3>${cardsV4()}</section>`};
 const lobbyV4=lobby;
 lobby=function(){lobbyV4();const selected=state.representatives[clubIndex%state.representatives.length],button=document.querySelector('#confirmClub');button.classList.toggle('confirmed',draft.representativeId===selected.ID);let original=button.onclick;button.onclick=()=>{nextSection='formation';original();scrollSection()};document.querySelectorAll('[data-form]').forEach(b=>{let old=b.onclick;b.onclick=()=>{nextSection='teams';old();scrollSection()}})};
-function scrollSection(){const target=nextSection==='formation'?document.querySelector('.formation-choices'):nextSection==='teams'?document.querySelector('#teamCards'):null;if(target){target.scrollIntoView({behavior:'smooth',block:'start'});nextSection=''}}
+let navigationSettle;function scrollSection(){const kind=nextSection;if(!kind)return;const heading=()=>kind==='formation'?document.querySelector('.formation-choices')?.previousElementSibling:document.querySelector('#teamCards h3');requestAnimationFrame(()=>heading()?.scrollIntoView({behavior:'smooth',block:'start'}));clearTimeout(navigationSettle);navigationSettle=setTimeout(()=>{heading()?.scrollIntoView({behavior:'instant',block:'start'});if(nextSection===kind)nextSection=''},500)}
+
 const tacticsV4=tacticsScreen;
-tacticsScreen=function(){tacticsV4();document.querySelectorAll('.competition-options').forEach(n=>n.remove());const restore=document.querySelector('#resetTactics'),confirm=document.querySelector('#confirmTactics');if(restore&&confirm){const footer=document.createElement('div');footer.className='strategy-footer';restore.className='btn';confirm.classList.toggle('confirmed',me().ready);footer.append(restore,confirm);app.append(footer)}};
+tacticsScreen=function(){tacticsV4();document.querySelectorAll('.competition-options').forEach(n=>n.remove());const restore=document.querySelector('#resetTactics'),confirm=document.querySelector('#confirmTactics');const locked=!!me().ready;document.querySelectorAll('[data-tactic],[data-slider],[data-control]').forEach(el=>{if(el.matches('button,input'))el.disabled=locked;else if(locked){el.onkeydown=null;el.ontouchstart=null;el.ontouchend=null}});if(restore)restore.disabled=locked;if(restore&&confirm){const footer=document.createElement('div');footer.className='strategy-footer';restore.className='btn';confirm.classList.toggle('confirmed',me().ready);footer.append(restore,confirm);app.append(footer)}};
 const compactV4=compactTactics;
 compactTactics=function(f){return compactV4(f).replace(/<details>[\s\S]*?<\/details>/,'<small>Plano e estilo podem ser ajustados antes e durante a partida</small>')};
 const leagueV4=paintLeague;
@@ -21,4 +22,5 @@ const customGalleryV4=customGallery;
 customGallery=function(){customGalleryV4();document.querySelector('.nav a').hidden=true;document.querySelector('#classicNav')?.remove();const b=document.querySelector('#backClassic');b.id='classicNav';document.querySelector('.nav').append(b)};
 const oldPenaltyV4=renderPenalty;
 renderPenalty=function(){const p=state?.fixtures?.find(f=>f.isMine&&f.penalty)?.penalty;if(p?.shootout&&Date.now()<p.openAt){penaltyAfterAnnouncement();return}oldPenaltyV4()};
+const competitionV5=competitionOptions;competitionOptions=function(){return competitionV5()+`<section class="competition-options overall-options"><div><h3>Overall dos jogadores</h3><div class="option-row"><button class="tiny ${!state.hideOveralls?'on':''}" data-overall="visible" ${state.me.host?'':'disabled'}>Mostrar overalls</button><button class="tiny ${state.hideOveralls?'on':''}" data-overall="hidden" ${state.me.host?'':'disabled'}>Ocultar overalls (?)</button></div></div></section>`};const bindCompetitionV5=bindCompetition;bindCompetition=function(){bindCompetitionV5();document.querySelectorAll('[data-overall]').forEach(b=>b.onclick=()=>send('overallVisibility',{hidden:b.dataset.overall==='hidden'}))};
 if(state)render();else{const saved=session();if(!saved)home()}

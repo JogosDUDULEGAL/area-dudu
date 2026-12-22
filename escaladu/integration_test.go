@@ -267,6 +267,12 @@ func TestLeagueToChampionAndDepartures(t *testing.T) {
 			f.UpsetWinnerID = ""
 		}
 		r.AdvanceExpired(now.Add(40 * time.Second))
+		for _, f := range r.activeFixtures() {
+			for n := 0; f.Penalty != nil && n < 30; n++ {
+				resolveTestPenalty(r, f, f.Penalty.Side == 0)
+			}
+		}
+		r.AdvanceExpired(now.Add(41 * time.Second))
 		if r.Phase == PhaseFinal {
 			break
 		}

@@ -611,6 +611,18 @@ func hideOverallValues(v any) {
 	}
 }
 
+func (r *Room) SetOverallVisibility(id string, hidden bool) bool {
+	r.mu.Lock()
+	defer r.mu.Unlock()
+	p := r.Players[id]
+	if r.Phase != PhaseLobby || p == nil || !p.Host {
+		return false
+	}
+	r.HideOveralls = hidden
+	r.touch()
+	return true
+}
+
 func (r *Room) fixtureViews(id string) []map[string]any {
 	result := []map[string]any{}
 	for _, f := range r.activeFixtures() {

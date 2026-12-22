@@ -273,6 +273,14 @@ func (r *Room) SetTactics(id string, t Tactics, confirm bool) bool {
 			return false
 		}
 	}
+	if r.Phase == PhaseTactics && p.Ready {
+		if confirm {
+			return false
+		}
+		p.Ready = false
+		r.touch()
+		return true
+	}
 	if confirm {
 		if len(p.Squad) != 5 || !validLineup(p) {
 			return false
@@ -344,29 +352,11 @@ func (r *Room) simulate(f *Fixture, now time.Time) {
 		f.Sides[k] = s
 		f.LastChange[k] = [2]int{-5, -5}
 	}
-	if f.RNG.Float64() < .25 {
+	if f.RNG.Float64() < .08 {
 		f.PenaltyTick = 5 + f.RNG.Intn(80)
 		f.PenaltySide = f.RNG.Intn(2)
 	}
-	if f.Final {
-		f.ForceDraw = f.RNG.Float64() < .25
-	}
-	probability := .10
-	if f.Final {
-		probability = .10 / .75
-	}
-	if !f.ForceDraw && f.RNG.Float64() < probability {
-		a, b := f.Sides[0], f.Sides[1]
-		m := clamp(matrixJ[a.Tactics.Plan][b.Tactics.Plan]+a.counter(b)-b.counter(a), -2, 2)
-		advantage := .65*clamp((a.quality()-b.quality())/10, -1.3, 1.3) + .35*(a.score(b, m)-b.score(a, -m))/30
-		if advantage == 0 {
-			f.UpsetWinnerID = []string{f.HomeID, f.AwayID}[f.RNG.Intn(2)]
-		} else if advantage > 0 {
-			f.UpsetWinnerID = f.AwayID
-		} else {
-			f.UpsetWinnerID = f.HomeID
-		}
-	}
+
 }
 func rngPoisson(rng *rand.Rand, l float64) int {
 	k, prod := 0, 1.
@@ -547,43 +537,7 @@ func (r *Room) matchTick(f *Fixture) {
 		add(0, "halftime", "Intervalo — começa o segundo tempo")
 	}
 	if f.Tick >= 90 {
-		addGoal := func(side int) {
-			i := pickActor(f.Sides[side], f.RNG, true)
-			name := "O ataque"
-			if i >= 0 {
-				name = f.Sides[side].Actors[i].Card.Name
-			}
-			if side == 0 {
-				f.HomeGoals++
-			} else {
-				f.AwayGoals++
-			}
-			add(side, "goal", "⚽ Gol nos acréscimos! "+name)
-		}
-		if f.ForceDraw {
-			for f.HomeGoals < f.AwayGoals {
-				addGoal(0)
-			}
-			for f.AwayGoals < f.HomeGoals {
-				addGoal(1)
-			}
-		} else if f.UpsetWinnerID != "" {
-			side := 0
-			if f.UpsetWinnerID == f.AwayID {
-				side = 1
-			}
-			if side == 0 {
-				for f.HomeGoals <= f.AwayGoals {
-					addGoal(0)
-				}
-			} else {
-				for f.AwayGoals <= f.HomeGoals {
-					addGoal(1)
-				}
-			}
-		} else if f.Final && f.HomeGoals == f.AwayGoals {
-			addGoal(f.RNG.Intn(2))
-		}
+
 		f.Done = true
 		if f.HomeGoals > f.AwayGoals {
 			f.WinnerID = f.HomeID

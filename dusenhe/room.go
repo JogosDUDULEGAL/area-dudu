@@ -37,7 +37,7 @@ func init() {
 
 var Categories = []string{"Todos", "Disney", "Pixar", "Animes", "Desenhos", "Filmes"}
 
-const DrawingTime = 90 * time.Second
+const DrawingTime = 180 * time.Second
 
 type Player struct {
 	ID             string    `json:"id"`
@@ -79,6 +79,7 @@ type View struct {
 	Version       int        `json:"version"`
 	Reference     *Character `json:"reference,omitempty"`
 	Draft         string     `json:"draft,omitempty"`
+	DraftRevision int        `json:"draftRevision,omitempty"`
 	Artwork       *Artwork   `json:"artwork,omitempty"`
 	ArtIndex      int        `json:"artIndex"`
 	ArtCount      int        `json:"artCount"`
@@ -417,6 +418,7 @@ func (r *Room) View(id string) View {
 		v.CharacterName = r.Character.Name
 		if p := r.Player(id); p != nil {
 			v.Draft = p.Draft
+			v.DraftRevision = p.Revision
 		}
 	}
 	if r.Phase == "reveal" || r.Phase == "rating" {

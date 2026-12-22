@@ -83,6 +83,14 @@ func handlePalavriaWebSocket(w http.ResponseWriter, req *http.Request) {
 		if json.Unmarshal(raw, &msg) != nil {
 			continue
 		}
+		if playerID != "" {
+			palavriaConnsMu.RLock()
+			current := palavriaConns[playerID] == c
+			palavriaConnsMu.RUnlock()
+			if !current {
+				return
+			}
+		}
 		switch msg.Type {
 		case "join":
 			if playerID != "" {
@@ -133,6 +141,7 @@ func handlePalavriaWebSocket(w http.ResponseWriter, req *http.Request) {
 			palavriaConns[playerID] = c
 			palavriaConnsMu.Unlock()
 			if old != nil && old != c {
+				_ = writeJSON(old, map[string]string{"type": "sessionReplaced"})
 				_ = old.Close()
 			}
 			_ = writeJSON(c, map[string]any{"type": "joined", "code": room.Code, "token": j.Token, "name": j.Name, "host": room.IsHost(playerID)})

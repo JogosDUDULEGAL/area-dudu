@@ -51,6 +51,14 @@ func TestDuplicateGuessKeepsTurn(t *testing.T) {
 		t.Fatal("repetição consumiu jogada")
 	}
 }
+
+func TestCardChoiceExpiresIntoPlay(t *testing.T) {
+	r := configuredRoom(t)
+	r.beginRoundLocked()
+	if !r.AdvanceExpired(r.CardChoiceDeadline) || r.Phase != PhasePlay || r.Current.Answer == "" {
+		t.Fatal("a escolha de carta bloqueou a partida")
+	}
+}
 func TestHintsNeverContainAnswers(t *testing.T) {
 	words := func(s string) string {
 		var b strings.Builder

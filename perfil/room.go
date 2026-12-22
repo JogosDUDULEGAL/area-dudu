@@ -95,15 +95,16 @@ type Room struct {
 	Order   []string
 	Phase   Phase
 
-	Deck        []Card
-	source      []Card
-	DeckIndex   int
-	Round       int
-	Current     Card
-	CardChoices []Card
-	Guesses     map[string]bool
-	Mediator    string
-	Turn        string
+	Deck               []Card
+	source             []Card
+	DeckIndex          int
+	Round              int
+	Current            Card
+	CardChoices        []Card
+	CardChoiceDeadline time.Time
+	Guesses            map[string]bool
+	Mediator           string
+	Turn               string
 
 	UsedHints map[int]bool
 	Revealed  []RevealedHint
@@ -373,6 +374,13 @@ func (r *Room) RollDie(playerID string, now time.Time) bool {
 func (r *Room) AdvanceExpired(now time.Time) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
+	if r.Phase == PhaseChooseCard {
+		if !now.Before(r.CardChoiceDeadline) && len(r.CardChoices) > 0 {
+			r.chooseCardLocked(0)
+			return true
+		}
+		return false
+	}
 	if r.Phase != PhaseOrder || (!r.RollAnimating && !r.RollShowingResult) || now.Before(r.RollAvailableAt) {
 		return false
 	}
@@ -440,6 +448,7 @@ func (r *Room) beginRoundLocked() {
 	}
 	r.Round++
 	r.CardChoices = []Card{r.nextCardLocked(), r.nextCardLocked()}
+	r.CardChoiceDeadline = time.Now().Add(20 * time.Second)
 	r.Current = Card{}
 	r.Guesses = map[string]bool{}
 	mediatorIndex := (r.Round - 1) % len(r.Order)
@@ -978,6 +987,9 @@ func (r *Room) ViewForPlayer(playerID string) map[string]any {
 		}
 		view["cardChoices"] = choices
 	}
+	if r.Phase == PhaseChooseCard {
+		view["choiceEndsAt"] = r.CardChoiceDeadline.UnixMilli()
+	}
 	if r.Phase == PhasePlay {
 		view["category"] = r.Current.Category
 		view["revealed"] = r.Revealed
@@ -1027,12 +1039,15 @@ func (r *Room) ChooseCard(id string, index int) bool {
 	if r.Phase != PhaseChooseCard || id != r.Mediator || index < 0 || index >= len(r.CardChoices) {
 		return false
 	}
+	r.chooseCardLocked(index)
+	return true
+}
+func (r *Room) chooseCardLocked(index int) {
 	r.Current = r.CardChoices[index]
 	r.CardChoices = nil
 	r.Phase = PhasePlay
 	r.LastEvent = r.Players[r.Turn].Name + " escolhe a primeira dica."
 	r.Revision++
-	return true
 }
 func (r *Room) GuessWasUsed(guess string) bool {
 	r.mu.RLock()

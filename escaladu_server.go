@@ -154,7 +154,15 @@ func handleEscalaWebSocket(w http.ResponseWriter, req *http.Request) {
 			}
 			_ = writeJSON(conn, map[string]any{"type": "joined", "code": room.Code, "token": join.Token, "name": join.Name})
 			broadcastEscala(room)
+		case "overallVisibility":
+			var d struct {
+				Hidden bool `json:"hidden"`
+			}
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.SetOverallVisibility(playerID, d.Hidden) {
+				broadcastEscala(room)
+			}
 		case "choose":
+			// Team setup is handled below.
 			var d struct {
 				FormationID      string `json:"formationId"`
 				RepresentativeID string `json:"representativeId"`

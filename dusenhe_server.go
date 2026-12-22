@@ -136,6 +136,7 @@ func handleDusenheWebSocket(w http.ResponseWriter, req *http.Request) {
 			dusenheConns[id] = c
 			dusenheConnsMu.Unlock()
 			if old != nil && old != c {
+				_ = writeJSON(old, map[string]string{"type": "sessionReplaced"})
 				_ = old.Close()
 			}
 			_ = writeJSON(c, map[string]any{"type": "joined", "code": r.Code, "token": token, "id": id})
