@@ -188,10 +188,16 @@ func handlePalavriaWebSocket(w http.ResponseWriter, req *http.Request) {
 			}
 		case "exactVote":
 			var d struct {
-				PlayerID string `json:"playerId"`
+				PlayerID  string   `json:"playerId"`
+				PlayerIDs []string `json:"playerIds"`
 			}
-			if room != nil && json.Unmarshal(msg.Data, &d) == nil && room.ExactVote(playerID, d.PlayerID) {
-				broadcastPalavria(room)
+			if room != nil && json.Unmarshal(msg.Data, &d) == nil {
+				if d.PlayerID != "" && d.PlayerID != "none" {
+					d.PlayerIDs = []string{d.PlayerID}
+				}
+				if room.ExactVotes(playerID, d.PlayerIDs) {
+					broadcastPalavria(room)
+				}
 			}
 		case "revealAnswer":
 			if room != nil && room.RevealAnswer(playerID) {

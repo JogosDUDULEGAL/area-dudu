@@ -42,6 +42,7 @@ type Player struct {
 	ID, SessionToken, Name, Theme, Answer, Vote, ExactVote string
 	Host, Connected, Ready, Submitted                      bool
 	Score                                                  int
+	ExactTargets                                           []string
 }
 type Option struct{ ID, Text, OwnerID, OwnerName, Kind string }
 type Room struct {
@@ -59,6 +60,7 @@ type Room struct {
 	LastOptionOrder  string
 	RevealOrder      []string
 	RevealIndex      int
+	FinalRanking     []map[string]any
 }
 
 //go:embed words.json
@@ -243,20 +245,42 @@ func (r *Room) RevealAnswer(id string) bool {
 	return true
 }
 func (r *Room) ExactVote(id, target string) bool {
+	if target == "none" {
+		return r.ExactVotes(id, nil)
+	}
+	return r.ExactVotes(id, []string{target})
+}
+func (r *Room) ExactVotes(id string, targets []string) bool {
 	r.mu.Lock()
 	defer r.mu.Unlock()
 	p := r.Players[id]
-	if r.Phase != PhaseReveal || p == nil || p.ExactVote != "" || target == id {
+	if r.Phase != PhaseReveal || p == nil || p.ExactVote != "" {
 		return false
 	}
-	if target != "none" && r.Players[target] == nil {
-		return false
+	unique := []string{}
+	for _, target := range targets {
+		if target == id || r.Players[target] == nil {
+			return false
+		}
+		if !contains(unique, target) {
+			unique = append(unique, target)
+		}
 	}
-	p.ExactVote = target
+	p.ExactTargets = unique
+	p.ExactVote = "none"
+	if len(unique) > 0 {
+		p.ExactVote = unique[0]
+	}
 	if r.all(func(p *Player) bool { return p.ExactVote != "" }) {
 		r.scoreRound()
 		if r.Round >= Rounds {
 			r.Phase = PhaseFinal
+			r.FinalRanking = nil
+			for _, pid := range r.Order {
+				p := r.Players[pid]
+				r.FinalRanking = append(r.FinalRanking, map[string]any{"id": p.ID, "name": p.Name, "score": p.Score})
+			}
+			sort.SliceStable(r.FinalRanking, func(i, j int) bool { return r.FinalRanking[i]["score"].(int) > r.FinalRanking[j]["score"].(int) })
 		} else {
 			r.beginRound(time.Now())
 		}
@@ -300,6 +324,7 @@ func (r *Room) beginRound(now time.Time) {
 		p.Answer = ""
 		p.Vote = ""
 		p.ExactVote = ""
+		p.ExactTargets = nil
 		p.Submitted = false
 	}
 }
@@ -359,8 +384,12 @@ func normalize(s string) string {
 func (r *Room) scoreRound() {
 	counts := map[string]int{}
 	for _, p := range r.Players {
-		if p.ExactVote != "none" {
-			counts[p.ExactVote]++
+		targets := p.ExactTargets
+		if len(targets) == 0 && p.ExactVote != "" && p.ExactVote != "none" {
+			targets = []string{p.ExactVote}
+		}
+		for _, target := range targets {
+			counts[target]++
 		}
 	}
 	// Metade dos votos elegíveis já vale a cravada: num empate de 1 a 1,
@@ -493,7 +522,7 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 				x["voters"] = voters
 				exactVoters := []string{}
 				for _, p := range r.Players {
-					if o.OwnerID != "" && p.ExactVote == o.OwnerID {
+					if o.OwnerID != "" && contains(p.ExactTargets, o.OwnerID) {
 						exactVoters = append(exactVoters, p.Name)
 					}
 				}
@@ -512,6 +541,9 @@ func (r *Room) ViewForPlayer(id string) map[string]any {
 		ranking := append([]map[string]any(nil), players...)
 		sort.SliceStable(ranking, func(i, j int) bool { return ranking[i]["score"].(int) > ranking[j]["score"].(int) })
 		view["ranking"] = ranking
+		if r.FinalRanking != nil {
+			view["ranking"] = r.FinalRanking
+		}
 	}
 	return view
 }
